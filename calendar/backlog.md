@@ -33,7 +33,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] K — Monitors: why performers need their own speakers facing them → `posts/2026-11-27-monitors`
 
 - [x] K — Safe listening time: every 3 dB louder halves how long you can listen safely (85 dB for 8 hours as the reference) → `posts/2026-11-28-safe-listening`
-- [ ] E — Boundary gain: why a subwoofer against a wall or on the floor sounds louder in the bass
+- [x] E — Boundary gain: why a subwoofer against a wall or on the floor sounds louder in the bass → `posts/2026-11-29-boundary-gain`
 - [ ] E — Off-axis sound: why a speaker sounds duller when you stand to its side (high frequencies beam)
 
 ## Light
@@ -64,6 +64,6 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Why a spotlight looks round on the floor straight below but stretched when it hits at an angle (an ellipse from a cone) → `posts/2026-11-26-spot-ellipse`
 - [x] K — Backlight: how light from behind separates a performer from the background → `posts/2026-11-27-backlight`
 - [x] E — Shadows: why one small source gives a hard edge and a big soft source gives a soft one → `posts/2026-11-28-shadows`
-- [ ] K — Lighting a stage with truss: why fixtures hang where they do (front, overhead, back)
-- [ ] K — LED screens: pixel pitch and the closest comfortable viewing distance
+- [ ] K — Lighting a stage with truss: why fixtures hang where they do (front, overhead, back) *(skipped 2026-11-29: the key-light and backlight posts this week covered front and back; use from mid-December)*
+- [x] K — LED screens: pixel pitch and the closest comfortable viewing distance → `posts/2026-11-29-pixel-pitch`
 - [ ] K — Follow spots: how an operator keeps one person lit as they move

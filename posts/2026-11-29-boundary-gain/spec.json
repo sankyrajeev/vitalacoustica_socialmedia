@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-29-boundary-gain",
+  "scene": "boundary-gain",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why does a subwoofer sound louder *pushed against a wall?*",
+  "params": {
+    "freq_hz": 50,
+    "listener_m": 8,
+    "max_d_m": 2.5,
+    "speed_of_sound": 343
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a subwoofer sound louder pushed against a wall?"
+    },
+    {
+      "id": "wall",
+      "say": "Bass waves are long. A sub close to a wall gets its own reflection back almost exactly in step."
+    },
+    {
+      "id": "double",
+      "hold": 0.3,
+      "say": "The two add together, and the bass comes up by as much as six decibels, for free."
+    },
+    {
+      "id": "away",
+      "hold": 0.3,
+      "say": "Pull it out to about a quarter of a wavelength, and the reflection arrives out of step. The bass partly cancels."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "That's why subwoofer placement is planned, not left to wherever there's space."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does a subwoofer sound louder pushed against a wall?\n\nBass waves are long. A sub close to a wall gets its own reflection back almost exactly in step. The two add together, and the bass comes up by as much as six decibels, for free.\nPull it out to about a quarter of a wavelength, and the reflection arrives out of step. The bass partly cancels.\n\nThat's why subwoofer placement is planned, not left to wherever there's space.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#subwoofer",
+    "#bass",
+    "#acoustics",
+    "#livesound",
+    "#proaudio",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why does a subwoofer sound louder against a wall? Boundary gain explained",
+  "linkedin": "Why does a subwoofer sound louder when it is pushed against a wall?\n\nBecause of its reflection. Low frequencies have long wavelengths: at 50 hertz one wave is nearly seven metres long. A wall or floor reflects that sound back, and to a listener in the room the reflection behaves like a second subwoofer hidden behind the wall, as far behind it as the real one is in front.\n\nWhen the subwoofer is right against the wall, the real one and its reflection are almost in the same place compared with the wavelength. Their sound arrives together and in step, the pressures add, and the bass rises by up to about six decibels. This is called boundary gain, and it is free output.\n\nMove the subwoofer away from the wall and the reflection travels further than the direct sound. At around a quarter of a wavelength away, about 1.7 metres at 50 hertz, the reflection arrives half a cycle late and partly cancels the direct sound, leaving a dip at that frequency. In the example in the video, computed for a listener eight metres away, the level at 50 hertz goes from six decibels up to more than ten decibels down.\n\nWhat that means for an event:\n\n1. Place subwoofers deliberately. Against a wall, on the floor or in a line along the stage front each behaves differently.\n\n2. Avoid the awkward middle distance. Subs set a metre or two in front of a hard wall can lose bass at exactly the frequencies that matter.\n\n3. Check it on the day. Venue walls, stages and floors all act as boundaries, so placement is confirmed by listening and measuring.\n\nThe honest limit: real rooms add many reflections, and the effect varies with frequency and listening position. The figures here are for one frequency and one position.\n\nThe short video shows a subwoofer and its reflection as the sub is moved away from the wall, with the resulting bass level computed at each distance.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #proaudio #eventproduction #acoustics"
+}

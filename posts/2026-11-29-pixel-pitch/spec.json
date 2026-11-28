@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-29-pixel-pitch",
+  "scene": "pixel-pitch",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why does an LED screen *look grainy up close?*",
+  "params": {
+    "pitch_mm": 3.9,
+    "acuity_arcmin": 1.0,
+    "d_near_m": 2,
+    "d_far_m": 14
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does an LED screen look grainy up close?"
+    },
+    {
+      "id": "made",
+      "say": "It's made of tiny lights, spaced a few millimetres apart. That spacing is the pixel pitch."
+    },
+    {
+      "id": "near",
+      "hold": 0.3,
+      "say": "Up close, the gaps between them are big enough for your eyes to pick out each one."
+    },
+    {
+      "id": "far",
+      "hold": 0.3,
+      "say": "Step back, and the gaps shrink below what a sharp eye can resolve. The dots blend into one smooth picture."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "That's why the right pitch depends on how close the audience will be."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why does an LED screen look grainy up close?\n\nIt's made of tiny lights spaced a few millimetres apart. That spacing is the pixel pitch.\nUp close, the gaps between them are big enough for your eyes to pick out each one.\nStep back, and the gaps shrink below what a sharp eye can resolve. The dots blend into one smooth picture.\n\nThat's why the right pitch depends on how close the audience will be.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#ledwall",
+    "#ledscreen",
+    "#pixelpitch",
+    "#eventtech",
+    "#stagedesign",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why do LED screens look grainy up close? Pixel pitch explained",
+  "linkedin": "Why does an LED screen look grainy up close but smooth from the back of the room?\n\nAn LED video wall is made of individual light-emitting pixels laid out in a grid. The distance between the centres of neighbouring pixels is the pixel pitch, usually given in millimetres. A 3.9 millimetre panel has its pixels 3.9 millimetres apart.\n\nWhether you see those pixels depends on the angle they make at your eye. A person with sharp, normal vision can resolve detail down to about one minute of arc, a sixtieth of a degree. Close to the screen, the gap between pixels is larger than that and the eye picks out each dot. Further away, the same gap covers a smaller angle; once it falls below what the eye can resolve, the dots merge into a continuous picture. For a 3.9 millimetre pitch that point is around 13 metres, and the distance scales directly with the pitch. In practice most viewers find a screen looks acceptable well before that, which is why simpler rules of thumb are often used.\n\nWhat that means for an event:\n\n1. Choose the pitch for the nearest audience. Front rows, stage cameras and presenters close to the wall decide how fine the pitch needs to be.\n\n2. Finer is not always better value. Smaller pitches cost more per square metre; for a screen viewed from far away, a coarser pitch can look just as good.\n\n3. Think about cameras. Video cameras can show the pixel grid or patterns on a screen even when the eye cannot, so filmed events need care.\n\nThe honest limit: content, brightness, viewing angle and eyesight all affect how a screen looks. The 13 metre figure is a geometric limit for sharp vision, not a minimum distance.\n\nThe short video shows the same screen viewed from two to fourteen metres, with the angle between pixels computed against the eye's resolution.\n\nFollow Vital Acoustica for more light, explained.\n\n#eventproduction #ledwall #eventtech #liveevents"
+}
