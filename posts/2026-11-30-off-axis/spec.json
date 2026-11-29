@@ -1,0 +1,64 @@
+{
+  "id": "2026-11-30-off-axis",
+  "scene": "off-axis",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why does a speaker sound duller *when you stand to the side?*",
+  "params": {
+    "radius_m": 0.15,
+    "f_low_hz": 250,
+    "f_high_hz": 4000,
+    "max_deg": 45,
+    "speed_of_sound": 343
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a speaker sound duller when you stand to the side?"
+    },
+    {
+      "id": "beam",
+      "say": "High notes have short waves, and a speaker cone can be several waves wide. So it sends them out in a narrow beam."
+    },
+    {
+      "id": "bass",
+      "hold": 0.3,
+      "say": "Bass waves are longer than the cone itself, so they spread out evenly across the front."
+    },
+    {
+      "id": "side",
+      "hold": 0.3,
+      "say": "Walk off to the side, and you leave the treble behind while the bass stays. The sound turns dull."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "That's why speakers are aimed, and why every part of the crowd needs to be covered."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does a speaker sound duller when you stand to the side?\n\nHigh notes have short waves, and a speaker cone can be several waves wide, so it sends them out in a narrow beam.\nBass waves are longer than the cone itself, so they spread out evenly across the front.\nWalk off to the side, and you leave the treble behind while the bass stays. The sound turns dull.\n\nThat's why speakers are aimed, and why every part of the crowd needs to be covered.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#speakers",
+    "#acoustics",
+    "#livesound",
+    "#proaudio",
+    "#soundengineer",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why does a speaker sound duller from the side? Directivity explained",
+  "linkedin": "Why does a speaker sound duller when you stand off to the side?\n\nBecause a speaker does not send every frequency out in the same pattern. How widely it spreads sound depends on the size of the radiating surface compared with the wavelength.\n\nLow frequencies have long wavelengths: at 250 hertz a wave is about 1.4 metres long, much larger than a typical 30 centimetre cone. The cone radiates that sound almost evenly across the whole front. High frequencies are the opposite: at 4,000 hertz a wave is under 9 centimetres, so the same cone is several wavelengths across. Sound from different parts of the cone reaches an off-axis listener at different times and partly cancels, so the high frequencies are concentrated in a narrowing beam straight ahead. Walk out of that beam and the treble fades while the bass stays, which is why the sound turns dull and muffled at the sides.\n\nIn the simple model in the video, a single 30 centimetre cone, 4,000 hertz is around 26 decibels weaker at 45 degrees off axis, while 250 hertz has barely changed. Real professional speakers use horns, separate drivers for different frequencies and arrays to control this, but the principle still applies.\n\nWhat that means for an event:\n\n1. Aim the system at the audience. Speakers are angled so that the treble beam covers the listening area, not the walls or the ceiling.\n\n2. Cover the edges. Front rows, sides and balconies often need their own fill speakers to hear clear speech and detail.\n\n3. Check coverage, not just level. A system can be loud enough everywhere and still sound dull in the places outside its pattern.\n\nThe honest limit: the figures here come from a single-cone model. Real speaker designs are built specifically to widen or shape their coverage, and their published coverage angles are what planners use.\n\nThe short video shows the radiation pattern of a 30 centimetre cone at 250 and 4,000 hertz, with a listener walking off axis.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #proaudio #eventproduction #acoustics"
+}

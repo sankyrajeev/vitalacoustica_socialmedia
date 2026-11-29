@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-30-follow-spot",
+  "scene": "follow-spot",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "How does one light *follow a performer across the stage?*",
+  "params": {
+    "throw_m": 30,
+    "beam_deg": 5,
+    "walk_m": 6,
+    "walk_speed_mps": 1.2
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "How does one light follow a performer across the stage?"
+    },
+    {
+      "id": "spot",
+      "say": "A follow spot sits at the back of the hall, with an operator steering it by hand."
+    },
+    {
+      "id": "narrow",
+      "hold": 0.3,
+      "say": "From thirty metres away, a narrow five degree beam makes a circle about two and a half metres wide. One person, not the whole stage."
+    },
+    {
+      "id": "track",
+      "hold": 0.3,
+      "say": "As the performer walks, the light only turns a couple of degrees each second. The skill is keeping it smooth, and a step ahead."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "One operator, one light, and the whole room knows where to look."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "How does one light follow a performer across the stage?\n\nA follow spot sits at the back of the hall, with an operator steering it by hand.\nFrom thirty metres away, a narrow five degree beam makes a circle about two and a half metres wide: one person, not the whole stage.\nAs the performer walks, the light only turns a couple of degrees each second. The skill is keeping it smooth, and a step ahead.\n\nOne operator, one light, and the whole room knows where to look.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#followspot",
+    "#stagelighting",
+    "#lightingdesign",
+    "#concertlighting",
+    "#theatre",
+    "#eventproduction"
+  ],
+  "youtube_title": "How does a follow spot work? Stage lighting explained",
+  "linkedin": "How does one light follow a performer across a stage?\n\nWith a follow spot: a powerful, narrow-beam fixture, usually placed at the back of the hall or high up at the side, steered by hand by an operator who keeps it on one person throughout their performance.\n\nThe geometry is what makes it work. From a long way back, a narrow beam lands as a tidy circle. In the example in the video, a follow spot 30 metres from the stage with a five degree beam makes a pool about 2.6 metres across, enough to light one person and a little space around them, not the whole stage. Because the light is so far away, it barely has to move: a performer walking at an easy 1.2 metres per second needs the spot to turn only a little over two degrees a second. The operator's skill lies in keeping that movement smooth, anticipating where the performer is going, and adjusting size, focus and brightness as the moment changes.\n\nWhat that means for an event:\n\n1. Plan the position. Follow spots need a clear line of sight to the whole stage, a stable platform and space for the operator, often at the back of the room or on a tower.\n\n2. Brief the operator. A running order, cue points and who to pick up when make the difference between a clean pick-up and a searching beam.\n\n3. Consider remote systems. Modern setups can steer moving heads from a remote follow-spot station, which saves positions in the room but still needs a skilled operator.\n\nThe honest limit: follow spots need a dedicated person for every light, and long throws through haze or a busy room can be hard to keep perfectly clean.\n\nThe short video shows a follow spot seen from above, its beam size computed at 30 metres, and the turning rate as the performer crosses the stage.\n\nFollow Vital Acoustica for more light, explained.\n\n#stagelighting #eventproduction #liveevents #lightingdesign"
+}
