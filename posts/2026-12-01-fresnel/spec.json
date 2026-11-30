@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-01-fresnel",
+  "scene": "fresnel",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "How do you get a big lens *without a heavy slab of glass?*",
+  "params": {
+    "n": 1.5,
+    "radius_mm": 100,
+    "aperture_mm": 160,
+    "rings": 8
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "How do you get a big lens without a heavy slab of glass?"
+    },
+    {
+      "id": "lens",
+      "say": "A lens bends light at its curved surface. The thick glass in the middle mostly just adds weight."
+    },
+    {
+      "id": "cut",
+      "hold": 0.3,
+      "say": "So cut the curve into rings, and set them back flat, keeping every surface at the same angle."
+    },
+    {
+      "id": "same",
+      "hold": 0.3,
+      "say": "The light bends almost exactly the same, through a fraction of the glass."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "That's the Fresnel lens. Invented for lighthouses, and still used in stage lights for its soft-edged beam."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "How do you get a big lens without a heavy slab of glass?\n\nA lens bends light at its curved surface. The thick glass in the middle mostly just adds weight.\nSo cut the curve into rings and set them back flat, keeping every surface at the same angle. The light bends almost exactly the same, through a fraction of the glass.\n\nThat's the Fresnel lens. Invented for lighthouses, and still used in stage lights for its soft-edged beam.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#fresnel",
+    "#stagelighting",
+    "#optics",
+    "#lightingdesign",
+    "#theatrelighting",
+    "#eventproduction"
+  ],
+  "youtube_title": "How does a Fresnel lens work? Stage lighting optics explained",
+  "linkedin": "How do you get a big lens without a heavy slab of glass?\n\nA lens works by bending light where it enters and leaves the glass. The bending happens at the surfaces, and it depends on the angle of each surface. The thick glass in the middle of a large conventional lens mostly just adds weight, cost and heat-absorbing bulk.\n\nIn the 1820s the French physicist Augustin-Jean Fresnel found a way around this for lighthouses. Imagine slicing the curved face of a lens into concentric rings and moving each ring back towards the flat side, keeping its surface at the same angle. The result is a thin lens made of stepped rings. Because every surface still meets the light at the same angle, the light is bent almost exactly as before, through a fraction of the glass. That made the very large lenses of lighthouses practical.\n\nThe same idea is used in stage lighting. A Fresnel fixture has a stepped lens in front of its lamp, and the backs of the rings are often textured. The result is a beam with a soft, gently falling-off edge that blends smoothly with its neighbours, which makes Fresnels a favourite for washes, theatre front light and lighting areas evenly.\n\nWhat that means for an event:\n\n1. Soft edges blend. Fresnels are good when several lights need to cover an area without visible joins.\n\n2. Not for sharp shapes. For a crisp edge, a gobo or a tight circle, a profile spot with a conventional lens system is the right tool.\n\n3. Lighter fixtures. Thin lenses keep fixtures lighter and help them manage heat.\n\nThe honest limit: the ring steps scatter a little light and do not form sharp images, which is exactly why Fresnel beams are soft.\n\nThe short video traces rays through a thick lens and through its stepped Fresnel version, computed with the law of refraction.\n\nFollow Vital Acoustica for more light, explained.\n\n#stagelighting #lightingdesign #eventproduction #theatre"
+}

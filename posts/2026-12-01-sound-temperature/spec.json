@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-01-sound-temperature",
+  "scene": "sound-temp",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Does sound travel at the *same speed all day?*",
+  "params": {
+    "distance_m": 80,
+    "t_hot_c": 35,
+    "t_cool_c": 22
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Does sound travel at the same speed all day?"
+    },
+    {
+      "id": "warm",
+      "say": "No. In warm air it moves a little faster: about six tenths of a metre per second for every degree."
+    },
+    {
+      "id": "set",
+      "hold": 0.3,
+      "say": "Say a delay tower eighty metres out is timed in the afternoon heat, at thirty-five degrees."
+    },
+    {
+      "id": "night",
+      "hold": 0.3,
+      "say": "By showtime the air has cooled to twenty-two. Sound now takes about five milliseconds longer to get there."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "That's why delay times are checked again before the show, not only at soundcheck."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Does sound travel at the same speed all day?\n\nNo. In warm air it moves a little faster: about 0.6 metres per second for every degree.\nSay a delay tower 80 metres out is timed in the afternoon heat, at 35 degrees. By showtime the air has cooled to 22, and sound now takes about five milliseconds longer to get there.\n\nThat's why delay times are checked again before the show, not only at soundcheck.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#speedofsound",
+    "#delaytower",
+    "#outdoorevents",
+    "#livesound",
+    "#systemtuning",
+    "#eventproduction"
+  ],
+  "youtube_title": "Does sound travel at the same speed all day? Temperature and delay explained",
+  "linkedin": "Does sound travel at the same speed all day?\n\nNo. The speed of sound in air depends mainly on temperature. A widely used approximation is about 331 metres per second at zero degrees Celsius, plus roughly 0.6 metres per second for every degree warmer. At 20 degrees that gives the familiar figure of about 343 metres per second; on a hot afternoon at 35 degrees it is around 352.\n\nThat matters most for delay speakers. On a large outdoor site, towers further back carry the sound to the rear of the audience, and their signal is delayed so that it lines up with the sound arriving through the air from the stage. That delay is calculated from the distance and the speed of sound at the time it is set.\n\nIn the example in the video, a tower 80 metres from the stage is timed at 35 degrees, when the sound takes about 227 milliseconds to arrive. By the evening the air has cooled to 22 degrees, sound travels more slowly, and the same trip takes about 232 milliseconds. The tower is now about five milliseconds early.\n\nWhat that means for an event:\n\n1. Time delays in the conditions of the show. Alignment done in the afternoon heat may need adjusting once the evening cools.\n\n2. Measure on the day. A temperature reading, or a quick measurement with analysis software, confirms the delay settings far better than a fixed number.\n\n3. Bigger distances, bigger errors. The drift grows with distance, so long throws and multiple delay rings need the most attention.\n\nThe honest limit: a few milliseconds is a small shift, and wind, humidity and the way people perceive arrival times also play a part. The point is that the settings are checked, not assumed.\n\nThe short video shows the same 80 metre trip timed at 35 and at 22 degrees, using the standard temperature formula for the speed of sound.\n\nFollow Vital Acoustica for more sound, explained.\n\n#outdoorevents #livesound #eventproduction #festivals"
+}

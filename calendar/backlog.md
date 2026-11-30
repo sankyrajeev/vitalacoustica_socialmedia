@@ -20,7 +20,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Delay speakers: why sound is held back electronically so it arrives with the main system → `posts/2026-11-17-delay-speakers`
 - [x] E — Decibels: why +10 dB sounds twice as loud but takes ten times the power → `posts/2026-11-18-decibels`
 - [x] K — What a tech rider is and why organisers should ask for it early → `posts/2026-11-19-tech-rider`
-- [ ] E — Speed of sound and temperature: about 0.6 m/s faster per °C, and why delay times are checked on the day *(skipped 2026-11-20: too close to the delay-speakers post; use from early December)*
+- [x] E — Speed of sound and temperature: about 0.6 m/s faster per °C, and why delay times are checked on the day → `posts/2026-12-01-sound-temperature`
 - [x] E — Why sound carries further at night: cooler air near the ground bends sound back down → `posts/2026-11-20-sound-at-night`
 - [x] E — Phantom centre: how two speakers make a voice appear between them → `posts/2026-11-22-phantom-centre`
 - [x] E — Why quiet music sounds thin: our ears are less sensitive to bass at low volume → `posts/2026-11-23-quiet-bass`
@@ -48,14 +48,14 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [ ] K — Why lighting needs haze but not smoke: fine and even vs. dense bursts *(skipped 2026-11-16: the haze post's LinkedIn text already made this point)*
 - [x] E — Pixel mapping: how a bar of LEDs becomes a moving picture → `posts/2026-11-16-pixel-mapping`
 - [x] E — Strobe and persistence of vision: why motion looks frozen → `posts/2026-11-17-strobe`
-- [ ] G — LED matrix panel: big warm dots over a fine pixel field *(skipped 2026-11-18: too close to the pixel-mapping post; use from early December)*
+- [ ] G — LED matrix panel: big warm dots over a fine pixel field *(skipped again 2026-12-01: two days after the pixel-pitch post; use from mid-December)*
 - [ ] E — Why beams look sharper in the dark: contrast, not brightness *(skipped 2026-11-18: repeats the blinders post's contrast point)*
 - [ ] K — What a lighting operator does during a set *(skipped 2026-11-18: needs a clear, honest angle; better with real footage)*
 - [x] E — Light follows the music: beats per minute as the clock for a chase → `posts/2026-11-18-bpm-chase`
 - [x] E — Gobos: a stencil inside the light that shapes the beam → `posts/2026-11-19-gobos`
 - [x] E — Beam, spot and wash: three kinds of fixture and what each one is for → `posts/2026-11-20-beam-spot-wash`
 - [x] E — Prisms: how one beam becomes several → `posts/2026-11-21-prisms`
-- [ ] E — Fresnel lenses: how a lighthouse trick makes a thin lens *(skipped 2026-11-22: glass bending light again, the day after the prisms post; use from early December)*
+- [x] E — Fresnel lenses: how a lighthouse trick makes a thin lens → `posts/2026-12-01-fresnel`
 - [x] E — Why fader at 50% doesn't look half as bright: how our eyes judge brightness → `posts/2026-11-22-dimmer-curve`
 - [x] K — Why lights can flicker on camera, and why it matters for filmed events → `posts/2026-11-23-camera-flicker`
 - [ ] E — Zoom: how a fixture changes beam angle without moving *(skipped 2026-11-24: too close to the beam-throw and beam/spot/wash posts; use from mid-December with a different angle, e.g. the lens movement itself)*
