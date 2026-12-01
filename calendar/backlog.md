@@ -29,7 +29,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [ ] E — Limiters: the safety net that protects speakers from overload *(skipped 2026-11-25: the day after the headroom post, whose LinkedIn text covered limiters; use from mid-December)*
 - [x] E — Why low notes go round corners and high notes don't → `posts/2026-11-25-round-corners`
 
-- [ ] E — Reflections: why a hard, flat wall sends sound back like a mirror, and what absorbs it *(skipped 2026-11-27: the day after the full-room reverb post; use from early December)*
+- [x] E — Reflections: why a hard, flat wall sends sound back like a mirror, and what absorbs it → `posts/2026-12-02-reflections`
 - [x] K — Monitors: why performers need their own speakers facing them → `posts/2026-11-27-monitors`
 
 - [x] K — Safe listening time: every 3 dB louder halves how long you can listen safely (85 dB for 8 hours as the reference) → `posts/2026-11-28-safe-listening`
@@ -70,6 +70,6 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [ ] K — Lighting a stage with truss: why fixtures hang where they do (front, overhead, back) *(skipped 2026-11-29: the key-light and backlight posts this week covered front and back; use from mid-December)*
 - [x] K — LED screens: pixel pitch and the closest comfortable viewing distance → `posts/2026-11-29-pixel-pitch`
 - [x] K — Follow spots: how an operator keeps one person lit as they move → `posts/2026-11-30-follow-spot`
-- [ ] E — Lumens and lux: light coming out of a fixture vs light landing on the stage
+- [x] E — Lumens and lux: light coming out of a fixture vs light landing on the stage → `posts/2026-12-02-lumens-lux`
 - [ ] E — Beam angle and field angle: where the edge of a beam really is
 - [ ] K — Shutters on a profile spot: cutting a beam to fit a lectern, a screen or a doorway

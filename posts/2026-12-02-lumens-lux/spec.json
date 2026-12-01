@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-02-lumens-lux",
+  "scene": "lumens-lux",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Lumens or lux: which one tells you *how bright the stage will be?*",
+  "params": {
+    "lumens": 10000,
+    "throw_m": 10,
+    "beam_narrow_deg": 20,
+    "beam_wide_deg": 40
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Lumens or lux: which one tells you how bright the stage will be?"
+    },
+    {
+      "id": "lumens",
+      "say": "Lumens measure all the light a fixture puts out."
+    },
+    {
+      "id": "lux",
+      "hold": 0.2,
+      "say": "Lux measure how much of it lands on each square metre."
+    },
+    {
+      "id": "spread",
+      "hold": 0.3,
+      "say": "Squeeze ten thousand lumens into a narrow beam, and the spot is bright. Spread the same light wide, and each square metre gets far less."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So check the lux where people will stand, not just the lumens on the box."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Lumens or lux: which one tells you how bright the stage will be?\n\nLumens measure all the light a fixture puts out. Lux measure how much of it lands on each square metre.\nSqueeze ten thousand lumens into a narrow beam and the spot is bright. Spread the same light wide, and each square metre gets far less.\n\nSo check the lux where people will stand, not just the lumens on the box.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#lumens",
+    "#lux",
+    "#stagelighting",
+    "#lightingdesign",
+    "#lightingtech",
+    "#eventproduction"
+  ],
+  "youtube_title": "Lumens vs lux: what makes a stage bright? Light explained",
+  "linkedin": "Lumens or lux: which number tells you how bright a stage will be?\n\nThey measure different things. Lumens describe the total amount of visible light a fixture produces, however it is spread. Lux describe how much of that light falls on a surface: one lux is one lumen spread over one square metre. A fixture's datasheet gives lumens; what the audience, the presenter and the camera experience is lux.\n\nThe link between the two is area. In the simplified example in the video, a fixture producing 10,000 lumens is ten metres from the stage. With a 20 degree beam, the light lands on a circle about 3.5 metres across, roughly 10 square metres, giving around 1,000 lux. Widen the beam to 40 degrees and the circle grows to about 7.3 metres across and over 40 square metres. The same 10,000 lumens now gives only around 240 lux. Nothing about the fixture changed except how widely it spread its light.\n\nWhat that means for an event:\n\n1. Compare fixtures at the same beam angle and distance. A higher lumen figure does not help if the light is spread over an area much larger than needed.\n\n2. Specify light levels where they matter. Presenters, faces on camera and performance areas are best planned in lux at that position.\n\n3. Distance counts twice. Moving a fixture further away spreads its light over a larger area as well, so the light on the subject drops quickly.\n\nThe honest limit: the example assumes all the light lands evenly inside the beam circle. Real beams are brighter in the centre and softer at the edge, and some light is lost to optics, so photometric data and a light meter give the real figures.\n\nThe short video shows the same 10,000 lumens landing on a narrow and a wide circle, with the light per square metre computed for each.\n\nFollow Vital Acoustica for more light, explained.\n\n#stagelighting #lightingdesign #eventproduction #liveevents"
+}

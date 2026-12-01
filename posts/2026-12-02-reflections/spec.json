@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-02-reflections",
+  "scene": "reflection",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why does a bare hall *sound so echoey?*",
+  "params": {
+    "wall_x_m": 8,
+    "speaker": [
+      2,
+      2
+    ],
+    "listener": [
+      2,
+      9
+    ],
+    "speed_of_sound": 343
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a bare hall sound so echoey?"
+    },
+    {
+      "id": "mirror",
+      "say": "A hard, flat wall reflects sound the way a mirror reflects light. It leaves at the same angle it arrived."
+    },
+    {
+      "id": "late",
+      "hold": 0.3,
+      "say": "That reflection takes a longer path, so it reaches you a moment after the direct sound."
+    },
+    {
+      "id": "absorb",
+      "hold": 0.3,
+      "say": "Hang heavy drapes over the wall, and much of that energy is soaked up instead of sent back."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "That's why venues use curtains, carpet and soft panels. Fewer reflections, clearer sound."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does a bare hall sound so echoey?\n\nA hard, flat wall reflects sound the way a mirror reflects light: it leaves at the same angle it arrived.\nThat reflection takes a longer path, so it reaches you a moment after the direct sound.\nHang heavy drapes over the wall, and much of that energy is soaked up instead of sent back.\n\nThat's why venues use curtains, carpet and soft panels. Fewer reflections, clearer sound.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#acoustics",
+    "#reflections",
+    "#venuedesign",
+    "#livesound",
+    "#eventdecor",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why does a bare hall sound echoey? Sound reflections explained",
+  "linkedin": "Why does a bare hall sound so echoey?\n\nBecause hard surfaces reflect sound. When a sound wave meets a large, flat, hard wall, such as painted plaster, glass or concrete, almost all of its energy is sent back into the room. Like light in a mirror, it leaves at the same angle it arrived, so you can work out where a reflection will go by imagining a second, mirror-image speaker behind the wall.\n\nThe reflected sound travels further than the direct sound, so it arrives later. In the example in the video, a listener seven metres from a speaker also hears a reflection from a side wall that travels nearly 14 metres, arriving about 20 milliseconds after the direct sound. Many such reflections from walls, floor and ceiling, arriving at different times, blur speech and make music sound muddy.\n\nSoft, porous materials behave differently. Heavy drapes, carpet, upholstered seating and purpose-made acoustic panels let sound into their fibres, where much of the energy is turned into a tiny amount of heat instead of being reflected. Less comes back, and what remains is the clearer direct sound.\n\nWhat that means for an event:\n\n1. Look at the surfaces. Glass walls, marble floors and bare ceilings make for lively, reflective rooms; plan for them early.\n\n2. Soften where you can. Drapes behind the stage or along hard side walls, carpet or rugs, and tablecloths all help, and they often suit the decor anyway.\n\n3. Aim the speakers at the audience. Sound sent at bare walls comes back as reflections; sound aimed at people is largely absorbed by them.\n\nThe honest limit: thin fabrics do little for low frequencies, which need much thicker or specially built treatment. Absorption improves clarity but does not fix everything on its own.\n\nThe short video shows a direct and a reflected path from a speaker to a listener, with the delay computed from the two distances.\n\nFollow Vital Acoustica for more sound, explained.\n\n#acoustics #livesound #eventproduction #venuedesign"
+}
