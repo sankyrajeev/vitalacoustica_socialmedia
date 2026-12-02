@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-03-field-angle",
+  "scene": "field-angle",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Where does a beam of light *actually end?*",
+  "params": {
+    "beam_deg": 20
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Where does a beam of light actually end?"
+    },
+    {
+      "id": "centre",
+      "say": "A beam is brightest in the middle and fades towards the edge. There's no hard line."
+    },
+    {
+      "id": "beam",
+      "hold": 0.3,
+      "say": "The beam angle is measured to where it drops to half the brightness of the centre."
+    },
+    {
+      "id": "field",
+      "hold": 0.3,
+      "say": "The field angle goes further, to where only a tenth is left. For a smooth beam, it can be nearly twice as wide."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So when you plan coverage, check both. The light reaches further than the beam angle suggests."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Where does a beam of light actually end?\n\nA beam is brightest in the middle and fades towards the edge. There's no hard line.\nThe beam angle is measured to where it drops to half the brightness of the centre. The field angle goes further, to where only a tenth is left. For a smooth beam, it can be nearly twice as wide.\n\nSo when you plan coverage, check both. The light reaches further than the beam angle suggests.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#beamangle",
+    "#stagelighting",
+    "#lightingdesign",
+    "#lightingtech",
+    "#photometrics",
+    "#eventproduction"
+  ],
+  "youtube_title": "Beam angle vs field angle: where does a beam end? Light explained",
+  "linkedin": "Where does a beam of light actually end?\n\nMost stage lights do not produce a hard-edged disc. Their light is brightest along the centre and falls away gradually towards the edges, so there is no single obvious boundary. Datasheets therefore describe a beam with two standard angles.\n\nThe beam angle is measured between the points where the intensity has dropped to half of the centre value. The field angle is measured between the points where it has dropped to a tenth. Light still falls between the two, just less of it. For a smooth, bell-shaped beam the field angle is roughly 1.8 times the beam angle, so a light described as 20 degrees can have a field angle of around 36 degrees. Fixtures with hard-edged optics, such as profile spots, have the two angles much closer together; soft washes can spread much further.\n\nWhat that means for an event:\n\n1. Plan coverage with both numbers. The beam angle shows where the light is strong; the field angle shows where it still reaches, including onto screens, walls and audiences where it may not be wanted.\n\n2. Overlap beams for even light. When several fixtures light an area, their beams are usually overlapped so the dimmer edges of one are filled by the next.\n\n3. Compare like with like. Different manufacturers may quote beam or field angle prominently, so check which one is given before comparing fixtures.\n\nThe honest limit: the 1.8 ratio applies to an idealised smooth beam. Real fixtures have their own profiles, which is why photometric data from the manufacturer is the reliable source.\n\nThe short video plots the brightness across a smooth 20 degree beam and marks where the beam angle and field angle fall.\n\nFollow Vital Acoustica for more light, explained.\n\n#stagelighting #lightingdesign #eventproduction #liveevents"
+}

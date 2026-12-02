@@ -36,7 +36,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Boundary gain: why a subwoofer against a wall or on the floor sounds louder in the bass → `posts/2026-11-29-boundary-gain`
 - [x] E — Off-axis sound: why a speaker sounds duller when you stand to its side (high frequencies beam) → `posts/2026-11-30-off-axis`
 
-- [ ] E — Line arrays: why a tall column of speakers loses level more slowly with distance near the stage
+- [x] E — Line arrays: why a tall column of speakers loses level more slowly with distance near the stage → `posts/2026-12-03-line-array`
 - [ ] E — Proximity effect: why a voice gets bassier as the singer moves closer to the microphone
 
 ## Light
@@ -71,5 +71,5 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] K — LED screens: pixel pitch and the closest comfortable viewing distance → `posts/2026-11-29-pixel-pitch`
 - [x] K — Follow spots: how an operator keeps one person lit as they move → `posts/2026-11-30-follow-spot`
 - [x] E — Lumens and lux: light coming out of a fixture vs light landing on the stage → `posts/2026-12-02-lumens-lux`
-- [ ] E — Beam angle and field angle: where the edge of a beam really is
+- [x] E — Beam angle and field angle: where the edge of a beam really is → `posts/2026-12-03-field-angle`
 - [ ] K — Shutters on a profile spot: cutting a beam to fit a lectern, a screen or a doorway

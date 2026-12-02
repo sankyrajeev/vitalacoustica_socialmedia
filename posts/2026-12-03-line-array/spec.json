@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-03-line-array",
+  "scene": "line-array",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why do big shows hang their speakers *in tall columns?*",
+  "params": {
+    "line_m": 6,
+    "points": 240,
+    "f_lo_hz": 1000,
+    "f_hi_hz": 4000,
+    "speed_of_sound": 343,
+    "r_ref_m": 2,
+    "r_max_m": 32
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why do big shows hang their speakers in tall columns?"
+    },
+    {
+      "id": "point",
+      "say": "A single box spreads its sound out in every direction. Each time you double the distance, it drops six decibels."
+    },
+    {
+      "id": "line",
+      "hold": 0.3,
+      "say": "Hang many boxes in a tall, curved line, and the sound spreads out sideways, but much less up and down."
+    },
+    {
+      "id": "compare",
+      "hold": 0.3,
+      "say": "Close to the column, it loses only about three decibels each time the distance doubles."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So the back of the crowd hears a level much closer to the front. That's what a line array is for."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why do big shows hang their speakers in tall columns?\n\nA single box spreads its sound out in every direction. Each time you double the distance, it drops six decibels.\nHang many boxes in a tall line, and the sound spreads out sideways but much less up and down. Close to the column, it loses only about three decibels each time the distance doubles.\n\nSo the back of the crowd hears a level much closer to the front. That's what a line array is for.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#linearray",
+    "#livesound",
+    "#proaudio",
+    "#concertsound",
+    "#soundengineer",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why are concert speakers hung in tall columns? Line arrays explained",
+  "linkedin": "Why do big shows hang their speakers in tall columns?\n\nA single loudspeaker box behaves roughly like a point source: its sound spreads out in all directions in front of it, over a growing sphere. Every time the distance doubles, the same energy covers four times the area, and the level drops by about six decibels. From two metres to 32 metres that adds up to around 24 decibels, a very large difference between the front row and the back.\n\nA line array stacks many boxes in a tall column, usually with a gentle curve. Their sound combines so that, close to the column, it spreads out sideways but much less up and down, more like a cylinder than a sphere. In that region the level falls by only about three decibels per doubling of distance. In the computed example in the video, a six metre column at mid and high frequencies loses about 11 decibels between two and 32 metres, against 24 for a single box. How far this cylindrical region reaches depends on the height of the array and on frequency; further away, every system eventually returns to the six decibel rule.\n\nWhat that means for an event:\n\n1. Even coverage, not just loudness. A line array lets the back of the audience hear a level much closer to the front, without blasting the front rows.\n\n2. Rigging matters. Line arrays need rigging points, weight calculations and qualified riggers, which should be planned with the venue early.\n\n3. Not always the answer. Small rooms and short throws are often better served by well-placed point-source speakers.\n\nThe honest limit: the figures here come from a simplified model of a straight six metre line averaged over 1 to 4 kilohertz. Real arrays are curved, shaped and processed by their designers, and low frequencies behave differently.\n\nThe short video compares the level against distance for a single box and for a six metre column, computed from the sum of their sound waves.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #proaudio #eventproduction #concerts"
+}
