@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-04-shutters",
+  "scene": "shutters",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "How do you light a banner *without spilling light everywhere?*",
+  "params": {
+    "banner_w_m": 4,
+    "banner_h_m": 1.5
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "How do you light a banner without spilling light everywhere?"
+    },
+    {
+      "id": "circle",
+      "say": "A spotlight makes a round beam. To cover a long banner, the circle has to reach all four corners."
+    },
+    {
+      "id": "spill",
+      "hold": 0.3,
+      "say": "More than half of that light misses, landing on the walls and curtains around it."
+    },
+    {
+      "id": "shut",
+      "hold": 0.3,
+      "say": "A profile spot has four metal shutters inside. Slide them in, and the beam becomes a sharp-edged rectangle."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Light only where it's wanted. That's what shutters are for."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "How do you light a banner without spilling light everywhere?\n\nA spotlight makes a round beam. To cover a long banner, the circle has to reach all four corners, and more than half of that light misses, landing on the walls and curtains around it.\nA profile spot has four metal shutters inside. Slide them in, and the beam becomes a sharp-edged rectangle.\n\nLight only where it's wanted. That's what shutters are for.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#profilespot",
+    "#stagelighting",
+    "#lightingdesign",
+    "#eventlighting",
+    "#lightingtech",
+    "#eventproduction"
+  ],
+  "youtube_title": "How do you light a banner without spill? Profile spot shutters explained",
+  "linkedin": "How do you light a banner, a lectern or a doorway without spilling light all around it?\n\nA spotlight naturally makes a round beam. To cover a rectangular target completely, that circle has to reach the corners, which means it also lights a lot of what is around the target. In the example in the video, a circle just large enough to cover a four by one and a half metre banner puts about 58 per cent of its light outside the banner, onto the walls, drapes and anything else nearby.\n\nProfile spots solve this with shutters. Inside the fixture, at the point where the image is focused, sit four metal blades that can be pushed into the beam from each side and angled. They cut the circle to a straight-edged shape, and because they sit at the focal point, the edges are sharp on the target. Push them in to the edges of the banner and the beam becomes a rectangle that fits it.\n\nWhat that means for an event:\n\n1. Light the subject, not the room. Banners, sponsor logos, lecterns, doorways and artwork look cleaner when the light stops at their edges.\n\n2. Protect what should stay dark. Shutters keep light off projection screens, LED walls, audiences and camera positions.\n\n3. Choose the right fixture. Shuttering needs a profile spot or a moving head with a framing system; wash lights and Fresnels cannot produce a hard edge.\n\nThe honest limit: shutters waste the light they block, and setting them takes time with the target in place. For many small targets, careful focusing is part of the plot.\n\nThe short video shows a round beam on a banner, the share of light that misses it, and the shutters cutting the beam to fit.\n\nFollow Vital Acoustica for more light, explained.\n\n#stagelighting #lightingdesign #eventproduction #corporateevents"
+}

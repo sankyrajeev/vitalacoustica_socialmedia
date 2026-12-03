@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-04-proximity",
+  "scene": "proximity",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why does a voice sound deeper *when the singer moves in close?*",
+  "params": {
+    "d_far_m": 1.0,
+    "d_near_m": 0.05,
+    "speed_of_sound": 343
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a voice sound deeper when the singer moves in close?"
+    },
+    {
+      "id": "effect",
+      "say": "Most vocal mics are directional, and up close they boost the low notes. It's called the proximity effect."
+    },
+    {
+      "id": "curve",
+      "hold": 0.3,
+      "say": "At a metre away the sound is balanced. At five centimetres, the bass comes up by more than ten decibels."
+    },
+    {
+      "id": "use",
+      "hold": 0.3,
+      "say": "Singers use it for a warm, intimate sound. Engineers watch it, because it can turn a voice muddy."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Same mic, same voice. Only the distance changed."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does a voice sound deeper when the singer moves in close?\n\nMost vocal mics are directional, and up close they boost the low notes. It's called the proximity effect.\nAt a metre away the sound is balanced. At five centimetres, the bass comes up by more than ten decibels.\nSingers use it for a warm, intimate sound. Engineers watch it, because it can turn a voice muddy.\n\nSame mic, same voice. Only the distance changed.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#microphone",
+    "#proximityeffect",
+    "#livesound",
+    "#vocals",
+    "#soundengineer",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why does a voice get deeper close to the mic? The proximity effect explained",
+  "linkedin": "Why does a voice sound deeper when the singer moves in close to the microphone?\n\nBecause of the proximity effect. Most vocal microphones used on stage are directional, usually cardioid, so that they pick up the singer and reject sound from behind. They achieve that by responding partly to the difference in pressure between the front and the back of the capsule. Close to a sound source, the sound waves are still spreading out strongly, and that pressure difference grows much more at low frequencies than at high ones. The result is a rise in the bass that increases as the source gets closer.\n\nThe effect is large. For an ideal cardioid microphone at 100 hertz, the bass lift is less than half a decibel at one metre, around six decibels at 15 centimetres, and about 15 decibels at five centimetres, as computed in the video. Omnidirectional microphones, which respond only to pressure, do not show it.\n\nWhat that means for an event:\n\n1. It is a tool. Experienced singers and presenters move closer for warmth and intimacy and back off for loud passages, using the effect deliberately.\n\n2. It needs managing. An inexperienced speaker holding the microphone against their lips can sound boomy and unclear, so engineers use EQ or a high-pass filter to keep the low end under control.\n\n3. Consistency helps. Asking presenters to keep a steady distance from the microphone makes the sound far more even throughout a speech.\n\nThe honest limit: the figures are for an idealised cardioid model. Real microphones are designed with their own tuning, and many vocal models deliberately reduce their low end to compensate for close use.\n\nThe short video shows the bass lift of an ideal cardioid microphone as the voice moves from one metre to five centimetres.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #eventproduction #microphones #soundengineering"
+}
