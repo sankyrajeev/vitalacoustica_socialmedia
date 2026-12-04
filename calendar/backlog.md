@@ -39,7 +39,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Line arrays: why a tall column of speakers loses level more slowly with distance near the stage → `posts/2026-12-03-line-array`
 - [x] E — Proximity effect: why a voice gets bassier as the singer moves closer to the microphone → `posts/2026-12-04-proximity`
 
-- [ ] E — Sample rate: why 48,000 samples a second is enough to capture everything we hear
+- [x] E — Sample rate: why 48,000 samples a second is enough to capture everything we hear → `posts/2026-12-05-sample-rate`
 - [ ] E — Two microphones on one voice: why the sound turns hollow (comb filtering)
 - [ ] K — Gain staging: keeping the signal well above the hiss and below the ceiling
 
@@ -77,5 +77,5 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Lumens and lux: light coming out of a fixture vs light landing on the stage → `posts/2026-12-02-lumens-lux`
 - [x] E — Beam angle and field angle: where the edge of a beam really is → `posts/2026-12-03-field-angle`
 - [x] K — Shutters on a profile spot: cutting a beam to fit a lectern, a screen or a doorway → `posts/2026-12-04-shutters`
-- [ ] K — Strobes and safety: why flash rates are kept low for photosensitive guests (no flashing in the video itself)
+- [x] K — Strobes and safety: why flash rates are kept low for photosensitive guests (no flashing in the video itself) → `posts/2026-12-05-strobe-safety`
 - [ ] E — Why beams look brightest when you look towards the light: haze scatters light mostly forwards
