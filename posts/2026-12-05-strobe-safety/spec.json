@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-05-strobe-safety",
+  "scene": "strobe-safety",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why do venues *post a warning* when strobes are used?",
+  "params": {
+    "rate_start": 12,
+    "rate_end": 2,
+    "band_low": 3,
+    "band_high": 30,
+    "broadcast_limit": 3,
+    "axis_max": 40
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why do venues post a warning when strobe lights are used?"
+    },
+    {
+      "id": "risk",
+      "say": "For some people with photosensitive epilepsy, flashing light can trigger a seizure."
+    },
+    {
+      "id": "range",
+      "hold": 0.3,
+      "say": "The flash rates most likely to do it are roughly three to thirty a second."
+    },
+    {
+      "id": "practice",
+      "hold": 0.3,
+      "say": "So careful crews keep strobes slow and short, and warn guests at the door."
+    },
+    {
+      "id": "limit",
+      "hold": 0.3,
+      "say": "Broadcasters, for example, allow no more than three flashes a second."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "The effect can stay. The rate and the warning are choices."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why do venues post a warning when strobe lights are used?\n\nFor some people with photosensitive epilepsy, flashing light can trigger a seizure.\nThe flash rates most likely to do it are roughly three to thirty a second.\nSo careful crews keep strobes slow and short, and warn guests at the door.\n\nThe effect can stay. The rate and the warning are choices.\n\nThis video contains no flashing.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#strobe",
+    "#stagelighting",
+    "#eventsafety",
+    "#lightingdesign",
+    "#eventlighting",
+    "#eventproduction"
+  ],
+  "youtube_title": "Strobe lights and photosensitive epilepsy: why the flash rate matters",
+  "linkedin": "Why do venues post a warning when strobe lights are used?\n\nBecause for some people with photosensitive epilepsy, flashing or flickering light can trigger a seizure. It is a small share of people with epilepsy, but at a public event you rarely know who is in the room, and many people do not know they are sensitive until it happens.\n\nThe flash rate matters most. Rates of roughly three to thirty flashes a second are the range most often linked to seizures, and the risk also grows when the flashes are bright and fill a large part of what a person sees. That is why broadcasters, for example, work to guidelines that allow no more than three flashes in any one second.\n\nWhat that means for an event:\n\n1. Choose the rate deliberately. A strobe does not have to run fast to have impact. Slow, single hits timed to the music keep the effect while staying out of the riskiest range.\n\n2. Keep it short. Brief moments of strobe, rather than long sequences, reduce how long anyone is exposed.\n\n3. Warn people. A clear notice at the entrance and on tickets lets guests who are affected decide for themselves, and lets them look away or step out.\n\n4. Mind the rest of the rig. Fast chases, flickering LED effects and screen content can flash too, not only strobes.\n\nThe honest limit: there is no rate that is safe for everyone, and these points reduce risk rather than remove it. Venues and organisers should follow local guidance and the advice of their safety officer.\n\nThe short video shows the flash-rate range on a chart and contains no flashing.\n\nFollow Vital Acoustica for more light, explained.\n\n#eventsafety #stagelighting #eventproduction #lightingdesign"
+}

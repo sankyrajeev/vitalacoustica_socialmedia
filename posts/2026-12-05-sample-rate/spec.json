@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-05-sample-rate",
+  "scene": "sample-rate",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "How can 48,000 numbers a second *hold every sound we hear?*",
+  "params": {
+    "fs": 48000,
+    "f_start": 2000,
+    "f_end": 20000,
+    "window_ms": 0.5,
+    "hearing_top": 20000
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "How can 48,000 numbers a second hold every sound we hear?"
+    },
+    {
+      "id": "sample",
+      "say": "Digital audio measures the sound wave at regular instants. Each measurement is a sample."
+    },
+    {
+      "id": "rule",
+      "hold": 0.3,
+      "say": "The rule: take more than two samples for every cycle of the highest pitch."
+    },
+    {
+      "id": "hear",
+      "hold": 0.3,
+      "say": "Human hearing tops out around 20 kilohertz. 48,000 samples a second covers up to 24."
+    },
+    {
+      "id": "rebuild",
+      "hold": 0.3,
+      "say": "On playback, the wave is rebuilt smoothly between the samples, not as steps."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Twice the highest pitch, plus a margin. That is the whole trick."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "How can 48,000 numbers a second hold every sound we hear?\n\nDigital audio measures the sound wave at regular instants. Each measurement is a sample.\nThe rule: take more than two samples for every cycle of the highest pitch.\nHuman hearing tops out around 20 kilohertz. 48,000 samples a second covers up to 24.\n\nTwice the highest pitch, plus a margin. That is the whole trick.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#digitalaudio",
+    "#samplerate",
+    "#livesound",
+    "#audioengineering",
+    "#soundengineer",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why 48 kHz is enough: sample rate explained in 30 seconds",
+  "linkedin": "How can 48,000 numbers a second hold every sound we hear?\n\nEvery digital mixing desk, wireless system and playback machine at an event turns sound into numbers. It does this by measuring the sound wave at regular instants. Each measurement is a sample, and the number of samples taken per second is the sample rate. The standard for live sound and video is 48,000 a second, written 48 kHz.\n\nWhy is that enough? The sampling theorem says a wave can be captured completely if you take more than two samples for each cycle of its highest frequency. Human hearing tops out at around 20 kilohertz, and lower than that for most adults. At 48 kHz the limit is 24 kilohertz, so the whole audible range fits with a margin to spare. On playback, the converter rebuilds a smooth wave between the samples, not a staircase, which is why a well-made digital system sounds continuous.\n\nWhat that means for an event:\n\n1. Match the rate. Desks, stage boxes, wireless receivers and recorders on one digital network all need to run at the same sample rate, usually 48 kHz, or they will not connect cleanly.\n\n2. Plan for video. 48 kHz is the standard rate for video, so it avoids conversion when audio is sent to cameras, streams or recordings.\n\n3. Higher rates have a cost. 96 kHz systems exist and some engineers prefer them, but they double the data on the network and the load on processing, which can reduce the number of channels available.\n\nThe honest limit: the margin above 20 kilohertz is not wasted. Converters need it for the filter that removes anything above the limit before sampling, and that filter is where designs differ.\n\nThe short video shows a tone rising to 20 kilohertz, sampled 48,000 times a second and rebuilt between the samples.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #digitalaudio #eventproduction #audioengineering"
+}
