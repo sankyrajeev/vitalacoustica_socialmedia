@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-06-haze-forward",
+  "scene": "haze-forward",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why does a beam look brightest *when you look towards the light?*",
+  "params": {
+    "g": 0.8,
+    "theta_start": 90,
+    "theta_back": 155,
+    "theta_front": 20
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a beam look brightest when you look towards the light?"
+    },
+    {
+      "id": "scatter",
+      "say": "You see a beam by the light that tiny haze droplets throw towards your eyes."
+    },
+    {
+      "id": "forward",
+      "hold": 0.3,
+      "say": "Fine droplets throw most of it forwards, only a little to the side, and even less back."
+    },
+    {
+      "id": "look",
+      "hold": 0.3,
+      "say": "So from the side, the beam is faint. Turn towards the source, and it glows."
+    },
+    {
+      "id": "use",
+      "hold": 0.3,
+      "say": "That's why beams aimed out over the crowd, or towards a camera, look so strong."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Same beam, same haze. Only where you stand changed."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why does a beam look brightest when you look towards the light?\n\nYou see a beam by the light that tiny haze droplets throw towards your eyes.\nFine droplets throw most of it forwards, only a little to the side, and even less back.\nSo from the side, the beam is faint. Turn towards the source, and it glows.\n\nSame beam, same haze. Only where you stand changed.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#haze",
+    "#beamlight",
+    "#stagelighting",
+    "#lightingdesign",
+    "#eventlighting",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why beams look brightest when you face the light: haze scattering explained",
+  "linkedin": "Why does a lighting beam look brightest when you look towards the light?\n\nA beam in the air is only visible because something in the air sends some of its light towards your eyes. At events that something is haze: a fine mist of tiny droplets. Each droplet scatters a little of the light that passes through it, and the beam you see is the sum of all that scattered light along its length.\n\nDroplets of that size do not scatter light evenly in every direction. Most of it carries on roughly the way it was going, a smaller part goes out to the side, and less still comes back towards the fixture. So the same beam in the same haze can look faint from the side and glowing when you stand where it is heading, looking back towards the source. The video shows this with a standard scattering model for fine droplets, as the viewer walks around the beam.\n\nWhat that means for an event:\n\n1. Think about where people stand. Beam looks are strongest for the audience when the beams travel out towards them, and weaker for guests watching from the side.\n\n2. Think about the camera. A camera looking back into the beams will see far more beam than one shooting across them, which matters for streams and event films.\n\n3. Check from the real positions. Focus and haze levels judged from the lighting desk may look different from the front rows, the balcony or the camera platform.\n\nThe honest limit: the exact figures depend on the haze fluid, droplet size and how dense the haze is, so the model in the video shows the shape of the effect rather than a measurement. Too much haze also softens everything, whichever way you look.\n\nThe short video shows a beam seen from behind, from the side and from in front, with the scattering pattern alongside.\n\nFollow Vital Acoustica for more light, explained.\n\n#stagelighting #lightingdesign #eventproduction #eventlighting"
+}

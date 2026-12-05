@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-06-two-mics",
+  "scene": "two-mics",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why can two mics on one voice *sound worse than one?*",
+  "params": {
+    "mic_spacing_m": 0.2,
+    "speaker_dist_m": 0.4,
+    "shift_max_m": 0.25,
+    "speed_of_sound": 343
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why can two microphones on one voice sound worse than one?"
+    },
+    {
+      "id": "paths",
+      "say": "The voice reaches each mic at a slightly different moment."
+    },
+    {
+      "id": "mix",
+      "hold": 0.3,
+      "say": "Mix them together, and at some pitches the two copies cancel, while at others they add up."
+    },
+    {
+      "id": "move",
+      "hold": 0.3,
+      "say": "As the speaker leans to one side, the dips slide across the voice, and it sounds hollow."
+    },
+    {
+      "id": "fix",
+      "hold": 0.3,
+      "say": "That's why a lectern gets one live mic, or two mics placed right together."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Same voice, same mics. Only the timing changed."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why can two microphones on one voice sound worse than one?\n\nThe voice reaches each mic at a slightly different moment.\nMix them together, and at some pitches the two copies cancel, while at others they add up.\nAs the speaker leans to one side, the dips slide across the voice, and it sounds hollow.\n\nSame voice, same mics. Only the timing changed.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#combfiltering",
+    "#microphone",
+    "#livesound",
+    "#audioengineering",
+    "#soundengineer",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why two mics on one voice sound hollow: comb filtering explained",
+  "linkedin": "Why can two microphones on one voice sound worse than one?\n\nIt happens at lecterns, panel tables and interviews more often than people expect. Two microphones pick up the same person, both are turned up, and the voice starts to sound thin, hollow or phasey.\n\nThe cause is timing. Unless the person is exactly the same distance from both microphones, their voice arrives at one slightly later than the other. When the two signals are mixed, some frequencies arrive in step and add up, while others arrive out of step and cancel. On a frequency chart the result looks like the teeth of a comb, which is why it is called comb filtering. In the example in the video, a speaker 40 centimetres from two microphones set 20 centimetres apart only needs to lean a little to one side for the first dip to land in the middle of the speech range. As they move, the dips slide up and down, which is what makes the sound swirl.\n\nWhat that means for an event:\n\n1. One voice, one open microphone. Where a lectern has two microphones, engineers often keep one live and the other as a spare.\n\n2. If both must be live, put the capsules right together, so the voice reaches them at almost the same moment and the dips move above the range that matters for speech.\n\n3. Mute what is not in use. On panels, microphones of people who are not speaking still pick up the person who is, so muting or careful gain makes speech clearer.\n\nThe honest limit: the depth of the dips depends on how equal the two levels are. When one microphone is much closer or much louder, the effect is milder, which is the idea behind keeping other microphones well away from each source.\n\nThe short video shows the path difference and the combined frequency response, computed as the speaker moves.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #audioengineering #eventproduction #corporateevents"
+}
