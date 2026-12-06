@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-07-gain-staging",
+  "scene": "gain-staging",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why do engineers fuss over *the very first gain knob?*",
+  "params": {
+    "source_peak_db": -50,
+    "noise_floor_db": -90,
+    "output_peak_db": -6,
+    "gain_good": 40,
+    "gain_low": 10,
+    "gain_hot": 55
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why do sound engineers fuss over the very first gain knob?"
+    },
+    {
+      "id": "stages",
+      "say": "A signal passes through several stages, and each one adds a little hiss of its own."
+    },
+    {
+      "id": "low",
+      "hold": 0.3,
+      "say": "Set the first gain too low, and the signal must be boosted later, lifting the hiss with it."
+    },
+    {
+      "id": "high",
+      "hold": 0.3,
+      "say": "Set it too high, and the peaks hit the ceiling and clip."
+    },
+    {
+      "id": "right",
+      "hold": 0.3,
+      "say": "Get it right at the start, and every stage has room above and below."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Well above the hiss. Safely below the ceiling."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why do sound engineers fuss over the very first gain knob?\n\nA signal passes through several stages, and each one adds a little hiss of its own.\nSet the first gain too low, and the signal must be boosted later, lifting the hiss with it.\nSet it too high, and the peaks hit the ceiling and clip.\n\nWell above the hiss. Safely below the ceiling.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#gainstaging",
+    "#mixingdesk",
+    "#livesound",
+    "#audioengineering",
+    "#soundengineer",
+    "#eventproduction"
+  ],
+  "youtube_title": "Gain staging explained: why the first gain knob matters most",
+  "linkedin": "Why do sound engineers fuss over the very first gain knob on the desk?\n\nEvery signal at an event, from a microphone to a playback machine, passes through a chain of stages before it reaches the speakers: the preamp, the channel processing, the mix bus, the output and the amplifiers. Each stage has two limits. At the bottom is its own small amount of noise, the hiss. At the top is a ceiling it cannot go past without clipping, which flattens the peaks of the sound and makes it harsh.\n\nGain staging means setting the level at each step so the signal sits well above the hiss and safely below the ceiling. The first stage matters most. If the input gain is set too low, the signal has to be boosted later to reach the right volume, and that boost lifts the hiss picked up along the way. In the simple two-stage example in the video, setting the first gain 30 decibels too low costs about 28 decibels of distance between signal and hiss at the output. Set it too high and the peaks clip at the very first step, and nothing later in the chain can undo that.\n\nWhat that means for an event:\n\n1. Line check with real levels. Gain is set while the performer sings, speaks or plays as loudly as they will in the show, not with a quiet test.\n\n2. Leave headroom. Engineers aim for strong levels with space above for the loudest moments, rather than running everything close to the ceiling.\n\n3. Use the faders to mix, not to fix. When gain is set well, faders sit near their normal working position and small moves make a clear difference.\n\nThe honest limit: modern digital desks have very low noise, so mistakes are more forgiving than they once were, but clipping at the input is still permanent.\n\nThe short video shows the level and the hiss through two stages as the first gain changes.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #audioengineering #eventproduction #soundengineering"
+}

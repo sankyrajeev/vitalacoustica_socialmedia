@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-07-grazing-light",
+  "scene": "grazing-light",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why does a plain wall show every bump *when it's lit from the side?*",
+  "params": {
+    "angle_front": 0,
+    "angle_graze": 82,
+    "bump_height": 0.03,
+    "bump_period": 1.0
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a plain wall suddenly show every bump when it's lit from the side?"
+    },
+    {
+      "id": "front",
+      "say": "Light from straight in front meets every part at almost the same angle, so the wall looks flat."
+    },
+    {
+      "id": "graze",
+      "hold": 0.3,
+      "say": "Move the light close to the wall, and each tiny slope faces it a little more, or a little less."
+    },
+    {
+      "id": "shadow",
+      "hold": 0.3,
+      "say": "Bumps cast long shadows, and the texture leaps out."
+    },
+    {
+      "id": "use",
+      "hold": 0.3,
+      "say": "Designers graze stone and brick to show them off, and avoid it on tired walls."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Same wall, same light. Only the angle changed."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why does a plain wall suddenly show every bump when it's lit from the side?\n\nLight from straight in front meets every part at almost the same angle, so the wall looks flat.\nMove the light close to the wall, and each tiny slope faces it a little more, or a little less.\nBumps cast long shadows, and the texture leaps out.\n\nSame wall, same light. Only the angle changed.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#grazinglight",
+    "#architecturallighting",
+    "#lightingdesign",
+    "#eventlighting",
+    "#venuelighting",
+    "#eventproduction"
+  ],
+  "youtube_title": "Grazing light explained: why side lighting shows every texture",
+  "linkedin": "Why does a plain wall suddenly show every bump when it is lit from the side?\n\nA surface looks bright or dark depending on how directly it faces the light. A patch facing the light square on catches the most; a patch tilted away catches less. When a wall is lit from straight in front, every small slope in its surface is tilted only a little away from the light, and a small tilt barely changes how much light it catches. The whole wall comes out an even brightness and looks flat.\n\nMove the light close to the wall so that it skims along the surface, and the same small slopes now make a large difference. A slope facing the fixture is lit strongly, a slope facing away is lit weakly, and the bumps begin to cast shadows that stretch across the surface. This is called grazing. The video computes the brightness across a gently textured wall as the light moves from straight in front to a steep angle, and the contrast in the texture rises from almost nothing to strong highlights and shadows.\n\nWhat that means for an event:\n\n1. Show off good surfaces. Stone, brick, timber, drapes and textured backdrops come alive with grazing light from fixtures placed close to the base or top of the wall.\n\n2. Hide imperfect ones. Patched plaster, creased fabric and uneven panels look worse under grazing light. Light them from further back and more squarely instead.\n\n3. Think about screens and banners. Flat printed surfaces are best lit fairly evenly from the front, so that creases and seams do not catch the light.\n\nThe honest limit: grazing light also falls off quickly along the wall, so long surfaces need several fixtures or careful aiming to stay even from top to bottom.\n\nThe short video shows the same wall lit from the front and then from the side, with the brightness computed across its surface.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #eventlighting #eventproduction #venuedesign"
+}
