@@ -42,7 +42,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Sample rate: why 48,000 samples a second is enough to capture everything we hear → `posts/2026-12-05-sample-rate`
 - [x] E — Two microphones on one voice: why the sound turns hollow (comb filtering) → `posts/2026-12-06-two-mics`
 - [x] K — Gain staging: keeping the signal well above the hiss and below the ceiling → `posts/2026-12-07-gain-staging`
-- [ ] E — Why bass gets through walls: a wall blocks high notes far better than low ones
+- [x] E — Why bass gets through walls: a wall blocks high notes far better than low ones → `posts/2026-12-08-bass-walls`
 - [ ] K — Aiming speakers: why the boxes are tilted down at the audience, not out over their heads
 
 ## Light
@@ -82,5 +82,5 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] K — Strobes and safety: why flash rates are kept low for photosensitive guests (no flashing in the video itself) → `posts/2026-12-05-strobe-safety`
 - [x] E — Why beams look brightest when you look towards the light: haze scatters light mostly forwards → `posts/2026-12-06-haze-forward`
 - [x] E — Grazing light: why a wall lit from a steep angle shows every texture → `posts/2026-12-07-grazing-light`
-- [ ] E — Projection brightness: why a screen twice as wide needs four times the light
-- [ ] K — Lighting a backdrop for silhouettes: light behind, nothing in front
+- [ ] E — Projection brightness: why a screen twice as wide needs four times the light *(skipped 2026-12-08: too close to the lumens-and-lux post of 2 Dec; use from mid-December)*
+- [x] K — Lighting a backdrop for silhouettes: light behind, nothing in front → `posts/2026-12-08-silhouette`

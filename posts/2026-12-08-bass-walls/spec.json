@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-08-bass-walls",
+  "scene": "bass-walls",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why does the bass from next door *come through the wall?*",
+  "params": {
+    "wall_kg_m2": 200,
+    "level_in_db": 100,
+    "f_low": 63,
+    "f_high": 4000
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does the bass from next door come through the wall, but not the words?"
+    },
+    {
+      "id": "mass",
+      "say": "A solid wall blocks sound mostly by its weight. A heavy wall is hard to shake."
+    },
+    {
+      "id": "pitch",
+      "hold": 0.3,
+      "say": "High notes try to shake it fast, and it barely moves. Low notes push slowly, and it gives way."
+    },
+    {
+      "id": "numbers",
+      "hold": 0.3,
+      "say": "For every octave lower, about six decibels more gets through."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So the beat escapes, and the words stay inside."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does the bass from next door come through the wall, but not the words?\n\nA solid wall blocks sound mostly by its weight. A heavy wall is hard to shake.\nHigh notes try to shake it fast, and it barely moves. Low notes push slowly, and it gives way.\nFor every octave lower, about six decibels more gets through.\n\nSo the beat escapes, and the words stay inside.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#soundproofing",
+    "#bass",
+    "#acoustics",
+    "#livesound",
+    "#venuedesign",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why bass gets through walls: the mass law explained",
+  "linkedin": "Why does the bass from the venue next door come through the wall, while the words do not?\n\nA solid wall blocks sound mainly by its weight. Sound arriving at the wall pushes on it, and to pass through, it has to make the wall move. A heavy wall resists being shaken, and it resists fast shaking far more than slow shaking. High notes push back and forth thousands of times a second, and the wall barely responds. Low notes push slowly, and the same wall moves enough to pass a good share of the sound to the other side.\n\nAcousticians describe this with the mass law: for a simple solid wall, the sound it stops rises by about six decibels for every doubling of frequency, and by the same amount for every doubling of the wall's weight. For the 200 kilograms per square metre wall in the video, roughly a solid masonry wall, that works out at around 35 decibels of reduction at 63 hertz and over 70 at 4,000 hertz. That gap is why the kick drum and bass line reach the next room while the vocals do not.\n\nWhat that means for an event:\n\n1. Neighbours hear the bass. Noise complaints from nearby homes, hotel rooms and other halls are almost always about the low end, so sub levels and placement matter most.\n\n2. Partitions are not walls. Folding partitions between banquet halls are much lighter than solid walls, so two events side by side will hear each other's music.\n\n3. Ask early. If a venue has another event next door, plan levels and timings with the venue before the day.\n\nThe honest limit: the mass law is a simplification. Real walls have weak spots at certain frequencies, and sound also travels around walls through floors, ceilings, doors and ducts.\n\nThe short video shows the computed reduction of a simple heavy wall as the pitch changes.\n\nFollow Vital Acoustica for more sound, explained.\n\n#acoustics #livesound #eventproduction #venuedesign"
+}

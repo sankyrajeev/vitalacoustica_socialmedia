@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-08-silhouette",
+  "scene": "silhouette",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "How do you turn a performer into *a pure black shape?*",
+  "params": {
+    "backdrop_lux": 300,
+    "backdrop_reflect": 0.8,
+    "figure_reflect": 0.4,
+    "front_lux_start": 300,
+    "front_lux_end": 0,
+    "spill_lux": 5
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "How do you turn a performer into a pure black shape on stage?"
+    },
+    {
+      "id": "backdrop",
+      "say": "Light the backdrop brightly, from above or below, and keep that light off the performer."
+    },
+    {
+      "id": "front",
+      "hold": 0.3,
+      "say": "Then take away the front light. Now the figure sends almost no light towards you."
+    },
+    {
+      "id": "contrast",
+      "hold": 0.3,
+      "say": "Against the glowing backdrop, it reads as a sharp, dark outline."
+    },
+    {
+      "id": "keep",
+      "hold": 0.3,
+      "say": "Keep the performer well clear of the backdrop, so its light doesn't spill onto them."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Light behind. Nothing in front."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "How do you turn a performer into a pure black shape on stage?\n\nLight the backdrop brightly, from above or below, and keep that light off the performer.\nThen take away the front light. Now the figure sends almost no light towards you.\nAgainst the glowing backdrop, it reads as a sharp, dark outline.\n\nLight behind. Nothing in front.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#silhouette",
+    "#stagelighting",
+    "#lightingdesign",
+    "#eventlighting",
+    "#cyclorama",
+    "#eventproduction"
+  ],
+  "youtube_title": "How stage silhouettes work: light behind, nothing in front",
+  "linkedin": "How do you turn a performer into a pure black shape on stage?\n\nA silhouette is not made by lighting the performer. It is made by lighting what is behind them, and making sure nothing lights them from the front.\n\nThe backdrop, often a white or pale cloth called a cyclorama, is lit evenly by fixtures placed along its top or along the floor at its base. That light is aimed so that it stays on the cloth and off the stage in front of it. Then the front light is taken away. With nothing lighting the side of the performer that faces the audience, they send almost no light towards anyone watching, and against the bright cloth they appear as a dark outline. In the example in the video, the backdrop goes from about twice as bright as the performer to more than a hundred times brighter as the front light fades out.\n\nWhat that means for an event:\n\n1. Leave space. The performer needs to stand well in front of the backdrop, a few metres where the stage allows, so its light and the fixtures lighting it do not spill onto them.\n\n2. Choose the cloth. A smooth, seamless, pale surface lit evenly gives the cleanest outline. Creases, seams and hot spots draw the eye away from the shape.\n\n3. Plan the moment. Silhouettes work well for entrances, reveals and dance pieces, but nobody can see faces, so they are not for speeches or award presentations.\n\nThe honest limit: in many venues, spill from other fixtures, screens and exit signs means a perfect black is hard to reach. The effect depends on the contrast, so the darker the room around the stage, the stronger it reads.\n\nThe short video shows the computed brightness of the backdrop and the figure as the front light fades.\n\nFollow Vital Acoustica for more light, explained.\n\n#stagelighting #lightingdesign #eventproduction #eventlighting"
+}
