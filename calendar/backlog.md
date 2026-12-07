@@ -84,3 +84,5 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Grazing light: why a wall lit from a steep angle shows every texture → `posts/2026-12-07-grazing-light`
 - [ ] E — Projection brightness: why a screen twice as wide needs four times the light *(skipped 2026-12-08: too close to the lumens-and-lux post of 2 Dec; use from mid-December)*
 - [x] K — Lighting a backdrop for silhouettes: light behind, nothing in front → `posts/2026-12-08-silhouette`
+- [ ] E — Mirror ball: why each reflected spot sweeps the room twice as fast as the ball turns
+- [ ] E — LED screens from the side: why the picture dims and shifts at wide viewing angles
