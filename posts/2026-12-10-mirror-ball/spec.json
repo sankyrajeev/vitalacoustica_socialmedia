@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-10-mirror-ball",
+  "scene": "mirror-ball",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why do mirror ball spots *race around the room?*",
+  "params": {
+    "ball_deg_per_s": 6,
+    "facets": 24,
+    "wall_m_near": 4,
+    "wall_m_far": 8
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why do mirror ball spots race around the room, when the ball itself turns so slowly?"
+    },
+    {
+      "id": "light",
+      "say": "A spotlight hits the ball, and each small mirror throws back a spot of its own."
+    },
+    {
+      "id": "rule",
+      "hold": 0.4,
+      "say": "Turn a mirror by ten degrees, and its reflection swings by twenty."
+    },
+    {
+      "id": "sweep",
+      "hold": 0.3,
+      "say": "So the spots from the middle of the ball sweep the room twice as fast as it turns."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "And the further away the wall, the faster each spot crosses it."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why do mirror ball spots race around the room, when the ball itself turns so slowly?\n\nA spotlight hits the ball, and each small mirror throws back a spot of its own.\nTurn a mirror by ten degrees, and its reflection swings by twenty.\nSo the spots from the middle of the ball sweep the room twice as fast as it turns.\n\nAnd the further away the wall, the faster each spot crosses it.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#mirrorball",
+    "#stagelighting",
+    "#lightingdesign",
+    "#eventlighting",
+    "#discoball",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why mirror ball spots move so fast: the double-angle rule",
+  "linkedin": "Why do the spots from a mirror ball race around the room, when the ball itself turns so slowly?\n\nA mirror ball is a sphere covered in small flat mirrors. A spotlight is aimed at it, and every mirror the light falls on reflects its own small beam, which lands as a spot on the walls, the ceiling and the guests. The movement comes from a simple rule of reflection: when a mirror turns by a certain angle, the beam it reflects turns by twice that angle. Turn a mirror by ten degrees and its reflection swings by twenty.\n\nSo as the ball rotates, the spots from the mirrors around its middle sweep the room at twice the speed of the ball. And because a spot moves across a surface in proportion to how far away that surface is, the spots cross a distant wall faster than a near one. In the video, with the ball turning once a minute, a spot moves across a wall four metres away at about 0.8 metres a second, and across a wall eight metres away at about 1.7.\n\nWhat that means for an event:\n\n1. A slow motor is enough. Because the effect is doubled, a ball turning once a minute or so already fills a room with movement.\n\n2. The light matters as much as the ball. The spots only exist where a narrow, bright beam falls on the mirrors, so the spotlight's position and focus decide where they land.\n\n3. Big rooms move faster. In a large hall the same ball sends spots across the far walls quickly, so a slower speed often looks calmer.\n\nThe honest limit: the double-angle rule is exact for mirrors around the middle of the ball with light coming from the side. Mirrors nearer the top and bottom move their spots in more complicated paths.\n\nThe short video shows the computed reflections from the middle of a turning ball.\n\nFollow Vital Acoustica for more light, explained.\n\n#stagelighting #lightingdesign #eventlighting #eventproduction"
+}

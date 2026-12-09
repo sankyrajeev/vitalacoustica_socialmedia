@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-10-speaker-aim",
+  "scene": "speaker-aim",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why are event speakers *tilted down at the crowd?*",
+  "params": {
+    "speaker_height_m": 5.0,
+    "ear_height_m": 1.2,
+    "front_row_m": 3,
+    "back_row_m": 25,
+    "back_wall_m": 28,
+    "ceiling_m": 7,
+    "minus6_at_deg": 40
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why are event speakers tilted down at the crowd, not pointed straight out?"
+    },
+    {
+      "id": "beam",
+      "say": "A speaker throws most of its sound in a cone around where it points."
+    },
+    {
+      "id": "flat",
+      "hold": 0.3,
+      "say": "Aimed straight out from up high, the loudest part flies over everyone, and bounces off the back wall as echo."
+    },
+    {
+      "id": "tilt",
+      "hold": 0.4,
+      "say": "Tilt it down until it points at the back row, and more of the sound lands on people."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "They soak it up, so less comes back, and the words stay clear."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why are event speakers tilted down at the crowd, not pointed straight out?\n\nA speaker throws most of its sound in a cone around where it points.\nAimed straight out from up high, the loudest part flies over everyone, and bounces off the back wall as echo.\nTilt it down until it points at the back row, and more of the sound lands on people.\n\nThey soak it up, so less comes back, and the words stay clear.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#livesound",
+    "#pasystem",
+    "#acoustics",
+    "#soundengineer",
+    "#eventproduction",
+    "#venuedesign"
+  ],
+  "youtube_title": "Why event speakers are tilted down at the audience",
+  "linkedin": "Why are the speakers at an event tilted down at the crowd, rather than pointed straight out?\n\nA speaker does not send sound equally in every direction. Most of it goes out in a cone around the direction the box points, and it gets weaker the further you move off that line. At events the main speakers are usually raised well above the audience so that the sound can reach the back over the heads of the front rows. But a box raised five metres and pointed straight out sends the strongest part of its cone above everyone's heads, towards the back wall and the ceiling. That sound reflects and returns late, as echo, which blurs speech and makes the room sound boomy.\n\nTilting the box down so that its centre line points at the back row puts more of the sound where the people are. In the simple model in the video, a speaker five metres up covering an audience from three to twenty-five metres away, the share of its sound aimed at the audience rises from about a third to nearly half. People are good absorbers, so less sound returns as echo and the words stay clearer.\n\nWhat that means for an event:\n\n1. Height and angle go together. A speaker raised on a stand or flown from truss needs to be angled down, not just lifted.\n\n2. Aim at the back row. Pointing the centre of the box at the furthest listeners keeps the far seats in the strongest part of the cone.\n\n3. Watch the front rows. Angling down brings the box closer to the people at the front, so their level needs checking too.\n\nThe honest limit: this is a simplified two-dimensional view of one speaker. Real systems use several boxes, line arrays and front fills, and they are set up with measurements in the actual room.\n\nThe short video shows the beam and the share of sound reaching the audience as the box tilts.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #acoustics #eventproduction #venuedesign"
+}
