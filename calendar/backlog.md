@@ -43,7 +43,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Two microphones on one voice: why the sound turns hollow (comb filtering) → `posts/2026-12-06-two-mics`
 - [x] K — Gain staging: keeping the signal well above the hiss and below the ceiling → `posts/2026-12-07-gain-staging`
 - [x] E — Why bass gets through walls: a wall blocks high notes far better than low ones → `posts/2026-12-08-bass-walls`
-- [ ] K — Aiming speakers: why the boxes are tilted down at the audience, not out over their heads
+- [x] K — Aiming speakers: why the boxes are tilted down at the audience, not out over their heads → `posts/2026-12-10-speaker-aim`
 
 ## Light
 
@@ -84,5 +84,5 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Grazing light: why a wall lit from a steep angle shows every texture → `posts/2026-12-07-grazing-light`
 - [ ] E — Projection brightness: why a screen twice as wide needs four times the light *(skipped 2026-12-08: too close to the lumens-and-lux post of 2 Dec; use from mid-December)*
 - [x] K — Lighting a backdrop for silhouettes: light behind, nothing in front → `posts/2026-12-08-silhouette`
-- [ ] E — Mirror ball: why each reflected spot sweeps the room twice as fast as the ball turns
+- [x] E — Mirror ball: why each reflected spot sweeps the room twice as fast as the ball turns → `posts/2026-12-10-mirror-ball`
 - [ ] E — LED screens from the side: why the picture dims and shifts at wide viewing angles
