@@ -1,0 +1,26 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-11T10:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/fb1239fede23c2205dccd7bfcf0959499d7fe35c/posts/2026-12-11-air-absorption/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL",
+        "youtube:short"
+      ],
+      "metricool_post_id": 463193559,
+      "metricool_post_uuid": "2610923801224695514",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 463193573,
+      "metricool_post_uuid": "2898863076990733179",
+      "text": "linkedin",
+      "status": "scheduled"
+    }
+  ]
+}
