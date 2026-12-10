@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-11-air-absorption",
+  "scene": "air-absorption",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why does a far-off concert sound like *nothing but bass?*",
+  "params": {
+    "temp_c": 25,
+    "humidity_pct": 60,
+    "d_start_m": 10,
+    "d_end_m": 200
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a concert far away sound like nothing but bass?"
+    },
+    {
+      "id": "spread",
+      "say": "As sound spreads out, every note gets quieter at the same rate."
+    },
+    {
+      "id": "air",
+      "hold": 0.3,
+      "say": "But the air itself soaks up high notes, and turns them into a tiny amount of heat."
+    },
+    {
+      "id": "numbers",
+      "hold": 0.4,
+      "say": "Two hundred metres away, eight kilohertz has lost fifteen decibels more. The bass has lost almost nothing."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So the far end of a field hears mostly the beat."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does a concert far away sound like nothing but bass?\n\nAs sound spreads out, every note gets quieter at the same rate.\nBut the air itself soaks up high notes, and turns them into a tiny amount of heat.\nTwo hundred metres away, eight kilohertz has lost fifteen decibels more. The bass has lost almost nothing.\n\nSo the far end of a field hears mostly the beat.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#acoustics",
+    "#livesound",
+    "#outdoorevents",
+    "#bass",
+    "#eventproduction",
+    "#soundengineer"
+  ],
+  "youtube_title": "Why distant concerts sound like all bass: air absorption",
+  "linkedin": "Why does a concert heard from far away sound like nothing but bass?\n\nTwo things happen to sound as it travels. The first is spreading: the further it goes, the larger the area it covers, so it gets quieter. That affects every note equally, bass and treble alike. The second is absorption by the air itself. Air is not perfectly transparent to sound. As a sound wave passes, a small part of its energy is taken up by the oxygen and water molecules in the air and ends up as a tiny amount of heat. This loss is small for low notes and much larger for high ones.\n\nThe international standard for this, ISO 9613-1, lets you calculate it. For air at 25 degrees and 60 per cent humidity, over 200 metres, sound at 8 kilohertz loses about 15 decibels more than it would from spreading alone, sound at 1 kilohertz about one decibel, and sound at 125 hertz almost nothing. The beat carries; the crisp top end of cymbals and consonants does not.\n\nWhat that means for an event:\n\n1. Large outdoor audiences need help at the back. Delay speakers part way into the crowd restore the clarity that the air has taken away.\n\n2. Neighbours hear the low end. At a distance, almost all that remains of a show is bass, so that is what noise complaints are about.\n\n3. Weather plays a part. The amount absorbed changes with temperature and humidity, so the same system can sound slightly different from one evening to the next.\n\nThe honest limit: air absorption is only one effect. Wind, temperature layers, the ground and obstacles also change how sound carries over long distances, often by more.\n\nThe short video shows the computed loss to the air at each pitch as a listener walks away from the stage.\n\nFollow Vital Acoustica for more sound, explained.\n\n#acoustics #livesound #outdoorevents #eventproduction"
+}

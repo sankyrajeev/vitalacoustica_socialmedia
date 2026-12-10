@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-11-wall-wash",
+  "scene": "wall-wash",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why do uplit walls sometimes glow in *bright arches?*",
+  "params": {
+    "beam_deg": 30,
+    "wall_gap_m": 0.3,
+    "spacing_start_m": 1.5,
+    "spacing_end_m": 0.75,
+    "check_height_m": 1.5
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why do uplit walls sometimes glow in bright arches, with dark gaps between them?"
+    },
+    {
+      "id": "cone",
+      "say": "Each uplight at the foot of the wall throws a cone of light upwards."
+    },
+    {
+      "id": "arches",
+      "hold": 0.3,
+      "say": "Low down, the cones have not met yet. Each one draws its own arch on the wall."
+    },
+    {
+      "id": "closer",
+      "hold": 0.4,
+      "say": "Move the lights closer together, and the cones meet much lower down."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Above that line, the arches melt into one even wash of light."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why do uplit walls sometimes glow in bright arches, with dark gaps between them?\n\nEach uplight at the foot of the wall throws a cone of light upwards.\nLow down, the cones have not met yet. Each one draws its own arch on the wall.\nMove the lights closer together, and the cones meet much lower down.\n\nAbove that line, the arches melt into one even wash of light.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#uplighting",
+    "#wallwash",
+    "#lightingdesign",
+    "#eventlighting",
+    "#venuedecor",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why uplighting makes arches on walls, and how to smooth them",
+  "linkedin": "Why do uplit walls sometimes glow in bright arches, with dark gaps between them?\n\nAn uplight placed at the foot of a wall sends a cone of light upwards. Because the cone runs up alongside the wall, it meets the wall along a curved edge, and that is what draws the familiar arch, often called a scallop. Close to the floor each cone is still narrow, so neighbouring cones have not met yet and the wall between them stays dark. Higher up the cones widen, overlap, and the arches merge.\n\nWhere they merge depends on how far apart the lights are and how wide their beams are. In the video, with 30 degree uplights 30 centimetres from the wall, the light across the wall at a height of one and a half metres is very uneven when the lights are 1.5 metres apart. Halve the spacing to 75 centimetres and the same line is close to even, because the cones now meet much lower down.\n\nWhat that means for an event:\n\n1. Decide on the look first. Arches can be a deliberate pattern along a wall or a backdrop; an even wash is a different choice that needs different spacing.\n\n2. Closer or wider. For an even wash, either place the lights closer together or use fixtures with a wider beam, which means more fixtures or less punch per fixture.\n\n3. Check the gap. Moving lights further from the wall spreads the light more before it lands, but it also puts the fixtures where guests walk and catches more of the floor.\n\nThe honest limit: the video uses an idealised beam shape. Real fixtures, lenses and wall surfaces differ, so spacing is best confirmed on site.\n\nThe short video shows the computed light on the wall as the spacing between uplights changes.\n\nFollow Vital Acoustica for more light, explained.\n\n#uplighting #lightingdesign #eventlighting #eventproduction"
+}

@@ -44,6 +44,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] K — Gain staging: keeping the signal well above the hiss and below the ceiling → `posts/2026-12-07-gain-staging`
 - [x] E — Why bass gets through walls: a wall blocks high notes far better than low ones → `posts/2026-12-08-bass-walls`
 - [x] K — Aiming speakers: why the boxes are tilted down at the audience, not out over their heads → `posts/2026-12-10-speaker-aim`
+- [x] E — Air absorption: why a far-off concert sounds like all bass (ISO 9613-1) → `posts/2026-12-11-air-absorption`
 
 ## Light
 
@@ -85,4 +86,5 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [ ] E — Projection brightness: why a screen twice as wide needs four times the light *(skipped 2026-12-08: too close to the lumens-and-lux post of 2 Dec; use from mid-December)*
 - [x] K — Lighting a backdrop for silhouettes: light behind, nothing in front → `posts/2026-12-08-silhouette`
 - [x] E — Mirror ball: why each reflected spot sweeps the room twice as fast as the ball turns → `posts/2026-12-10-mirror-ball`
-- [ ] E — LED screens from the side: why the picture dims and shifts at wide viewing angles
+- [ ] E — LED screens from the side: why the picture dims and shifts at wide viewing angles *(skipped 2026-12-11: the colour shift needs colours outside the brand palette, and the dimming depends on each panel's design, so there is no general figure to compute)*
+- [x] E — Wall washing with uplights: why the light forms arches near the floor, and how spacing evens it out → `posts/2026-12-11-wall-wash`
