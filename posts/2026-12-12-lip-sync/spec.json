@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-12-lip-sync",
+  "scene": "lip-sync",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why does the big screen look *out of sync* at the back?",
+  "params": {
+    "speed_m_s": 343,
+    "notice_ms": 125,
+    "d_start_m": 5,
+    "d_end_m": 100
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does the big screen look out of sync at the back of a big crowd?"
+    },
+    {
+      "id": "speeds",
+      "say": "The picture reaches you almost instantly. Sound travels about three hundred and forty metres a second."
+    },
+    {
+      "id": "lag",
+      "hold": 0.3,
+      "say": "So the further back you stand, the later the voice arrives after the lips move."
+    },
+    {
+      "id": "numbers",
+      "hold": 0.4,
+      "say": "Past about forty metres, the gap is more than an eighth of a second. That is enough to notice."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Up front they line up. At the back, you see each word before you hear it."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does the big screen look out of sync at the back of a big crowd?\n\nThe picture reaches you almost instantly. Sound travels about three hundred and forty metres a second.\nSo the further back you stand, the later the voice arrives after the lips move.\nPast about forty metres, the gap is more than an eighth of a second. That is enough to notice.\n\nUp front they line up. At the back, you see each word before you hear it.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#livesound",
+    "#ledscreen",
+    "#concerts",
+    "#acoustics",
+    "#eventproduction",
+    "#speedofsound"
+  ],
+  "youtube_title": "Why big screens look out of sync at the back of a crowd",
+  "linkedin": "Why does the singer on the big screen look out of sync at the back of a big crowd?\n\nLight and sound leave the stage together, but they do not arrive together. The picture on a screen reaches your eyes almost instantly. Sound is far slower: in air at around 20 degrees it travels about 343 metres a second, so it takes roughly three milliseconds to cover each metre. At ten metres from the stage the voice arrives about 29 milliseconds after the lips move. At forty metres it is about 117 milliseconds, and at a hundred metres nearly 0.3 seconds.\n\nHow much of a gap people notice has been studied for broadcasting. The ITU recommendation on sound and picture timing, BT.1359, puts the point where viewers start to detect sound arriving late at about 125 milliseconds. With sound at 343 metres a second, that is reached at around 43 metres from the source.\n\nWhat that means for an event:\n\n1. Large audiences will see it. For a crowd that stretches well past forty metres, the back rows see words before they hear them.\n\n2. Delay speakers do not fix it. Sound from delay speakers is timed to match the main system, so at the back it is still as late as the stage sound; they make it louder, not earlier.\n\n3. Ask about the screens. LED processors and cameras add their own delay to the picture, which can make the gap smaller at the back and larger at the front, so it is worth checking with the video team.\n\nThe honest limit: the numbers here are for sound travelling directly from the stage. Wind, temperature and the delay added by video equipment all shift the exact figures at a real event.\n\nThe short video shows the arrival time of picture and sound as a listener moves back from the stage.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #ledscreen #eventproduction #acoustics"
+}

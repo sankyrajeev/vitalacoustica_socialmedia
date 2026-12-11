@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-12-projector-black",
+  "scene": "projector-black",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why does a projected picture look *washed out* with the lights on?",
+  "params": {
+    "white_lux": 300,
+    "native_contrast": 2000,
+    "spill_max_lux": 30,
+    "spill_end_lux": 0.5
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a projected picture look washed out when the room lights are on?"
+    },
+    {
+      "id": "black",
+      "say": "A projector cannot make black. Its darkest is the bare screen, lit as little as possible."
+    },
+    {
+      "id": "spill",
+      "hold": 0.3,
+      "say": "So any room light that lands on the screen becomes the darkest your picture can be."
+    },
+    {
+      "id": "numbers",
+      "hold": 0.4,
+      "say": "Spill a tenth as bright as the projector, and the brightest part is only about eleven times the darkest."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Keep the room light off the screen, and the picture gets its depth back."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why does a projected picture look washed out when the room lights are on?\n\nA projector cannot make black. Its darkest is the bare screen, lit as little as possible.\nSo any room light that lands on the screen becomes the darkest your picture can be.\nSpill a tenth as bright as the projector, and the brightest part is only about eleven times the darkest.\n\nKeep the room light off the screen, and the picture gets its depth back.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#projection",
+    "#avproduction",
+    "#eventlighting",
+    "#conference",
+    "#contrast",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why projectors look washed out with the room lights on",
+  "linkedin": "Why does a projected picture look washed out when the room lights are on?\n\nA projector can only add light. It makes white by putting a lot of light on the screen and black by putting as little as it can, so the darkest part of any picture is simply the screen with almost no projector light on it. Anything else that lights the screen, such as ceiling lights, stage wash or daylight, is added to every part of the picture equally. The bright areas barely change, but the dark areas get much lighter, and the picture loses depth.\n\nThe effect is easy to calculate. In the video, a projector puts 300 lux on the screen for white and is able to show black at one two-thousandth of that. In a dark room the brightest part of the picture is 2,000 times the darkest. Let 30 lux of room light fall on the screen, a tenth of the projector's white, and that ratio drops to about 11 to 1. Even 3 lux takes it below 100 to 1.\n\nWhat that means for an event:\n\n1. Light the people, not the wall. Room and stage lighting should be aimed and shuttered to stay off the screen surface, while presenters and the audience can still be lit.\n\n2. Brightness is not the whole answer. A brighter projector helps, but only in proportion; keeping spill off the screen often helps more.\n\n3. Daylight counts. Windows and open doors near the screen can wash it out at certain times of day, so check the room at the time of the session.\n\nThe honest limit: the figures assume a plain matte screen and spill spread evenly over it. Special ambient-light-rejecting screens and LED walls behave differently.\n\nThe short video shows the computed contrast of a projected image as room light is added to the screen.\n\nFollow Vital Acoustica for more light, explained.\n\n#projection #avproduction #eventlighting #eventproduction"
+}
