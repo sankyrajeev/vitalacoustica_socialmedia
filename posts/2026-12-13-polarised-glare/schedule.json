@@ -1,0 +1,26 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-13T18:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/0c200d8441cc74b6a320d51fcf3dedf3ad536f72/posts/2026-12-13-polarised-glare/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL",
+        "youtube:short"
+      ],
+      "metricool_post_id": 465710833,
+      "metricool_post_uuid": "-3342798207697336093",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 465710853,
+      "metricool_post_uuid": "3218529891494151241",
+      "text": "linkedin",
+      "status": "scheduled"
+    }
+  ]
+}
