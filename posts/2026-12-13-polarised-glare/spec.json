@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-13-polarised-glare",
+  "scene": "polarised-glare",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why do polarised lenses cut *the glare off a shiny floor?*",
+  "params": {
+    "n": 1.5,
+    "angle_start_deg": 20,
+    "angle_end_deg": 80
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why do polarised sunglasses cut the glare off a shiny floor?"
+    },
+    {
+      "id": "mix",
+      "say": "Ordinary light shakes in every direction, side to side and up and down."
+    },
+    {
+      "id": "reflect",
+      "hold": 0.3,
+      "say": "Off a glossy floor, the side-to-side part reflects far more strongly."
+    },
+    {
+      "id": "angle",
+      "hold": 0.4,
+      "say": "Near fifty-six degrees, the up-and-down part hardly reflects at all. The glare is almost all side to side."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Polarised lenses block side-to-side light, so most of that glare disappears. Camera filters work the same way."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why do polarised sunglasses cut the glare off a shiny floor?\n\nOrdinary light shakes in every direction, side to side and up and down.\nOff a glossy floor, the side-to-side part reflects far more strongly.\nNear fifty-six degrees, the up-and-down part hardly reflects at all. The glare is almost all side to side.\n\nPolarised lenses block side-to-side light, so most of that glare disappears. Camera filters work the same way.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#polarizer",
+    "#glare",
+    "#eventphotography",
+    "#lightingdesign",
+    "#optics",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why polarised lenses cut glare: reflection and Brewster's angle",
+  "linkedin": "Why do polarised sunglasses cut the glare off a shiny floor?\n\nLight is a wave, and in ordinary light from lamps or the sun it shakes in every direction across its path: side to side, up and down and everything between. When that light reflects off a glossy surface such as a varnished floor, glass or water, the two directions do not reflect equally. The part shaking side to side, parallel to the surface, reflects much more strongly than the part shaking up and down.\n\nThe Fresnel equations of optics give the exact amounts. For a glass-like surface with a refractive index of 1.5, light hitting it straight on reflects about four per cent of each part. At steeper angles the side-to-side part grows, while the up-and-down part shrinks, and at about 56 degrees from straight down, known as Brewster's angle, the up-and-down part does not reflect at all. The glare that reaches you there is entirely side to side. Polarised lenses and camera polarising filters block side-to-side light, so they remove most of the glare while letting the rest of the scene through.\n\nWhat that means for an event:\n\n1. Shiny floors throw glare. Gloss stage floors, dance floors and glass tables reflect fixtures into eyes and lenses, especially from low angles.\n\n2. Photographers have a tool. A polarising filter can cut reflections off floors, windows and screens, at the cost of some light reaching the camera.\n\n3. Screens can disappear. Many LCD screens give out polarised light, so polarised sunglasses or filters can darken them at some angles.\n\nThe honest limit: polarisers cut reflections best near Brewster's angle. Straight on, or at very low grazing angles, both parts reflect and a filter removes less of the glare. Metal surfaces behave differently again.\n\nThe short video shows the computed reflection of each part as the angle changes.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #eventphotography #optics #eventproduction"
+}

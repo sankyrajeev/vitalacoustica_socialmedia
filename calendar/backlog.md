@@ -46,6 +46,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] K — Aiming speakers: why the boxes are tilted down at the audience, not out over their heads → `posts/2026-12-10-speaker-aim`
 - [x] E — Air absorption: why a far-off concert sounds like all bass (ISO 9613-1) → `posts/2026-12-11-air-absorption`
 - [x] E — Lip sync at a distance: why the big screen looks out of sync at the back of a crowd → `posts/2026-12-12-lip-sync`
+- [x] E — Why subwoofers are big: four times the air per octave down → `posts/2026-12-13-bass-air`
 
 ## Light
 
@@ -90,3 +91,4 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [ ] E — LED screens from the side: why the picture dims and shifts at wide viewing angles *(skipped 2026-12-11: the colour shift needs colours outside the brand palette, and the dimming depends on each panel's design, so there is no general figure to compute)*
 - [x] E — Wall washing with uplights: why the light forms arches near the floor, and how spacing evens it out → `posts/2026-12-11-wall-wash`
 - [x] E — Projector contrast: why room light on the screen washes out the picture → `posts/2026-12-12-projector-black`
+- [x] E — Polarised glare: why polarised lenses and camera filters cut reflections off a shiny floor → `posts/2026-12-13-polarised-glare`

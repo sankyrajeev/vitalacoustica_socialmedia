@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-13-bass-air",
+  "scene": "bass-air",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why is a subwoofer *so much bigger* than a tweeter?",
+  "params": {
+    "f_ref": 1000,
+    "f_low": 50
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a subwoofer need to be so much bigger than a tweeter?"
+    },
+    {
+      "id": "push",
+      "say": "A speaker makes sound by pushing air back and forth, over and over."
+    },
+    {
+      "id": "octave",
+      "hold": 0.3,
+      "say": "For the same loudness, every octave lower needs four times as much air moved with each push."
+    },
+    {
+      "id": "numbers",
+      "hold": 0.4,
+      "say": "From a thousand hertz down to fifty, that is four hundred times as much air."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So bass needs big cones that travel a long way. That is where the size and the weight go."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does a subwoofer need to be so much bigger than a tweeter?\n\nA speaker makes sound by pushing air back and forth, over and over.\nFor the same loudness, every octave lower needs four times as much air moved with each push.\nFrom a thousand hertz down to fifty, that is four hundred times as much air.\n\nSo bass needs big cones that travel a long way. That is where the size and the weight go.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#subwoofer",
+    "#bass",
+    "#livesound",
+    "#acoustics",
+    "#speakers",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why subwoofers are so big: four times the air per octave",
+  "linkedin": "Why does a subwoofer need to be so much bigger than a tweeter?\n\nA loudspeaker makes sound by pushing the air in front of it back and forth. How loud the result is depends on how much air it moves with each push, and on how quickly it pushes. At high frequencies the cone moves back and forth thousands of times a second, so even a tiny movement of a small cone produces plenty of sound. At low frequencies each push is slow, and to reach the same loudness the speaker has to move far more air.\n\nFor a speaker that is small compared with the wavelength, which is true of almost every subwoofer, the rule is simple: at the same loudness and distance, the air moved per push has to rise four times for every octave lower. From 1,000 hertz down to 50 hertz is a factor of twenty in frequency, so it takes twenty squared, or four hundred times, as much air moved each cycle. There are only two ways to get that: a bigger cone, or a cone that travels further. Usually it is both, and the box, magnet and amplifier grow to match.\n\nWhat that means for an event:\n\n1. Bass takes space and weight. Subwoofers are the heaviest and bulkiest part of most systems, and they need room on the truck and on the floor.\n\n2. Small speakers cannot fake it. A compact speaker can sound clear, but it cannot move enough air for deep bass at high levels, however much power it is given.\n\n3. Plan for the music. A conference needs little low-end, while a dance event needs a lot, and that changes how much gear goes into the venue.\n\nThe honest limit: the rule describes the air that has to be moved. Box design, horns and room boundaries change how efficiently a given cone turns that movement into sound.\n\nThe short video shows the computed amount of air moved per push as the pitch drops.\n\nFollow Vital Acoustica for more sound, explained.\n\n#subwoofer #livesound #acoustics #eventproduction"
+}
