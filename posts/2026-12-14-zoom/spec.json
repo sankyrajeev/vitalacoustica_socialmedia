@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-14-zoom",
+  "scene": "zoom",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "How does one light go from *wide to tight* without moving?",
+  "params": {
+    "source_mm": 30,
+    "f_wide": 42.5,
+    "f_double": 85,
+    "f_narrow": 170
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "How does one light go from a wide wash to a tight beam without moving?"
+    },
+    {
+      "id": "inside",
+      "say": "Inside the head, lenses slide back and forth along a track."
+    },
+    {
+      "id": "focal",
+      "hold": 0.3,
+      "say": "Together, they act like one lens set a distance from the light. That distance is the focal length."
+    },
+    {
+      "id": "rule",
+      "hold": 0.4,
+      "say": "The beam angle follows the size of the light over that distance. Double the focal length, and the beam is about half as wide."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So one fixture can wash a whole stage, or pick out one person, from the same spot on the truss."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "How does one light go from a wide wash to a tight beam without moving?\n\nInside the head, lenses slide back and forth along a track.\nTogether, they act like one lens set a distance from the light: the focal length.\nThe beam angle follows the size of the light over that distance. Double the focal length, and the beam is about half as wide.\n\nSo one fixture can wash a whole stage, or pick out one person, from the same spot on the truss.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#zoom",
+    "#lightingdesign",
+    "#stagelighting",
+    "#movingheads",
+    "#optics",
+    "#eventproduction"
+  ],
+  "youtube_title": "How a zoom light changes its beam: focal length explained",
+  "linkedin": "How does one light go from a wide wash to a tight beam without moving?\n\nMany modern fixtures have a zoom. Inside the head, one or more groups of lenses are driven back and forth along a track by small motors. However many lenses there are, together they behave like a single lens placed a certain distance from the light source. That distance is the focal length, and moving the lens groups changes it.\n\nThe beam angle follows a simple piece of geometry: it depends on the size of the light source compared with the focal length. In the video, a 30 millimetre source behind an equivalent lens with a 42.5 millimetre focal length gives a beam of about 39 degrees. Double the focal length to 85 millimetres and the beam narrows to about 20 degrees. At 170 millimetres it is about 10 degrees. For narrow beams, doubling the focal length roughly halves the angle.\n\nWhat that means for an event:\n\n1. Fewer fixtures can do more. One zoom fixture can wash a stage in one cue and pick out a single performer in the next, so a rig can cover more looks with less hardware.\n\n2. Check the zoom range on the spec sheet. The narrowest and widest angles decide whether a fixture can reach from the truss positions in the venue.\n\n3. Refocus after zooming. In fixtures that project a gobo or a hard edge, changing the zoom usually needs the focus adjusted too, and that is part of programming the cue.\n\nThe honest limit: the figures are for a simplified single equivalent lens. Real zoom optics differ in detail, and the light output usually changes across the zoom range, so the manufacturer's photometric data is the reference for a particular fixture.\n\nThe short video shows the computed beam angle as the equivalent lens moves.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #stagelighting #optics #eventproduction"
+}

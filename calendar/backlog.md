@@ -8,7 +8,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 
 - [x] E — Cardioid sub arrays: keeping bass off the stage → `posts/2026-11-12-cardioid-subs`
 - [x] E — Inverse-square law: why doubling the distance costs 6 dB → `posts/2026-11-12-inverse-square`
-- [ ] E — Phase cancellation: two speakers, one dead spot *(skipped 2026-11-13: too close to the cardioid post; use after mid-December)*
+- [ ] E — Phase cancellation: two speakers, one dead spot *(skipped 2026-11-13: too close to the cardioid post; skipped again 2026-12-14: the two-mics comb-filtering post of 6 Dec is the same effect; use from January)*
 - [ ] K — How much PA for 300 people: what actually decides it (room, crowd, music), no fixed numbers *(skipped 2026-11-13: needs a clear, honest angle before it is made)*
 - [x] E — Why your chest feels the kick: wavelength of 50 Hz against the size of a body → `posts/2026-11-13-bass-wavelength`
 - [x] G — Shure SM58: why the vocal mic on almost every stage rejects sound from behind (cardioid pickup) → `posts/2026-11-14-sm58-cardioid`
@@ -26,7 +26,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Why quiet music sounds thin: our ears are less sensitive to bass at low volume → `posts/2026-11-23-quiet-bass`
 - [x] E — Headroom and clipping: why a system should never run flat out → `posts/2026-11-24-headroom`
 - [x] K — Why a full room sounds different from an empty one at soundcheck: people absorb sound → `posts/2026-11-26-full-room`
-- [ ] E — Limiters: the safety net that protects speakers from overload *(skipped 2026-11-25: the day after the headroom post, whose LinkedIn text covered limiters; use from mid-December)*
+- [x] E — Limiters: the safety net that protects speakers from overload → `posts/2026-12-14-limiter`
 - [x] E — Why low notes go round corners and high notes don't → `posts/2026-11-25-round-corners`
 
 - [x] E — Reflections: why a hard, flat wall sends sound back like a mirror, and what absorbs it → `posts/2026-12-02-reflections`
@@ -70,7 +70,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Fresnel lenses: how a lighthouse trick makes a thin lens → `posts/2026-12-01-fresnel`
 - [x] E — Why fader at 50% doesn't look half as bright: how our eyes judge brightness → `posts/2026-11-22-dimmer-curve`
 - [x] K — Why lights can flicker on camera, and why it matters for filmed events → `posts/2026-11-23-camera-flicker`
-- [ ] E — Zoom: how a fixture changes beam angle without moving *(skipped 2026-11-24: too close to the beam-throw and beam/spot/wash posts; use from mid-December with a different angle, e.g. the lens movement itself)*
+- [x] E — Zoom: how a fixture changes beam angle without moving (the lens movement and focal length) → `posts/2026-12-14-zoom`
 - [x] K — Uplighting vs downlighting: how the direction of light changes a room → `posts/2026-11-24-uplighting`
 - [x] K — Key light and front light: why a speaker needs light from the front at about 45°, not just from above (shadows under the eyes) → `posts/2026-11-25-key-light`
 - [x] E — Why a spotlight looks round on the floor straight below but stretched when it hits at an angle (an ellipse from a cone) → `posts/2026-11-26-spot-ellipse`

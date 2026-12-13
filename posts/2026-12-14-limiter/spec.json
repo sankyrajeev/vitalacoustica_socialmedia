@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-14-limiter",
+  "scene": "limiter",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "What stops one loud hit from *wrecking the speakers?*",
+  "params": {
+    "ceiling_db": 0,
+    "big_hit_db": 6
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "What stops one loud drum hit from wrecking the speakers?"
+    },
+    {
+      "id": "watch",
+      "say": "Often, a limiter. It watches the level all the time."
+    },
+    {
+      "id": "ceiling",
+      "hold": 0.3,
+      "say": "Below a set ceiling, it does nothing. When a peak would go over, it turns the sound down, just enough."
+    },
+    {
+      "id": "numbers",
+      "hold": 0.4,
+      "say": "A hit six decibels too loud is turned down six decibels, to half its height."
+    },
+    {
+      "id": "shape",
+      "hold": 0.3,
+      "say": "Unlike clipping, the wave keeps its shape. Quieter, not cut flat."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "It is a safety net, not a volume knob. If it works all night, the system is pushed too hard."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "What stops one loud drum hit from wrecking the speakers?\n\nOften, a limiter. It watches the level all the time.\nBelow a set ceiling, it does nothing. When a peak would go over, it turns the sound down, just enough.\nA hit six decibels too loud is turned down six decibels, to half its height. Unlike clipping, the wave keeps its shape.\n\nIt is a safety net, not a volume knob.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#limiter",
+    "#livesound",
+    "#audioengineering",
+    "#soundsystem",
+    "#acoustics",
+    "#eventproduction"
+  ],
+  "youtube_title": "What a limiter does: the safety net in every sound system",
+  "linkedin": "What stops one loud drum hit from wrecking the speakers?\n\nOften, a limiter. It sits in the signal path, usually in the system processor or the amplifiers, and watches the level of the signal continuously. As long as the level stays below a set ceiling, called the threshold, the limiter does nothing at all. When a peak would go over it, the limiter turns the signal down by just enough to keep it at the ceiling, then lets it back up once the peak has passed.\n\nThe arithmetic is simple. A hit that would arrive six decibels over the ceiling is turned down by six decibels, which halves the height of the wave. The important part is how it does this. Clipping, which happens when an amplifier simply runs out of room, slices the tops off the wave and adds harsh distortion that is hard on speakers. A limiter turns the whole wave down briefly instead, so it keeps its shape and comes out quieter rather than cut flat.\n\nWhat that means for an event:\n\n1. It is protection, not loudness. Limiters are set by the system engineer to match what the speakers and amplifiers can take. They are there for the moments nobody planned for.\n\n2. A busy limiter is a warning. If it is turning the sound down all night, the system is being pushed beyond its size for the room, and a larger system or lower level is the real fix.\n\n3. Ask before changing settings. Limiter thresholds are part of how a rented system is protected, so they are best left to the people responsible for it.\n\nThe honest limit: a limiter cannot add capacity. Used hard, it flattens the music and the sound loses its punch, and very fast peaks can still cause trouble if it is set badly.\n\nThe short video shows a signal going in and out of a limiter, with the gain reduction computed for each peak.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #audioengineering #soundsystem #eventproduction"
+}
