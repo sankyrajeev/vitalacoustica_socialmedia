@@ -1,0 +1,26 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-14T18:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/263e807917276b2642543a668cbcb605aabab57e/posts/2026-12-14-zoom/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL",
+        "youtube:short"
+      ],
+      "metricool_post_id": 466851874,
+      "metricool_post_uuid": "3151302557609905973",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 466851886,
+      "metricool_post_uuid": "1051119773933258782",
+      "text": "linkedin",
+      "status": "scheduled"
+    }
+  ]
+}
