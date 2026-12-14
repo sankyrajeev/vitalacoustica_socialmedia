@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-15-fine-dimming",
+  "scene": "fine-dimming",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why do slow fades look *steppy near the bottom?*",
+  "params": {
+    "top_level": 200,
+    "low_level": 10
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why can a slow fade on a stage light look steppy near the bottom?"
+    },
+    {
+      "id": "steps",
+      "say": "A standard lighting control channel has two hundred and fifty-six steps, from zero to full."
+    },
+    {
+      "id": "top",
+      "hold": 0.2,
+      "say": "Near the top, one step is tiny, half a per cent."
+    },
+    {
+      "id": "bottom",
+      "hold": 0.3,
+      "say": "Near the bottom, going from ten to eleven is ten per cent brighter, all at once."
+    },
+    {
+      "id": "fine",
+      "hold": 0.3,
+      "say": "So many fixtures pair two channels, for steps about two hundred and fifty times finer."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "That second channel, called fine, keeps a long fade smooth."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why can a slow fade on a stage light look steppy near the bottom?\n\nA standard lighting control channel has 256 steps, from zero to full.\nNear the top, one step is tiny, half a per cent. Near the bottom, going from 10 to 11 is ten per cent brighter, all at once.\nSo many fixtures pair two channels, for steps about 250 times finer.\n\nThat second channel, called fine, keeps a long fade smooth.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#dmx",
+    "#lightingdesign",
+    "#stagelighting",
+    "#ledlighting",
+    "#lightingprogramming",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why slow light fades look steppy: 8-bit vs 16-bit dimming",
+  "linkedin": "Why can a slow fade on a stage light look steppy near the bottom?\n\nA standard DMX channel carries a number from 0 to 255, so a dimmer controlled by one channel has 256 possible levels. That sounds like plenty, and near the top it is: going from 200 to 201 makes the light only about half a per cent brighter. Near the bottom the same single step is a much bigger change. Going from 10 to 11 is ten per cent brighter, and from 2 to 3 is fifty per cent brighter. During a long, slow fade those jumps can show as visible steps rather than a smooth glide, especially on LED fixtures that respond instantly.\n\nThe usual fix is a second channel. Many fixtures offer 16-bit dimming, where a coarse channel and a fine channel are combined into one number with 65,536 levels. Each step is then about 257 times smaller than with a single channel, so even at the very bottom of a fade the changes become far finer.\n\nWhat that means for an event:\n\n1. Check the fixture mode. Many fixtures have several channel modes, and only some include fine dimming. If smooth slow fades matter, choose a mode that has it.\n\n2. It costs channels. A fine channel for dimming, and often for pan and tilt, uses more of the 512 channels in a DMX universe, which matters on larger rigs.\n\n3. Long fades show it most. Theatre, conferences and filmed events, where lights fade slowly from black, benefit the most.\n\nThe honest limit: the control signal is only part of the story. How smoothly a fade looks also depends on the fixture's own dimming electronics and the dimming curve it applies, so the same mode can look different on different fixtures.\n\nThe short video shows the computed levels of a slow fade with one channel and with two.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #stagelighting #dmx #eventproduction"
+}

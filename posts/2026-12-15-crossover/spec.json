@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-15-crossover",
+  "scene": "crossover",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why do most speakers have *more than one driver?*",
+  "params": {
+    "fc": 1500
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why do most speakers have more than one driver in the box?"
+    },
+    {
+      "id": "split",
+      "say": "No single driver plays every pitch well. Big cones handle the lows, small ones the highs."
+    },
+    {
+      "id": "handoff",
+      "hold": 0.3,
+      "say": "A crossover splits the signal, sending the lows one way and the highs the other."
+    },
+    {
+      "id": "overlap",
+      "hold": 0.3,
+      "say": "At the split point, both play at once, each at half the level."
+    },
+    {
+      "id": "sum",
+      "hold": 0.4,
+      "say": "Added together, the two halves rebuild the full sound, flat and even."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Wire one driver backwards, and a hole opens right where they meet."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why do most speakers have more than one driver in the box?\n\nNo single driver plays every pitch well. Big cones handle the lows, small ones the highs.\nA crossover splits the signal, sending the lows one way and the highs the other.\nAt the split point, both play at once, each at half the level. Added together, they rebuild the full sound.\n\nWire one driver backwards, and a hole opens right where they meet.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#crossover",
+    "#speakers",
+    "#livesound",
+    "#audioengineering",
+    "#acoustics",
+    "#eventproduction"
+  ],
+  "youtube_title": "How a speaker crossover splits the sound between drivers",
+  "linkedin": "Why do most speakers have more than one driver in the box?\n\nBecause no single driver plays every pitch well. Reproducing deep bass means moving a lot of air, which takes a large, heavy cone. Reproducing the highest notes means moving very quickly and spreading sound evenly, which suits a small, light diaphragm. A two-way speaker uses one of each, and larger systems split the range three or four ways.\n\nThe part that shares the work is the crossover. It is a pair of filters that splits the signal at a chosen frequency, sending the lows to the woofer and the highs to the tweeter. In the video the split is at 1,500 hertz, a typical region for a two-way box. Near that point the two ranges overlap: with the widely used Linkwitz-Riley type of crossover, each driver is at half its full level exactly at the split, and the two outputs are designed to add back up to a flat, even response.\n\nWhat that means for an event:\n\n1. Wiring matters. If one driver is connected with its polarity reversed, the two outputs cancel instead of add around the split point, leaving a hole in the sound that no amount of EQ can fill.\n\n2. Separate subs need their own crossover. When subwoofers are added to a system, the point where they hand over to the main speakers has to be set and aligned too, or the bass can thin out or pile up.\n\n3. Use the supplied presets. Manufacturers publish processor settings for their boxes; they are the safest starting point for any crossover.\n\nThe honest limit: the flat sum assumes both drivers are at the same distance from the listener and perfectly matched. In a real box, distance between drivers and listening angle change how well the two halves line up.\n\nThe short video shows the computed output of each half of the crossover as a tone sweeps through it.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #audioengineering #speakers #eventproduction"
+}
