@@ -11,7 +11,11 @@
       "metricool_post_id": 466851845,
       "metricool_post_uuid": "4368842216239352582",
       "text": "caption",
-      "status": "scheduled"
+      "status": "partly_published",
+      "public_links": {
+        "youtube": "https://www.youtube.com/shorts/7JuESNxDlkY"
+      },
+      "instagram_error": "Media container not created by unknown cause"
     },
     {
       "networks": [
@@ -20,7 +24,23 @@
       "metricool_post_id": 466851856,
       "metricool_post_uuid": "343333257654386964",
       "text": "linkedin",
-      "status": "scheduled"
+      "status": "published",
+      "public_links": {
+        "linkedin": "https://linkedin.com/feed/update/urn:li:ugcPost:7538098193721585664"
+      }
+    },
+    {
+      "networks": [
+        "instagram:REEL"
+      ],
+      "metricool_post_id": 467213965,
+      "metricool_post_uuid": "4541666958043529569",
+      "text": "caption",
+      "note": "retry of the failed Instagram part, 13:30 IST",
+      "status": "published",
+      "public_links": {
+        "instagram": "https://www.instagram.com/reel/Dg6-uknuzUc/"
+      }
     }
   ]
 }
