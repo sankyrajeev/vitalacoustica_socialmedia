@@ -1,0 +1,26 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-15T18:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/4f9bbaa23b9881c7e0eda9eb3f56c5910124ef59/posts/2026-12-15-fine-dimming/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL",
+        "youtube:short"
+      ],
+      "metricool_post_id": 469011244,
+      "metricool_post_uuid": "-423329188744377883",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 469011572,
+      "metricool_post_uuid": "6886001789463580540",
+      "text": "linkedin",
+      "status": "scheduled"
+    }
+  ]
+}
