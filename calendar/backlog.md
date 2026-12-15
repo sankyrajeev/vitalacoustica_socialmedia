@@ -48,6 +48,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Lip sync at a distance: why the big screen looks out of sync at the back of a crowd → `posts/2026-12-12-lip-sync`
 - [x] E — Why subwoofers are big: four times the air per octave down → `posts/2026-12-13-bass-air`
 - [x] E — Crossovers: why a speaker has more than one driver, and how the two halves add back up → `posts/2026-12-15-crossover`
+- [x] E — Flutter echo: why a clap rings between two bare, parallel walls, and why covering one wall stops it → `posts/2026-12-16-flutter-echo`
 
 ## Light
 
@@ -94,3 +95,4 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Projector contrast: why room light on the screen washes out the picture → `posts/2026-12-12-projector-black`
 - [x] E — Polarised glare: why polarised lenses and camera filters cut reflections off a shiny floor → `posts/2026-12-13-polarised-glare`
 - [x] E — Fine dimming: why slow fades look steppy at the bottom on one channel, and how 16-bit fixes it → `posts/2026-12-15-fine-dimming`
+- [x] E — Long LED strips: why their light fades more slowly up close (cylinder, not ball), then like any small light far away → `posts/2026-12-16-strip-falloff`

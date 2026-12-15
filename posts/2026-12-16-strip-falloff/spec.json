@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-16-strip-falloff",
+  "scene": "strip-falloff",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why does a long LED strip *fade more slowly?*",
+  "params": {
+    "strip_m": 2,
+    "d0": 0.25,
+    "steps": 5
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a long LED strip fade more slowly as you step away?"
+    },
+    {
+      "id": "point",
+      "say": "From one small light, double the distance and you keep only a quarter of the light."
+    },
+    {
+      "id": "strip",
+      "hold": 0.3,
+      "say": "From a two-metre strip, going from a quarter to half a metre away keeps almost half."
+    },
+    {
+      "id": "why",
+      "hold": 0.3,
+      "say": "Close up, its light spreads out like a cylinder, not a ball, so it thins more slowly."
+    },
+    {
+      "id": "far",
+      "hold": 0.3,
+      "say": "Step back far enough, and the strip acts like one small light again."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So a long strip holds its light up close, then fades like any other."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why does a long LED strip fade more slowly as you step away?\n\nFrom one small light, double the distance and you keep only a quarter of the light.\nFrom a two-metre strip, going from a quarter to half a metre away keeps almost half.\nClose up, its light spreads out like a cylinder, not a ball. Step back far enough, and it acts like one small light again.\n\nSo a long strip holds its light up close, then fades like any other.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#ledstrip",
+    "#lightingdesign",
+    "#inversesquare",
+    "#eventlighting",
+    "#optics",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why a long LED strip fades more slowly than a small light",
+  "linkedin": "Why does a long LED strip fade more slowly as you step away?\n\nLight from a small source spreads out in all directions like the surface of a growing ball. Double the distance and the same light covers four times the area, so each part of a surface receives a quarter as much. This is the inverse-square law, and it is why a small fixture loses its punch so quickly with distance.\n\nA long strip behaves differently up close. Near a long line of light, the light spreads out more like the surface of a growing cylinder than a ball, so doubling the distance roughly doubles the area instead of quadrupling it. In the video, a two-metre strip seen face-on from a quarter of a metre away keeps about 46 per cent of its light when you step back to half a metre, where a small source would keep 25 per cent. The effect fades with distance: once you are several times the strip's length away, it behaves like one small light again and each doubling keeps close to a quarter.\n\nWhat that means for an event:\n\n1. Long sources light close surfaces evenly. LED tape and battens near a backdrop, a bar front or a stage edge give light that changes slowly across the nearby area.\n\n2. They are not throw fixtures. For lighting something far away, a strip loses light just like any other source, so long throws still need focused fixtures.\n\n3. Length matters. The longer the strip, the further out its slower fall-off lasts.\n\nThe honest limit: the figures assume an evenly lit strip whose light spreads evenly in every direction and a surface facing it head-on. Real strips have lenses and diffusers that shape the light, so the exact numbers vary.\n\nThe short video shows the computed light at each doubling of distance for a small source and a two-metre strip.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #eventlighting #ledlighting #eventproduction"
+}

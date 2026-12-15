@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-16-flutter-echo",
+  "scene": "flutter-echo",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why does a clap *ring* between two bare walls?",
+  "params": {
+    "width_m": 6,
+    "c": 343,
+    "r_hard": 0.95,
+    "r_soft": 0.2
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a clap ring and buzz between two bare, parallel walls?"
+    },
+    {
+      "id": "bounce",
+      "say": "The sound hits one wall, flies back to the other, and bounces again, over and over."
+    },
+    {
+      "id": "rate",
+      "hold": 0.3,
+      "say": "With walls six metres apart, standing in the middle, a new echo reaches you about every eighteen milliseconds."
+    },
+    {
+      "id": "buzz",
+      "hold": 0.3,
+      "say": "That is fifty-seven echoes a second, too fast to hear one by one. They blur into a ring."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Cover just one wall with something soft, and the ring dies away."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does a clap ring and buzz between two bare, parallel walls?\n\nThe sound hits one wall, flies back to the other, and bounces again, over and over.\nWith walls six metres apart, standing in the middle, a new echo reaches you about every 18 milliseconds.\nThat is 57 echoes a second, too fast to hear one by one. They blur into a ring.\n\nCover just one wall with something soft, and the ring dies away.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#flutterecho",
+    "#acoustics",
+    "#roomacoustics",
+    "#livesound",
+    "#venuedesign",
+    "#eventproduction"
+  ],
+  "youtube_title": "Flutter echo: why a clap rings between two parallel walls",
+  "linkedin": "Why does a clap ring and buzz between two bare, parallel walls?\n\nSound reflects off hard surfaces much as light reflects off a mirror. When two hard walls face each other and run parallel, a sound can bounce from one to the other and back again many times, losing only a little energy each time. This is called flutter echo.\n\nThe timing is simple to work out. Sound travels at about 343 metres a second. With walls six metres apart and a listener standing in the middle, the sound travels six metres between each echo, so a new echo arrives about every 17.5 milliseconds, roughly 57 times a second. That is far too fast to hear each one separately. Instead the echoes blur together into a ringing, buzzing tail after every clap, snare hit or spoken consonant.\n\nWhat that means for an event:\n\n1. Listen before the show. A single sharp clap in an empty room reveals flutter echo in seconds. Corridors, narrow halls and rooms with bare parallel walls are the usual suspects.\n\n2. One treated wall is often enough. The echo needs two reflecting surfaces facing each other. Drapes, absorbent panels or anything soft and thick on one of the two walls breaks the loop.\n\n3. Angles help too. Walls that are not parallel, or surfaces broken up by shelves, columns or diffusers, send the sound off in other directions instead of straight back.\n\nThe honest limit: the figures in the video are for an idealised pair of hard, parallel walls with nothing in between. Real rooms have other surfaces, people and furniture, which change how long the ringing lasts.\n\nThe short video shows the computed arrival time and strength of each echo, before and after one wall is covered.\n\nFollow Vital Acoustica for more sound, explained.\n\n#acoustics #roomacoustics #livesound #eventproduction"
+}
