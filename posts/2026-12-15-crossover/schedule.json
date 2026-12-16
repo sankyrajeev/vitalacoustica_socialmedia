@@ -26,7 +26,10 @@
       "text": "linkedin",
       "publish_at": "2026-12-15T13:30:00+05:30",
       "note": "scheduled late: the session restarted before the 10:00 LinkedIn post was created",
-      "status": "scheduled"
+      "status": "published",
+      "public_links": {
+        "linkedin": "https://linkedin.com/feed/update/urn:li:ugcPost:7538514395492937728"
+      }
     }
   ]
 }
