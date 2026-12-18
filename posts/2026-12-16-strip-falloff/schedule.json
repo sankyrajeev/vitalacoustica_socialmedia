@@ -1,0 +1,22 @@
+{
+  "metricool_brand_id": 8029009,
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/b260b1d91ffb75241ccc53f5812076f18e86ebec/posts/2026-12-16-strip-falloff/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL",
+        "youtube:short"
+      ],
+      "text": "caption",
+      "status": "not_scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "text": "linkedin",
+      "status": "not_scheduled"
+    }
+  ],
+  "note": "passed the quality gate; never scheduled because the scheduling calls were stopped at the approval prompt; waiting for the owner"
+}

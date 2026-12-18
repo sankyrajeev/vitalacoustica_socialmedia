@@ -1,0 +1,30 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-17T10:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/b260b1d91ffb75241ccc53f5812076f18e86ebec/posts/2026-12-16-flutter-echo/video.mp4",
+  "note": "made for 16 Dec; scheduling was interrupted that day, so it went out on 17 Dec",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL",
+        "youtube:short"
+      ],
+      "metricool_post_id": 472151149,
+      "metricool_post_uuid": "3242829101082495599",
+      "text": "caption",
+      "status": "published",
+      "public_links": {
+        "instagram": "https://www.instagram.com/reel/DhCUwb5hRKA/",
+        "youtube": "https://www.youtube.com/shorts/lhH3LhckiIU"
+      }
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "text": "linkedin",
+      "status": "not_scheduled",
+      "note": "the scheduling call was stopped at the approval prompt; waiting for the owner"
+    }
+  ]
+}
