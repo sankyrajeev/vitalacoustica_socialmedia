@@ -22,9 +22,11 @@
       "networks": [
         "linkedin"
       ],
+      "metricool_post_id": 479027898,
+      "metricool_post_uuid": "5435604437117586352",
       "text": "linkedin",
-      "status": "not_scheduled",
-      "note": "the scheduling call was stopped at the approval prompt; waiting for the owner"
+      "publish_at": "2026-12-22T12:00:00+05:30",
+      "status": "scheduled"
     }
   ]
 }

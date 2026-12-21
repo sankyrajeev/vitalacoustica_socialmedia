@@ -7,16 +7,21 @@
         "instagram:REEL",
         "youtube:short"
       ],
+      "metricool_post_id": 479026888,
+      "metricool_post_uuid": "5582833109128728095",
       "text": "caption",
-      "status": "not_scheduled"
+      "status": "scheduled"
     },
     {
       "networks": [
         "linkedin"
       ],
+      "metricool_post_id": 479027320,
+      "metricool_post_uuid": "-262151663752819090",
       "text": "linkedin",
-      "status": "not_scheduled"
+      "status": "scheduled"
     }
   ],
-  "note": "passed the quality gate; never scheduled because the scheduling calls were stopped at the approval prompt; waiting for the owner"
+  "publish_at": "2026-12-22T18:00:00+05:30",
+  "note": "made for 16 Dec; posting paused until the owner resumed it on 21 Dec"
 }
