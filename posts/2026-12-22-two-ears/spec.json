@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-22-two-ears",
+  "scene": "two-ears",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "How do you know *where a sound comes from?*",
+  "params": {
+    "head_radius_m": 0.0875,
+    "c": 343
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "How can you tell where a sound comes from, even with your eyes shut?"
+    },
+    {
+      "id": "ears",
+      "say": "Your ears sit on opposite sides of your head. A sound from one side reaches the nearer ear first."
+    },
+    {
+      "id": "gap",
+      "hold": 0.3,
+      "say": "Straight from the side, the far ear hears it about two-thirds of a millisecond later."
+    },
+    {
+      "id": "small",
+      "hold": 0.3,
+      "say": "Straight ahead, a turn of just one degree makes a gap of about nine millionths of a second."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Your brain reads gaps that small. That is your sense of direction."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "How can you tell where a sound comes from, even with your eyes shut?\n\nYour ears sit on opposite sides of your head. A sound from one side reaches the nearer ear first.\nStraight from the side, the far ear hears it about two-thirds of a millisecond later.\nStraight ahead, a turn of just one degree makes a gap of about nine millionths of a second.\n\nYour brain reads gaps that small. That is your sense of direction.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#hearing",
+    "#psychoacoustics",
+    "#acoustics",
+    "#livesound",
+    "#spatialaudio",
+    "#eventproduction"
+  ],
+  "youtube_title": "How your ears tell where a sound comes from",
+  "linkedin": "How can you tell where a sound comes from, even with your eyes shut?\n\nPartly by timing. Your ears sit on opposite sides of your head, so a sound arriving from one side reaches the nearer ear slightly before the far one. The brain compares the two and turns that tiny delay into a sense of direction.\n\nThe delay is easy to estimate. Using a common textbook model of the head as a sphere about 17.5 centimetres across, and sound travelling at 343 metres a second, a sound from directly to one side reaches the far ear about 0.66 milliseconds after the near one. Straight ahead, the delay is zero. Turn the source just one degree away from straight ahead and the gap is only about nine millionths of a second, yet listeners can typically detect a change of around one degree in front of them. For high-pitched sounds the head also casts an acoustic shadow, so the far ear hears them a little quieter, which adds a second clue.\n\nWhat that means for an event:\n\n1. People hear sound coming from the nearest speaker. With speakers spread wide, someone standing close to one side tends to hear everything coming from that side, whatever is happening on stage.\n\n2. Timing shapes where sound seems to come from. The same principle is why delay speakers are timed to arrive just after the main system, so the sound still seems to come from the stage.\n\n3. Centre fills help the front rows. Small speakers along the stage lip keep the sound anchored to the performers for people standing close.\n\nThe honest limit: the figures come from a simplified round-head model. Real heads and ears differ, and in rooms full of reflections the brain leans mostly on the first sound to arrive.\n\nThe short video shows the computed delay between the two ears as a sound moves around the listener.\n\nFollow Vital Acoustica for more sound, explained.\n\n#acoustics #livesound #hearing #eventproduction"
+}

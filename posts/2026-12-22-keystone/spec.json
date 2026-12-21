@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-22-keystone",
+  "scene": "keystone",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why does a tilted projector make a *trapezoid?*",
+  "params": {
+    "half_angle_deg": 15,
+    "tilt_deg": 20
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a projected picture turn into a trapezoid when the projector tilts up?"
+    },
+    {
+      "id": "rays",
+      "say": "Light from the lens spreads out. Tilt it up, and the top of the picture travels further than the bottom."
+    },
+    {
+      "id": "wider",
+      "hold": 0.3,
+      "say": "Further means wider. With this lens, tilted up twenty degrees, the top comes out about a fifth wider."
+    },
+    {
+      "id": "fix",
+      "hold": 0.3,
+      "say": "Keystone correction squares it up, but only by using fewer of the pixels."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Aim straight at the middle of the screen, and the picture stays square and sharp."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why does a projected picture turn into a trapezoid when the projector tilts up?\n\nLight from the lens spreads out. Tilt it up, and the top of the picture travels further than the bottom.\nFurther means wider. With this lens, tilted up twenty degrees, the top comes out about a fifth wider.\nKeystone correction squares it up, but only by using fewer of the pixels.\n\nAim straight at the middle of the screen, and the picture stays square and sharp.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#projection",
+    "#keystone",
+    "#avproduction",
+    "#conference",
+    "#optics",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why a tilted projector makes a trapezoid: keystone explained",
+  "linkedin": "Why does a projected picture turn into a trapezoid when the projector tilts up?\n\nA projector sends its picture out as a spreading cone of light. When it points straight at the middle of a screen, every part of the picture travels about the same distance and the image lands as a clean rectangle. Tilt the projector upwards, which is common when it sits on a low table, and the light heading for the top of the screen has further to travel than the light heading for the bottom. Because the cone keeps spreading, the part that travels further comes out wider. The result is a trapezoid, wider at the top, known as keystone distortion.\n\nThe size of the effect follows from simple geometry. In the video, a lens that spreads the picture 15 degrees either side of its centre, tilted up 20 degrees, makes the top edge about 22 per cent wider than the bottom edge.\n\nWhat that means for an event:\n\n1. Placement comes first. A projector at the height of the middle of the screen, aimed straight at it, gives a square picture with no correction needed.\n\n2. Correction has a cost. Digital keystone correction shrinks the wider part of the picture to match, so part of the projector's pixels go unused and fine text can soften.\n\n3. Lens shift is the better fix. Many installation projectors can move the image up or down optically without tilting, keeping the picture square and using every pixel.\n\nThe honest limit: the numbers are for one example lens and tilt. Wider lenses and steeper tilts make the effect stronger, and sideways angles add their own distortion.\n\nThe short video shows the computed shape of the picture on the screen as the projector tilts.\n\nFollow Vital Acoustica for more light, explained.\n\n#projection #avproduction #conference #eventproduction"
+}
