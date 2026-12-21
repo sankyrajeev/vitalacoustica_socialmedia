@@ -22,11 +22,14 @@
       "networks": [
         "linkedin"
       ],
-      "metricool_post_id": 479027898,
+      "metricool_post_id": 479029102,
       "metricool_post_uuid": "5435604437117586352",
       "text": "linkedin",
-      "publish_at": "2026-12-22T12:00:00+05:30",
-      "status": "scheduled"
+      "publish_at": "2026-12-21T23:35:00+05:30",
+      "status": "published",
+      "public_links": {
+        "linkedin": "https://linkedin.com/feed/update/urn:li:ugcPost:7540841419402452993"
+      }
     }
   ]
 }
