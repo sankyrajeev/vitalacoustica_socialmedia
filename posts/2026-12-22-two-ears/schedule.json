@@ -11,7 +11,11 @@
       "metricool_post_id": 479737345,
       "metricool_post_uuid": "1532666971426209932",
       "text": "caption",
-      "status": "scheduled"
+      "status": "published",
+      "public_links": {
+        "instagram": "https://www.instagram.com/reel/DhPM0zFAosn/",
+        "youtube": "https://www.youtube.com/shorts/0czl0V9UV5Q"
+      }
     },
     {
       "networks": [
@@ -20,7 +24,10 @@
       "metricool_post_id": 479737815,
       "metricool_post_uuid": "3913558281113977297",
       "text": "linkedin",
-      "status": "scheduled"
+      "status": "published",
+      "public_links": {
+        "linkedin": "https://linkedin.com/feed/update/urn:li:ugcPost:7540997279588110336"
+      }
     }
   ]
 }
