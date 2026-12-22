@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-23-bit-depth",
+  "scene": "bit-depth",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why do engineers record at *twenty-four bits?*",
+  "params": {
+    "bits_a": 16,
+    "bits_b": 24
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why do sound engineers record at twenty-four bits?"
+    },
+    {
+      "id": "bits",
+      "say": "Each sample of sound is stored as a number. Every extra bit doubles how many levels it can hold."
+    },
+    {
+      "id": "db",
+      "hold": 0.3,
+      "say": "Each doubling adds about six decibels between the quietest detail and the loudest peak."
+    },
+    {
+      "id": "numbers",
+      "hold": 0.4,
+      "say": "Sixteen bits gives about ninety-six decibels. Twenty-four gives about a hundred and forty-four."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So levels can sit well below the ceiling, and still stay far above the noise."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why do sound engineers record at twenty-four bits?\n\nEach sample of sound is stored as a number. Every extra bit doubles how many levels it can hold.\nEach doubling adds about six decibels between the quietest detail and the loudest peak.\nSixteen bits gives about 96 decibels. Twenty-four gives about 144.\n\nSo levels can sit well below the ceiling, and still stay far above the noise.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#bitdepth",
+    "#recording",
+    "#audioengineering",
+    "#livesound",
+    "#digitalaudio",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why engineers record at 24-bit: bit depth explained",
+  "linkedin": "Why do sound engineers record at twenty-four bits?\n\nDigital audio stores sound as a long series of samples, and each sample is a number that says how far the wave has moved at that instant. Bit depth is how many binary digits are used for each of those numbers. Every extra bit doubles the number of levels a sample can take, and every doubling adds about six decibels to the range between the smallest change that can be recorded and the loudest level before the signal hits the top.\n\nThe arithmetic is exact enough to be useful. Sixteen bits gives 65,536 levels and a theoretical range of about 96 decibels, which is what a CD uses. Twenty-four bits gives more than sixteen million levels and a theoretical range of about 144 decibels, far more than any microphone, preamplifier or room can deliver in practice.\n\nWhat that means for an event:\n\n1. Recordings can be set conservatively. With 24 bits, levels can be kept well below the maximum to leave room for unexpected peaks, and the quiet parts still sit comfortably above the noise.\n\n2. Clipping is still the real danger. Bit depth adds room at the bottom, not the top. Anything that hits the ceiling is still cut flat, so headroom matters as much as ever.\n\n3. Ask for 24-bit files. When an event is being recorded or streamed for later editing, 24-bit multitrack files give the editor far more freedom than 16-bit ones.\n\nThe honest limit: the figures are theoretical maximums. In practice the noise of microphones, preamplifiers and converters sets the floor long before the last few bits are used.\n\nThe short video shows the computed number of levels and dynamic range as the bit depth increases.\n\nFollow Vital Acoustica for more sound, explained.\n\n#audioengineering #recording #livesound #eventproduction"
+}

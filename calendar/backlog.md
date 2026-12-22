@@ -50,6 +50,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Crossovers: why a speaker has more than one driver, and how the two halves add back up → `posts/2026-12-15-crossover`
 - [x] E — Flutter echo: why a clap rings between two bare, parallel walls, and why covering one wall stops it → `posts/2026-12-16-flutter-echo`
 - [x] E — Two ears: how the time gap between the ears gives a sense of direction (Woodworth head model) → `posts/2026-12-22-two-ears`
+- [x] E — Bit depth: about 6 dB of range per bit, 96 dB at 16-bit and 144 dB at 24-bit → `posts/2026-12-23-bit-depth`
 
 ## Light
 
@@ -98,3 +99,4 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Fine dimming: why slow fades look steppy at the bottom on one channel, and how 16-bit fixes it → `posts/2026-12-15-fine-dimming`
 - [x] E — Long LED strips: why their light fades more slowly up close (cylinder, not ball), then like any small light far away → `posts/2026-12-16-strip-falloff`
 - [x] E — Keystone: why a projector tilted up throws a trapezoid, and why correction costs pixels → `posts/2026-12-22-keystone`
+- [x] E — Wall bounce: why a white room looks brighter than a black one (bounces add ρ/(1−ρ)) → `posts/2026-12-23-wall-bounce`

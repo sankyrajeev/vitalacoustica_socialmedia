@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-23-wall-bounce",
+  "scene": "wall-bounce",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why does a white room look *so much brighter?*",
+  "params": {
+    "rho_white": 0.8,
+    "rho_black": 0.05
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does the same rig look much brighter in a white room than a black one?"
+    },
+    {
+      "id": "bounce",
+      "say": "Light that hits a wall does not stop. A white wall sends most of it back into the room, again and again."
+    },
+    {
+      "id": "sum",
+      "hold": 0.4,
+      "say": "With walls that reflect eighty per cent, all those bounces add up to four times the light of the fixtures alone."
+    },
+    {
+      "id": "black",
+      "hold": 0.3,
+      "say": "Black drapes send back almost nothing, so you only get the light you point."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "That is why black venues need more fixtures, and white rooms are hard to keep dark."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why does the same rig look much brighter in a white room than a black one?\n\nLight that hits a wall does not stop. A white wall sends most of it back into the room, again and again.\nWith walls that reflect eighty per cent, all those bounces add up to four times the light of the fixtures alone.\nBlack drapes send back almost nothing, so you only get the light you point.\n\nThat is why black venues need more fixtures, and white rooms are hard to keep dark.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#lightingdesign",
+    "#eventlighting",
+    "#venuedesign",
+    "#stagelighting",
+    "#optics",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why white rooms look brighter: light bouncing off the walls",
+  "linkedin": "Why does the same rig look much brighter in a white room than a black one?\n\nBecause light that hits a surface does not simply stop. A wall, ceiling or floor reflects part of it back into the room, where it lands on other surfaces and reflects again. A white wall reflects most of the light that reaches it; black drape reflects very little.\n\nIn an idealised room where the light bounces evenly, the extra light from all those bounces adds up to a simple series. With surfaces that reflect 80 per cent, the first bounce adds 80 per cent of the direct light, the second 64 per cent, the third about half, and so on. Added together, the bounced light comes to four times the light from the fixtures alone, so the room is about five times as bright overall. With surfaces that reflect only 5 per cent, the bounces add about 5 per cent and almost everything you see comes straight from the fixtures.\n\nWhat that means for an event:\n\n1. Black venues need more light. In a black box or a fully draped hall, every lit area has to be lit directly, so plans need more fixtures or more output.\n\n2. White rooms are hard to make dark. In hotel ballrooms and white halls, spill from stage and screen lighting bounces around and lifts the whole room, which washes out projection and moody looks.\n\n3. Drapes change the room. Adding black drapes, or masking white walls, gives back control over where the light goes.\n\nThe honest limit: the figures come from an idealised model in which light bounces evenly around a closed room. Real rooms have windows, open doors, furniture and people, and different surfaces reflect differently, so the real gain is usually smaller than the ideal.\n\nThe short video shows the computed light from each bounce for white and black surfaces.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #eventlighting #venuedesign #eventproduction"
+}
