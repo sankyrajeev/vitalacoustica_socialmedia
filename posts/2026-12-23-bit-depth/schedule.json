@@ -1,0 +1,41 @@
+{
+  "metricool_brand_id": 8029009,
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/16412b9884092c3a2d35bc552299354f822fcde0/posts/2026-12-23-bit-depth/video.mp4",
+  "note": "session stalled on 23 Dec; YouTube hit the daily upload limit, so YouTube and LinkedIn moved to 24 Dec",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL"
+      ],
+      "metricool_post_id": 481596360,
+      "metricool_post_uuid": "-2622977475717476810",
+      "text": "caption",
+      "publish_at": "2026-12-23T10:00:00+05:30",
+      "status": "published",
+      "public_links": {
+        "instagram": "https://www.instagram.com/reel/DhRxi-PNQZM/"
+      },
+      "youtube_error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com'"
+    },
+    {
+      "networks": [
+        "youtube:short"
+      ],
+      "metricool_post_id": 483515854,
+      "metricool_post_uuid": "8527161472921256764",
+      "text": "caption",
+      "publish_at": "2026-12-24T10:00:00+05:30",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 483516646,
+      "metricool_post_uuid": "-4674421537144745994",
+      "text": "linkedin",
+      "publish_at": "2026-12-24T10:00:00+05:30",
+      "status": "scheduled"
+    }
+  ]
+}
