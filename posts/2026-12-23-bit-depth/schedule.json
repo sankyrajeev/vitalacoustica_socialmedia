@@ -25,7 +25,8 @@
       "metricool_post_uuid": "8527161472921256764",
       "text": "caption",
       "publish_at": "2026-12-24T10:00:00+05:30",
-      "status": "scheduled"
+      "status": "failed",
+      "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com'"
     },
     {
       "networks": [
@@ -35,7 +36,10 @@
       "metricool_post_uuid": "-4674421537144745994",
       "text": "linkedin",
       "publish_at": "2026-12-24T10:00:00+05:30",
-      "status": "scheduled"
+      "status": "published",
+      "public_links": {
+        "linkedin": "https://linkedin.com/feed/update/urn:li:ugcPost:7541722059245056000"
+      }
     }
   ]
 }
