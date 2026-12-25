@@ -1,0 +1,26 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-25T18:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/d17265f3300516b7ebed1fc8ce8e5a3c9428482c/posts/2026-12-25-fibre-stars/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL",
+        "youtube:short"
+      ],
+      "metricool_post_id": 485030974,
+      "metricool_post_uuid": "5457973324663311998",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 485031624,
+      "metricool_post_uuid": "-4462405221857016166",
+      "text": "linkedin",
+      "status": "scheduled"
+    }
+  ]
+}

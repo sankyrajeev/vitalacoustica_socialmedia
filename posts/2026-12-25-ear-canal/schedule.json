@@ -1,0 +1,36 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-25T10:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/d17265f3300516b7ebed1fc8ce8e5a3c9428482c/posts/2026-12-25-ear-canal/video.mp4",
+  "note": "YouTube moved to the afternoon because morning uploads hit the daily YouTube upload limit on 23 and 24 Dec",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL"
+      ],
+      "metricool_post_id": 485030153,
+      "metricool_post_uuid": "-2250339779575789542",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 485030448,
+      "metricool_post_uuid": "-3283311578613461828",
+      "text": "linkedin",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "youtube:short"
+      ],
+      "metricool_post_id": 485030730,
+      "metricool_post_uuid": "-6088298685152869000",
+      "text": "caption",
+      "publish_at": "2026-12-25T14:00:00+05:30",
+      "status": "scheduled"
+    }
+  ]
+}
