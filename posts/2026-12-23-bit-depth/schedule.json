@@ -49,8 +49,11 @@
       "metricool_post_uuid": "-1165861170762985961",
       "text": "caption",
       "publish_at": "2026-12-25T14:30:00+05:30",
-      "status": "scheduled",
-      "note": "second YouTube retry, moved to the afternoon"
+      "status": "published",
+      "note": "second YouTube retry, moved to the afternoon",
+      "public_links": {
+        "youtube": "https://www.youtube.com/shorts/rlz75L-EXeI"
+      }
     }
   ]
 }
