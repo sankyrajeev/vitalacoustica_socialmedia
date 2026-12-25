@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-26-latency",
+  "scene": "latency",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Is a few milliseconds of *digital delay* a problem?",
+  "params": {
+    "c": 343,
+    "digital_ms": 2,
+    "monitor_m": 2,
+    "crowd_m": 20
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Is a couple of milliseconds of digital delay in a sound system a problem?"
+    },
+    {
+      "id": "air",
+      "say": "Sound in air covers about thirty-four centimetres every millisecond."
+    },
+    {
+      "id": "same",
+      "hold": 0.3,
+      "say": "So two milliseconds of processing is the same as standing about seventy centimetres further away."
+    },
+    {
+      "id": "compare",
+      "hold": 0.4,
+      "say": "A wedge two metres from a singer already adds six milliseconds. Twenty metres out, nearly sixty."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Small digital delays hide inside the air's own. Distance matters far more."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Is a couple of milliseconds of digital delay in a sound system a problem?\n\nSound in air covers about thirty-four centimetres every millisecond.\nSo two milliseconds of processing is the same as standing about seventy centimetres further away.\nA wedge two metres from a singer already adds six milliseconds. Twenty metres out, nearly sixty.\n\nSmall digital delays hide inside the air's own. Distance matters far more.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#latency",
+    "#livesound",
+    "#digitalaudio",
+    "#audioengineering",
+    "#monitors",
+    "#eventproduction"
+  ],
+  "youtube_title": "Digital latency vs distance: 1 ms is 34 cm of air",
+  "linkedin": "Is a couple of milliseconds of digital delay in a sound system a problem?\n\nEvery digital mixing desk, processor and wireless link takes a little time to turn sound into numbers, work on it and turn it back. That delay is called latency, and it is usually measured in milliseconds. It sounds alarming, but it helps to compare it with something every sound system already has: the time sound takes to travel through the air.\n\nSound covers about 34 centimetres every millisecond. Two milliseconds of processing therefore delays the sound by the same amount as standing about 70 centimetres further from the speaker. A monitor wedge two metres from a performer already adds nearly six milliseconds of travel time. Someone twenty metres from the stage hears everything nearly sixty milliseconds late, simply because of the distance.\n\nWhat that means for an event:\n\n1. Small latencies are rarely the problem. A few milliseconds through a desk is usually smaller than the delay the room adds anyway.\n\n2. Delays add up. Each digital device in the chain adds its own latency, so a long chain of converters, processors and wireless links can add up to a figure worth checking.\n\n3. In-ear monitors are the exception. With in-ear monitoring there is no air path to hide behind, and some performers notice small delays more, especially when they also hear their own voice through their head.\n\nThe honest limit: the figures here are simple travel-time arithmetic. Actual latency varies by device and settings, so a system engineer checks the real numbers in the equipment.\n\nThe short video shows the computed delay of sound in air next to a typical digital processing delay.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #audioengineering #digitalaudio #eventproduction"
+}

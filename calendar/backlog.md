@@ -52,6 +52,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Two ears: how the time gap between the ears gives a sense of direction (Woodworth head model) → `posts/2026-12-22-two-ears`
 - [x] E — Bit depth: about 6 dB of range per bit, 96 dB at 16-bit and 144 dB at 24-bit → `posts/2026-12-23-bit-depth`
 - [x] E — Ear canal resonance: a quarter wave in 2.5 cm gives about 3.4 kHz, why alarms sound piercing → `posts/2026-12-25-ear-canal`
+- [x] K — Digital latency vs distance: 1 ms is about 34 cm of air → `posts/2026-12-26-latency`
 
 ## Light
 
@@ -102,3 +103,4 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Keystone: why a projector tilted up throws a trapezoid, and why correction costs pixels → `posts/2026-12-22-keystone`
 - [x] E — Wall bounce: why a white room looks brighter than a black one (bounces add ρ/(1−ρ)) → `posts/2026-12-23-wall-bounce`
 - [x] E — Fibre-optic star cloths: total internal reflection past the 42° critical angle → `posts/2026-12-25-fibre-stars`
+- [x] E — Gobo images: why a lens flips the pattern and magnifies it (thin-lens equation) → `posts/2026-12-26-gobo-image`

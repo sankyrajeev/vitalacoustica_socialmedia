@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-26-gobo-image",
+  "scene": "gobo-image",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "Why is a gobo made *upside down?*",
+  "params": {
+    "f_mm": 100,
+    "image_m": 6,
+    "gobo_mm": 30
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why is a gobo pattern made upside down and back to front?"
+    },
+    {
+      "id": "lens",
+      "say": "The lens in front of it gathers the light from each point of the gobo and focuses it on the wall."
+    },
+    {
+      "id": "cross",
+      "hold": 0.3,
+      "say": "Rays from the top of the gobo cross over to the bottom of the picture, so the image comes out flipped."
+    },
+    {
+      "id": "size",
+      "hold": 0.4,
+      "say": "With this lens, six metres away, a thirty millimetre gobo becomes a picture almost two metres wide."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So text and logos are cut reversed, and come out the right way round on the wall."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Why is a gobo pattern made upside down and back to front?\n\nThe lens in front of it gathers the light from each point of the gobo and focuses it on the wall.\nRays from the top of the gobo cross over to the bottom of the picture, so the image comes out flipped.\nWith this lens, six metres away, a thirty millimetre gobo becomes a picture almost two metres wide.\n\nSo text and logos are cut reversed, and come out the right way round on the wall.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#gobo",
+    "#lightingdesign",
+    "#stagelighting",
+    "#eventbranding",
+    "#optics",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why gobos are made upside down: how a lens flips the image",
+  "linkedin": "Why is a gobo pattern made upside down and back to front?\n\nA gobo is a small stencil, usually metal or glass, that sits inside a profile or moving-head fixture. The fixture's lens does the same job as the lens in a slide projector or a camera: it gathers the light coming from each point of the gobo and brings it back together at a single point on the wall or floor, forming a sharp picture.\n\nTo do that, the rays cross over inside the lens. Light from the top of the gobo lands at the bottom of the picture, and light from the left lands on the right, so the projected image is upside down and reversed. The size follows the thin-lens equation. In the video, a lens with a focal length of 100 millimetres focused at six metres puts the gobo about 102 millimetres behind the lens and magnifies it about 59 times, so a 30 millimetre pattern becomes a picture roughly 1.8 metres across.\n\nWhat that means for an event:\n\n1. Custom gobos are drawn reversed. Logos, names and text are made so that the lens flips them the right way round. Tell the maker which way the gobo will be installed and viewed.\n\n2. Size comes from the lens and the throw. Moving the fixture further away or changing the lens or zoom changes the size of the projection, so plan the throw distance with the size you want.\n\n3. Focus changes with distance. A gobo focused for one throw distance will blur at another, so it is set for the surface it lands on.\n\nThe honest limit: the numbers are for a simple single thin lens. Real fixtures use several lenses and a zoom, but the image is still flipped and the size still scales with the throw.\n\nThe short video shows the computed rays and size of a gobo projected through a lens.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #stagelighting #eventbranding #eventproduction"
+}
