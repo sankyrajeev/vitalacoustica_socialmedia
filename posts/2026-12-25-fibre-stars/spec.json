@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-25-fibre-stars",
+  "scene": "fibre-stars",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "How does a star cloth carry light to *hundreds of tiny points?*",
+  "params": {
+    "n": 1.5
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "How does a star cloth carry light to hundreds of tiny points?"
+    },
+    {
+      "id": "fibre",
+      "say": "Each star is the tip of a thin fibre, and every fibre is lit from one box."
+    },
+    {
+      "id": "inside",
+      "hold": 0.3,
+      "say": "Light inside a fibre keeps meeting its wall. At steep angles, some of it escapes."
+    },
+    {
+      "id": "angle",
+      "hold": 0.4,
+      "say": "But in glass, past about forty-two degrees from straight on, none can get out. It all reflects back in."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So the light bounces along the fibre, round the bends, until it leaves at the tip."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "How does a star cloth carry light to hundreds of tiny points?\n\nEach star is the tip of a thin fibre, and every fibre is lit from one box.\nLight inside a fibre keeps meeting its wall. At steep angles, some of it escapes.\nBut in glass, past about forty-two degrees from straight on, none can get out. It all reflects back in.\n\nSo the light bounces along the fibre, round the bends, until it leaves at the tip.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#fibreoptic",
+    "#starcloth",
+    "#stagedesign",
+    "#lightingdesign",
+    "#optics",
+    "#eventproduction"
+  ],
+  "youtube_title": "How fibre-optic star cloths trap light: total internal reflection",
+  "linkedin": "How does a star cloth carry light to hundreds of tiny points?\n\nA fibre-optic star cloth is a drape threaded with thin optical fibres. One end of every fibre is gathered into a light source, often called an illuminator, and the other end pokes through the fabric as a single point of light. One box can light hundreds of stars, and changing its colour or effect changes them all at once.\n\nThe fibres work by total internal reflection. Whenever light inside glass meets the boundary with air, part of it can pass out and part reflects back in. How much escapes depends on the angle. For glass with a refractive index of about 1.5, Snell's law gives a critical angle of about 42 degrees from straight on: beyond that, no light can leave at all and all of it reflects back inside. Light travelling along a fibre meets the wall at a glancing angle, well past that limit, so it is trapped and carried along the length, even round gentle curves, until it reaches the tip. Real optical fibres add a cladding layer with a slightly lower index, which protects the surface and keeps the reflection clean.\n\nWhat that means for an event:\n\n1. One source, many points. Star cloths and fibre-optic ceilings give hundreds of points of light without wiring hundreds of lamps, and the illuminator can sit out of sight.\n\n2. Mind the bends. Sharp kinks let light escape and can crack fibres, so cloths should be rigged and folded with care.\n\n3. Maintenance is easy. With the light source in one box, servicing or changing the effect does not mean touching the cloth.\n\nThe honest limit: the 42-degree figure is for plain glass meeting air. Plastic fibres and clad fibres have slightly different angles, and every fibre loses some light along its length.\n\nThe short video shows the computed share of light reflected at the glass surface as the angle changes.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #stagedesign #optics #eventproduction"
+}

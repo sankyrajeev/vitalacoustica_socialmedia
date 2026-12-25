@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-25-ear-canal",
+  "scene": "ear-canal",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Why does a smoke alarm sound *so piercing?*",
+  "params": {
+    "length_m": 0.025,
+    "c": 343
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Why does a smoke alarm sound so piercing?"
+    },
+    {
+      "id": "canal",
+      "say": "Your ear canal is a small tube, about two and a half centimetres long, closed at the eardrum."
+    },
+    {
+      "id": "fit",
+      "hold": 0.3,
+      "say": "A tube closed at one end rings when exactly a quarter of a wavelength fits inside it."
+    },
+    {
+      "id": "number",
+      "hold": 0.4,
+      "say": "Here, that is a wavelength of ten centimetres: about three and a half thousand hertz."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So your ears naturally boost that range. Alarms pitched near it cut through everything."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Why does a smoke alarm sound so piercing?\n\nYour ear canal is a small tube, about two and a half centimetres long, closed at the eardrum.\nA tube closed at one end rings when exactly a quarter of a wavelength fits inside it.\nHere, that is a wavelength of ten centimetres: about three and a half thousand hertz.\n\nSo your ears naturally boost that range. Alarms pitched near it cut through everything.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#hearing",
+    "#acoustics",
+    "#psychoacoustics",
+    "#livesound",
+    "#resonance",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why your ears boost 3 kHz: the ear canal resonance",
+  "linkedin": "Why does a smoke alarm sound so piercing?\n\nPart of the answer is the shape of your ear. The ear canal is a short tube, roughly two and a half centimetres long in an adult, open at the outside and closed at the far end by the eardrum. A tube closed at one end resonates when a quarter of a sound's wavelength fits inside it, the same physics that sets the note of a stopped organ pipe or a bottle you blow across.\n\nWith sound travelling at 343 metres a second, a quarter wavelength of 2.5 centimetres means a full wavelength of 10 centimetres, which corresponds to about 3,400 hertz. Sounds in that region are naturally boosted on their way to the eardrum, by around ten decibels or so in real ears, which is one reason human hearing is most sensitive in the range of roughly two to five thousand hertz. Many alarms and warning signals are pitched in that range precisely because they are hard to miss there.\n\nWhat that means for an event:\n\n1. Small changes in that range are very noticeable. A little too much level between about two and five thousand hertz makes a sound system feel harsh and tiring, even when the overall volume is unchanged.\n\n2. It is also where clarity lives. The consonants that make speech easy to follow sit around the same region, so careful balance there helps presenters be understood.\n\n3. Protect the ears that are working. Crew who spend long days near loudspeakers benefit from hearing protection, because the ear's own boost in this range adds to the exposure.\n\nThe honest limit: ear canals vary in length and shape from person to person, so the exact resonance differs, and the simple closed-tube model ignores the outer ear, which shapes the response too.\n\nThe short video shows how a quarter wavelength fits the ear canal and the frequency it gives.\n\nFollow Vital Acoustica for more sound, explained.\n\n#acoustics #hearing #livesound #eventproduction"
+}
