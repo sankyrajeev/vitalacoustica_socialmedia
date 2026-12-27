@@ -1,0 +1,35 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-28T10:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/549bed135abcd289b70ec6a3dc8f130621aedb8c/posts/2026-12-28-foam-myth/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL"
+      ],
+      "metricool_post_id": 489001451,
+      "metricool_post_uuid": "-6807776063441909055",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 489001600,
+      "metricool_post_uuid": "6215811377812096895",
+      "text": "linkedin",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "youtube:short"
+      ],
+      "metricool_post_id": 489001704,
+      "metricool_post_uuid": "3356646670798244174",
+      "text": "caption",
+      "publish_at": "2026-12-28T14:00:00+05:30",
+      "status": "scheduled"
+    }
+  ]
+}
