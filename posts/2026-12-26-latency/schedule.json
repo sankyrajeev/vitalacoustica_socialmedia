@@ -11,7 +11,10 @@
       "metricool_post_id": 487637484,
       "metricool_post_uuid": "-4128624574834719616",
       "text": "caption",
-      "status": "scheduled"
+      "status": "published",
+      "public_links": {
+        "instagram": "https://www.instagram.com/reel/DhcEzyminC7/"
+      }
     },
     {
       "networks": [
@@ -20,7 +23,10 @@
       "metricool_post_id": 487637889,
       "metricool_post_uuid": "2150366601207825038",
       "text": "linkedin",
-      "status": "scheduled"
+      "status": "published",
+      "public_links": {
+        "linkedin": "https://linkedin.com/feed/update/urn:li:ugcPost:7542809230555103233"
+      }
     },
     {
       "networks": [
@@ -30,7 +36,10 @@
       "metricool_post_uuid": "-9174986821526731287",
       "text": "caption",
       "publish_at": "2026-12-27T14:00:00+05:30",
-      "status": "scheduled"
+      "status": "published",
+      "public_links": {
+        "youtube": "https://www.youtube.com/shorts/Pmfhj4Ro4Gk"
+      }
     }
   ]
 }
