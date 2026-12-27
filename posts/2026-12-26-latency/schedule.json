@@ -1,0 +1,36 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-27T10:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/316433b3e5795f6adbb57e31c2e36d7660c9d4ae/posts/2026-12-26-latency/video.mp4",
+  "note": "made for 26 Dec; scheduling was interrupted at the approval prompt that day, so it goes out on 27 Dec",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL"
+      ],
+      "metricool_post_id": 487637484,
+      "metricool_post_uuid": "-4128624574834719616",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 487637889,
+      "metricool_post_uuid": "2150366601207825038",
+      "text": "linkedin",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "youtube:short"
+      ],
+      "metricool_post_id": 487638097,
+      "metricool_post_uuid": "-9174986821526731287",
+      "text": "caption",
+      "publish_at": "2026-12-27T14:00:00+05:30",
+      "status": "scheduled"
+    }
+  ]
+}
