@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-28-foam-myth",
+  "format": "myth-or-fact",
+  "scene": "foam-myth",
+  "pillar": "sound-explained",
+  "kicker": "Myth or fact",
+  "hook": "Foam on the walls *soundproofs* a room.",
+  "params": {
+    "foam": 1.5,
+    "board": 10,
+    "brick": 200,
+    "verdict": "MYTH"
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Myth or fact: foam on the walls soundproofs a room."
+    },
+    {
+      "id": "verdict",
+      "hold": 0.3,
+      "say": "Myth. Foam soaks up echoes inside a room, but sound passes straight through it."
+    },
+    {
+      "id": "mass",
+      "hold": 0.3,
+      "say": "Blocking sound takes mass. Each time a wall's weight doubles, it stops about six decibels more."
+    },
+    {
+      "id": "compare",
+      "hold": 0.4,
+      "say": "A brick wall is over a hundred times heavier than foam panels, so it blocks roughly forty decibels more."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "To keep sound in, add mass and seal the gaps. Use foam to make the room itself sound better."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Myth or fact: foam on the walls soundproofs a room.\n\nMyth. Foam soaks up echoes inside a room, but sound passes straight through it.\nBlocking sound takes mass. Each time a wall's weight doubles, it stops about six decibels more.\nA brick wall is over a hundred times heavier than foam panels, so it blocks roughly forty decibels more.\n\nTo keep sound in, add mass and seal the gaps. Use foam to make the room itself sound better.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#mythorfact",
+    "#soundproofing",
+    "#acoustics",
+    "#roomacoustics",
+    "#venuedesign",
+    "#eventproduction"
+  ],
+  "youtube_title": "Myth or fact: does foam soundproof a room?",
+  "linkedin": "Myth or fact: foam on the walls soundproofs a room.\n\nMyth. Acoustic foam is very good at one job and almost useless at another. Inside a room it absorbs sound that would otherwise bounce off hard walls, which cuts echo and makes speech and music clearer. What it does not do is stop sound from getting out of the room, or in from outside.\n\nKeeping sound in is a different problem, called sound insulation, and it depends mainly on mass. A simple rule from building acoustics, the mass law, says that each time the weight of a wall per square metre doubles, it blocks about six decibels more. Foam panels weigh around a kilogram or two per square metre. A solid brick wall weighs something like two hundred, over a hundred times more, which by the mass law blocks roughly forty decibels more sound. Gaps matter as much as mass: a door with a gap under it, or an open vent, lets sound straight through however heavy the wall is.\n\nWhat that means for an event:\n\n1. Choose the right fix for the problem. If neighbours or the next hall are the worry, the answer is heavy, sealed construction and control of levels and low frequencies, not foam.\n\n2. Foam and drapes still help inside. They reduce echo and make a hard room more comfortable to listen in, which can even let the system run quieter.\n\n3. Bass is the hardest to stop. Low frequencies get through walls far more easily than high ones, so the thump usually travels furthest.\n\nThe honest limit: the mass law is a simplification. Real walls with air gaps, double layers or resilient fixings can do better than the rule suggests, and weak spots like doors and windows often decide the result.\n\nThe short video compares the computed extra sound blocked by heavier walls.\n\nFollow Vital Acoustica for more sound, explained.\n\n#acoustics #soundproofing #venuedesign #eventproduction"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-28-led-life",
+  "format": "myth-or-fact",
+  "scene": "led-life",
+  "pillar": "light-explained",
+  "kicker": "Myth or fact",
+  "hook": "LED lights *last forever.*",
+  "params": {
+    "rated_h": 50000,
+    "verdict": "MYTH"
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Myth or fact: LED lights last forever."
+    },
+    {
+      "id": "verdict",
+      "hold": 0.3,
+      "say": "Myth. LEDs rarely just stop working. Instead, they slowly get dimmer."
+    },
+    {
+      "id": "rated",
+      "hold": 0.3,
+      "say": "Their rated life is usually counted until they give only seventy per cent of their first light."
+    },
+    {
+      "id": "mix",
+      "hold": 0.4,
+      "say": "So old and new fixtures side by side can look uneven, and their colour can drift apart too."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Ask about fixture hours, and keep lights of a similar age together on one stage."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Myth or fact: LED lights last forever.\n\nMyth. LEDs rarely just stop working. Instead, they slowly get dimmer.\nTheir rated life is usually counted until they give only seventy per cent of their first light.\nSo old and new fixtures side by side can look uneven, and their colour can drift apart too.\n\nAsk about fixture hours, and keep lights of a similar age together on one stage.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#mythorfact",
+    "#ledlighting",
+    "#lightingdesign",
+    "#stagelighting",
+    "#eventlighting",
+    "#eventproduction"
+  ],
+  "youtube_title": "Myth or fact: do LED lights last forever?",
+  "linkedin": "Myth or fact: LED lights last forever.\n\nMyth. LEDs last a long time, but they do not last forever, and they usually do not fail the way old lamps did. A filament lamp works until the filament breaks, then stops. An LED tends to keep working while its light output falls slowly over thousands of hours of use.\n\nBecause of that, LED life is usually given as a figure such as L70: the number of operating hours until the light output is expected to have fallen to 70 per cent of what it was when new. A fixture rated at, say, 50,000 hours to L70 will still be running at that point, just noticeably dimmer than a new one. Heat speeds the process up, which is why good fixtures put so much effort into cooling. The colour of the light can also drift a little as LEDs age, and not always by the same amount from one fixture to the next.\n\nWhat that means for an event:\n\n1. Mixed ages can look uneven. A rig that combines new fixtures with heavily used ones of the same model can show differences in brightness and colour, most visible on a plain backdrop or a cyclorama.\n\n2. Group fixtures by age. Where possible, use fixtures of similar age and hours together in the same position or wash, so they match.\n\n3. Ask the right question. Fixture hours and how the rig has been looked after say more about how it will look than the model name alone.\n\nThe honest limit: the fade shown in the video is illustrative. The actual rate depends on the LEDs, how hard they are driven and how well they are cooled, so manufacturers' data is the reference for a particular product.\n\nThe short video shows how an LED's output fades toward its rated life, and what that looks like side by side.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #ledlighting #stagelighting #eventproduction"
+}
