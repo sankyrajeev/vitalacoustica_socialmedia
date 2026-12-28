@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-29-critical-distance",
+  "format": "explainer",
+  "scene": "critical-distance",
+  "pillar": "sound-explained",
+  "kicker": "Sound explained",
+  "hook": "Five metres back, *the hall takes over.*",
+  "params": {
+    "volume_m3": 3000,
+    "rt60_s": 2,
+    "q_wide": 5,
+    "q_narrow": 20,
+    "hall_m": 24
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "In an echoey hall, step five metres back from a speaker, and the room takes over."
+    },
+    {
+      "id": "two",
+      "say": "You always hear two things: the speaker itself, and the echo bouncing round the hall."
+    },
+    {
+      "id": "cross",
+      "hold": 0.3,
+      "say": "The speaker fades as you walk away. The echo stays about the same everywhere. Past this line, echo wins."
+    },
+    {
+      "id": "aim",
+      "hold": 0.4,
+      "say": "Aim the sound four times more tightly at the crowd, and the line moves twice as far back."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "So when speech turns to mush at the back, turning it up won't help. Bring speakers closer."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "In an echoey hall, step five metres back from a speaker, and the room takes over.\n\nYou always hear two things: the speaker itself, and the echo bouncing round the hall.\nThe speaker fades as you walk away. The echo stays about the same everywhere. Past a certain line, echo wins.\nAim the sound four times more tightly at the crowd, and that line moves twice as far back.\n\nSo when speech turns to mush at the back, turning it up won't help. Bring speakers closer.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#acoustics",
+    "#livesound",
+    "#speechclarity",
+    "#banquethall",
+    "#conference",
+    "#eventproduction"
+  ],
+  "youtube_title": "Why speeches turn to mush at the back of a hall",
+  "linkedin": "In an echoey hall, step five metres back from a speaker, and the room takes over.\n\nAnywhere in a room you hear two things at once. One is the direct sound, straight from the loudspeaker. The other is the reverberant sound, which has bounced off the walls, floor and ceiling and arrives from everywhere. The direct sound drops by about six decibels each time you double your distance. The reverberant sound stays at roughly the same level across the whole hall.\n\nSomewhere the two are equal. Acousticians call that the critical distance. In the video, a hall of 3,000 cubic metres where echoes take two seconds to die away, with a fairly wide speaker, gives a critical distance of about five metres. Beyond it, listeners hear more hall than speaker, and speech starts to blur.\n\nWhat that means for an event:\n\n1. Turning it up does not fix it. More volume raises the direct sound and the echo together, so the balance at the back stays the same.\n\n2. Get closer, or aim tighter. Several smaller speakers spread through the hall put more people inside the line. So does a speaker that concentrates its sound on the audience: four times the directivity moves the line twice as far out.\n\n3. Soften the room. Carpet, drapes and a full audience shorten the echo, which pushes the line further back too.\n\nThe honest limit: the formula assumes echo spreads evenly through the hall, and real rooms are less tidy. Speech can also stay understandable some way past the line, so it is a planning guide rather than a cliff edge.\n\nThe short video shows the computed balance of speaker and echo from row to row.\n\nFollow Vital Acoustica for more sound, explained.\n\n#acoustics #livesound #conference #eventproduction"
+}

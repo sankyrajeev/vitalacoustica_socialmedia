@@ -54,6 +54,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Ear canal resonance: a quarter wave in 2.5 cm gives about 3.4 kHz, why alarms sound piercing → `posts/2026-12-25-ear-canal`
 - [x] K — Digital latency vs distance: 1 ms is about 34 cm of air → `posts/2026-12-26-latency`
 - [x] Myth — Foam on the walls soundproofs a room (myth: insulation needs mass, ~6 dB per doubling) → `posts/2026-12-28-foam-myth`
+- [x] E — Critical distance: past a few metres in an echoey hall you hear more room than speaker → `posts/2026-12-29-critical-distance`
 
 ## Light
 
@@ -106,3 +107,4 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Fibre-optic star cloths: total internal reflection past the 42° critical angle → `posts/2026-12-25-fibre-stars`
 - [x] E — Gobo images: why a lens flips the pattern and magnifies it (thin-lens equation) → `posts/2026-12-26-gobo-image`
 - [x] Myth — LED lights last forever (myth: they fade; life rated to L70) → `posts/2026-12-28-led-life`
+- [x] E — Laser vs spotlight: beam width at 100 m, drawn to scale → `posts/2026-12-29-laser-spread`

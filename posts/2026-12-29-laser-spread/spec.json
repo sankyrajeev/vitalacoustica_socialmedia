@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-29-laser-spread",
+  "format": "explainer",
+  "scene": "laser-spread",
+  "pillar": "light-explained",
+  "kicker": "Light explained",
+  "hook": "A hundred metres up, this laser is *ten centimetres wide.*",
+  "params": {
+    "laser_mrad": 1,
+    "laser_start_mm": 5,
+    "spot_deg": 5,
+    "distance_m": 100
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "A hundred metres up, this laser beam is still only about ten centimetres wide."
+    },
+    {
+      "id": "race",
+      "say": "Next to it, a narrow five degree spotlight. At the same height, its beam is nearly nine metres across."
+    },
+    {
+      "id": "why",
+      "hold": 0.3,
+      "say": "Laser light leaves almost perfectly parallel, so it barely spreads. A lamp's light fans out from the start."
+    },
+    {
+      "id": "area",
+      "hold": 0.4,
+      "say": "Seen end on, the spotlight covers about seven thousand times more area."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "That is why lasers draw crisp lines in the sky, and why they must never be aimed at eyes."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "A hundred metres up, this laser beam is still only about ten centimetres wide.\n\nNext to it, a narrow five degree spotlight. At the same height, its beam is nearly nine metres across.\nLaser light leaves almost perfectly parallel, so it barely spreads. A lamp's light fans out from the start.\nSeen end on, the spotlight covers about seven thousand times more area.\n\nThat is why lasers draw crisp lines in the sky, and why they must never be aimed at eyes.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#lasershow",
+    "#lightingdesign",
+    "#stagelighting",
+    "#newyearseve",
+    "#optics",
+    "#eventproduction"
+  ],
+  "youtube_title": "Laser vs spotlight: how wide is the beam at 100 metres?",
+  "linkedin": "A hundred metres up, this laser beam is still only about ten centimetres wide.\n\nNew Year's Eve shows often mix two kinds of beam in the sky, and they behave very differently. A spotlight, even a narrow one, sends its light out as a cone. With a five degree beam angle, the cone is nearly nine metres across at a hundred metres. Laser light leaves the projector as almost parallel rays, so it hardly spreads. In the video, a beam that starts five millimetres wide and spreads by one milliradian, a realistic figure for a show laser, is about ten centimetres wide at the same distance.\n\nSeen end on, the spotlight's beam covers roughly seven thousand times more area than the laser's. That is why a laser looks like a drawn line in haze while a spotlight looks like a shaft, and why a laser of modest power can look so bright.\n\nWhat that means for an event:\n\n1. Pick the beam for the picture. Lasers are for sharp lines, sheets and shapes. Spotlights and moving heads are for wide shafts and for actually lighting people and places.\n\n2. Lasers need haze and still air. With nothing in the air to scatter it, the beam is nearly invisible from the side, and outdoor wind clears haze quickly.\n\n3. Safety comes first. The same concentration that makes the beam crisp makes it dangerous to eyes, even far away. Show lasers need a trained operator, beams kept clear of the audience, and the necessary permissions checked before pointing one at the sky.\n\nThe honest limit: the figures are for one example of each. Spread varies between lasers, and the air itself scatters and wobbles any beam over long distances.\n\nThe short video draws both beams to the same scale.\n\nFollow Vital Acoustica for more light, explained.\n\n#lightingdesign #lasershow #stagelighting #eventproduction"
+}
