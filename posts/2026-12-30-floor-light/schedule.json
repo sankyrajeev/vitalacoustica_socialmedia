@@ -1,0 +1,26 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2026-12-30T18:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/2cd68b8e90da182611f7fc0b157535491009dc8b/posts/2026-12-30-floor-light/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL",
+        "youtube:short"
+      ],
+      "metricool_post_id": 493129400,
+      "metricool_post_uuid": "-147781991237205883",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 493129430,
+      "metricool_post_uuid": "-613040509183045802",
+      "text": "linkedin",
+      "status": "scheduled"
+    }
+  ]
+}
