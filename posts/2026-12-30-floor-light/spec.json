@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-30-floor-light",
+  "format": "spot-the-mistake",
+  "scene": "floor-light",
+  "pillar": "light-explained",
+  "kicker": "Spot the mistake",
+  "hook": "One light is *in the wrong place.* Spot the mistake.",
+  "params": {
+    "person_m": 1.75,
+    "backdrop_behind_m": 2,
+    "low": {
+      "h": 0.3,
+      "d": 2
+    },
+    "high": {
+      "h": 5,
+      "d": 3
+    }
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Spot the mistake. On this stage, one light is in the wrong place."
+    },
+    {
+      "id": "look",
+      "hold": 3.2,
+      "say": "Here's the setup. You have three seconds."
+    },
+    {
+      "id": "reveal",
+      "hold": 0.3,
+      "say": "The light is on the floor. It throws a shadow over three metres tall onto the backdrop."
+    },
+    {
+      "id": "why",
+      "hold": 0.3,
+      "say": "The light keeps spreading after it passes the presenter, so the shadow grows on its way back."
+    },
+    {
+      "id": "fix",
+      "hold": 0.6,
+      "say": "Lift the light high and out front, and the shadow drops to the floor behind them."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Before doors open, put someone on stage and check where every shadow lands."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Spot the mistake: on this stage, one light is in the wrong place.\n\nThe light is on the floor. It throws a shadow over three metres tall onto the backdrop.\nThe light keeps spreading after it passes the presenter, so the shadow grows on its way back.\nLift the light high and out front, and the shadow drops to the floor behind them.\n\nBefore doors open, put someone on stage and check where every shadow lands.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#spotthemistake",
+    "#stagelighting",
+    "#lightingdesign",
+    "#eventlighting",
+    "#conference",
+    "#eventproduction"
+  ],
+  "youtube_title": "Spot the mistake: what's wrong with this stage light?",
+  "linkedin": "Spot the mistake: on this stage, one light is in the wrong place.\n\nIt is the one on the floor. A single light sitting low in front of a presenter throws their shadow straight back onto the backdrop, and the shadow is much bigger than they are.\n\nThe size is simple geometry. Light spreads out in straight lines from the fixture. Whatever the presenter blocks keeps widening until it lands on something. In the video, the light is two metres in front of a presenter who is 1.75 metres tall, and the backdrop is two metres behind. The shadow reaches about 3.2 metres up the backdrop, right across any logo or slide.\n\nNow lift the same light to five metres and move it to three metres in front. The light comes down at a little over 45 degrees, and the shadow lands on the stage floor before it ever reaches the backdrop.\n\nWhat that means for an event:\n\n1. Light presenters from high and in front. Around 45 degrees is a common starting point. It keeps shadows off the backdrop and still reaches the face.\n\n2. Leave space behind the presenter. The further they stand from the backdrop, the more room a shadow has to fall on the floor instead.\n\n3. Test with a person, not an empty stage. Shadows only show up when somebody is standing there, so have someone walk the whole stage before doors open.\n\nThe honest limit: a low light is not always wrong. Footlights and floor uplights are used on purpose for drama, or kept soft to fill in shadows under the eyes. The problem is a strong low light used as the main light. Low ceilings may also rule out a steep angle, and then more distance from the backdrop helps most.\n\nThe short video gives you three seconds to find the problem, then shows the fix to scale.\n\nFollow Vital Acoustica for more light, explained.\n\n#stagelighting #lightingdesign #conference #eventproduction"
+}

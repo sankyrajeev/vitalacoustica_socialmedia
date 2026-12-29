@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-30-low-speaker",
+  "format": "spot-the-mistake",
+  "scene": "low-speaker",
+  "pillar": "sound-explained",
+  "kicker": "Spot the mistake",
+  "hook": "The back rows *can't make out the words.* Spot the mistake.",
+  "params": {
+    "low_m": 1.2,
+    "high_m": 3.2,
+    "ear_m": 1.6,
+    "head_m": 1.75,
+    "rows": 8,
+    "first_row_m": 2
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Spot the mistake. The back rows can't make out the words."
+    },
+    {
+      "id": "look",
+      "hold": 3.2,
+      "say": "Here's the setup. You have three seconds."
+    },
+    {
+      "id": "reveal",
+      "hold": 0.3,
+      "say": "The speaker is too low. It sits at chest height, facing a wall of people."
+    },
+    {
+      "id": "why",
+      "hold": 0.3,
+      "say": "The high notes that make speech clear are easily blocked by bodies and heads. Bass bends around them."
+    },
+    {
+      "id": "fix",
+      "hold": 0.6,
+      "say": "Raise the speaker above the crowd, and every row gets a clear line to it."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "A simple check: if you can't see the speaker, you probably won't hear it clearly."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Spot the mistake: the back rows can't make out the words.\n\nThe speaker is too low. It sits at chest height, facing a wall of people.\nThe high notes that make speech clear are easily blocked by bodies and heads. Bass bends around them.\nRaise the speaker above the crowd, and every row gets a clear line to it.\n\nA simple check: if you can't see the speaker, you probably won't hear it clearly.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#spotthemistake",
+    "#livesound",
+    "#speechclarity",
+    "#pasystem",
+    "#eventplanning",
+    "#eventproduction"
+  ],
+  "youtube_title": "Spot the mistake: why can't the back rows hear?",
+  "linkedin": "Spot the mistake: the back rows can't make out the words, but the front row hears everything.\n\nThe speaker is too low. It sits at chest height, facing a standing crowd, so the first people in front of it are in the way of everyone behind them.\n\nLow and high notes treat an obstacle differently. Bass has wavelengths of several metres, so it bends around people with little trouble. The high frequencies that carry consonants, the sounds that separate \"fifteen\" from \"fifty\", have wavelengths of a few centimetres. Bodies and clothing absorb them and heads cast a sound shadow. At the back, the voice still seems loud enough, but it has lost its edges.\n\nRaising the speaker fixes the geometry. In the video, eight rows stand one metre apart. With the speaker at 1.2 metres, only the first row has a clear line to it. At 3.2 metres, all eight do.\n\nWhat that means for an event:\n\n1. Get speakers above head height. Use proper stands, a stage or rigging, and tilt the box down towards the audience so the sound is not sent over them.\n\n2. Judge it with the crowd standing. A speaker that clears a seated audience can be blocked the moment people get up to dance.\n\n3. Do the sight check. Stand at the back and look for the speaker. If you can't see it, high notes will struggle to reach you.\n\nThe honest limit: height alone does not solve every room. A deep crowd needs even more height or extra speakers further back, and a very high speaker can miss the front rows. Anything raised also needs a rated stand or rigging, secured by someone competent.\n\nThe short video gives you three seconds to find the problem, then shows the fix.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #speechclarity #eventplanning #eventproduction"
+}
