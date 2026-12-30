@@ -56,6 +56,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] Myth — Foam on the walls soundproofs a room (myth: insulation needs mass, ~6 dB per doubling) → `posts/2026-12-28-foam-myth`
 - [x] E — Critical distance: past a few metres in an echoey hall you hear more room than speaker → `posts/2026-12-29-critical-distance`
 - [x] Mistake — Speaker too low: the first row blocks the high notes for everyone behind → `posts/2026-12-30-low-speaker`
+- [x] G — Dynamic microphone: a loudspeaker running backwards (diaphragm, coil, magnet) → `posts/2026-12-31-dynamic-mic`
 
 ## Light
 
@@ -69,7 +70,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [ ] K — Why lighting needs haze but not smoke: fine and even vs. dense bursts *(skipped 2026-11-16: the haze post's LinkedIn text already made this point)*
 - [x] E — Pixel mapping: how a bar of LEDs becomes a moving picture → `posts/2026-11-16-pixel-mapping`
 - [x] E — Strobe and persistence of vision: why motion looks frozen → `posts/2026-11-17-strobe`
-- [ ] G — LED matrix panel: big warm dots over a fine pixel field *(skipped again 2026-12-01: two days after the pixel-pitch post; use from mid-December)*
+- [x] G — LED matrix panel: 25 lamps, on or off, make 33,554,432 pictures → `posts/2026-12-31-matrix-panel`
 - [ ] E — Why beams look sharper in the dark: contrast, not brightness *(skipped 2026-11-18: repeats the blinders post's contrast point)*
 - [ ] K — What a lighting operator does during a set *(skipped 2026-11-18: needs a clear, honest angle; better with real footage)*
 - [x] E — Light follows the music: beats per minute as the clock for a chase → `posts/2026-11-18-bpm-chase`

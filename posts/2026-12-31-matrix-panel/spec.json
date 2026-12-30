@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-31-matrix-panel",
+  "format": "gear-close-up",
+  "scene": "matrix-panel",
+  "pillar": "light-explained",
+  "kicker": "Gear close-up",
+  "hook": "25 lamps. *33 million pictures.*",
+  "params": {
+    "side": 5
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Twenty five lamps can make more than thirty three million pictures."
+    },
+    {
+      "id": "what",
+      "hold": 0.3,
+      "say": "This is a matrix panel: a square of lamps, each one controlled on its own."
+    },
+    {
+      "id": "double",
+      "hold": 0.4,
+      "say": "Every lamp can be on or off, so each extra lamp doubles the number of pictures."
+    },
+    {
+      "id": "year",
+      "hold": 0.4,
+      "say": "Show one every second, from midnight on New Year's Eve, and you would still be going a year later."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.6,
+      "say": "That is how such a simple grid can count down, spell a letter, or pulse with the music."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Twenty-five lamps can make more than 33 million pictures.\n\nThis is a matrix panel: a square of lamps, each one controlled on its own.\nEvery lamp can be on or off, so each extra lamp doubles the number of pictures.\nShow one every second, from midnight on New Year's Eve, and you would still be going a year later.\n\nThat is how such a simple grid can count down, spell a letter, or pulse with the music.\n\nHappy New Year from all of us. Follow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#newyearseve",
+    "#ledmatrix",
+    "#stagelighting",
+    "#lightingdesign",
+    "#eventlighting",
+    "#eventproduction"
+  ],
+  "youtube_title": "25 lamps, 33 million pictures: the LED matrix panel",
+  "linkedin": "Twenty-five lamps can make more than 33 million pictures.\n\nA matrix panel is one of the simplest fixtures on a stage: a square grid of lamps, where each lamp is controlled on its own. It has no lens to focus and nothing that moves. What makes it interesting is arithmetic.\n\nTake a panel of five rows of five, a common layout for this kind of fixture. If each lamp can only be on or off, one lamp gives two pictures, two lamps give four, and every lamp you add doubles the total. At 25 lamps you reach 33,554,432. Show one every second, starting at midnight on New Year's Eve, and it would take about 388 days to get through them all.\n\nReal panels go further, because each lamp can also be dimmed. With 256 brightness levels per lamp, the number of possible pictures has 61 digits.\n\nWhat that means for an event:\n\n1. A few panels go a long way. They can count down to midnight, spell out a letter at a time, or pulse with the music, all from the same fixture.\n\n2. Someone has to choose the pictures. Almost all of those millions look like noise. The value is in the programming, so share your music and your key moments with the lighting team early.\n\n3. Think about where people stand. The lamps face the audience, so brightness should be set with the room in mind, and fast flashing used with care for photosensitive guests.\n\nThe honest limit: 25 dots is a very coarse picture. For photos, video or readable text, an LED screen is the right tool. A matrix panel is for bold shapes and rhythm.\n\nThe short video builds the number up one lamp at a time.\n\nHappy New Year from all of us. Follow Vital Acoustica for more light, explained.\n\n#stagelighting #lightingdesign #newyearseve #eventproduction"
+}

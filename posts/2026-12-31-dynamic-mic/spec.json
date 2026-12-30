@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-31-dynamic-mic",
+  "format": "gear-close-up",
+  "scene": "dynamic-mic",
+  "pillar": "sound-explained",
+  "kicker": "Gear close-up",
+  "hook": "A stage microphone is a tiny loudspeaker, *running backwards.*",
+  "params": {},
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "A stage microphone is a tiny loudspeaker, running backwards."
+    },
+    {
+      "id": "inside",
+      "hold": 0.3,
+      "say": "Inside a dynamic mic, like the Shure SM58, a thin diaphragm carries a coil of wire around a magnet."
+    },
+    {
+      "id": "work",
+      "hold": 0.4,
+      "say": "Your voice pushes the diaphragm, the coil moves past the magnet, and that makes a tiny voltage."
+    },
+    {
+      "id": "reverse",
+      "hold": 0.4,
+      "say": "A loudspeaker does the opposite. Voltage goes in, the coil moves, and sound comes out."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "No battery, and very little to go wrong. That is why mics like this are on stages everywhere."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "A stage microphone is a tiny loudspeaker, running backwards.\n\nInside a dynamic mic, like the Shure SM58, a thin diaphragm carries a coil of wire around a magnet.\nYour voice pushes the diaphragm, the coil moves past the magnet, and that makes a tiny voltage.\nA loudspeaker does the opposite. Voltage goes in, the coil moves, and sound comes out.\n\nNo battery, and very little to go wrong. That is why mics like this are on stages everywhere.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#microphone",
+    "#sm58",
+    "#livesound",
+    "#audioengineering",
+    "#stagegear",
+    "#eventproduction"
+  ],
+  "youtube_title": "A microphone is a speaker running backwards",
+  "linkedin": "A stage microphone is a tiny loudspeaker, running backwards.\n\nThe vocal microphone on most stages is a dynamic microphone, and the Shure SM58 on our own rental list is one of the best-known examples. Inside it, a thin diaphragm is attached to a small coil of wire, and the coil sits in the gap of a magnet.\n\nWhen someone sings, the changing air pressure pushes the diaphragm back and forth. The coil moves with it through the magnetic field, and a wire moving through a magnetic field produces a voltage. That voltage follows the movement of the voice, and it is the signal that travels down the cable.\n\nA loudspeaker uses the same three parts the other way round. The amplifier sends a current through the coil, the magnetic field pushes the coil, and the cone moves the air. The principle is so symmetrical that a small speaker can be wired up as a rough microphone, and engineers sometimes do it on purpose to pick up the low end of a kick drum.\n\nWhat that means for an event:\n\n1. No battery in the capsule. A wired dynamic microphone makes its own signal, so there is nothing to charge or run flat.\n\n2. It suits a busy stage. The design is simple and copes well with loud sources and rough handling, which is why it is a common first choice for singers and speeches.\n\n3. It needs to be close. The signal is only a few thousandths of a volt, so hold it a few centimetres from the mouth instead of down at the chest.\n\nThe honest limit: other types do some jobs better. Condenser microphones usually capture more fine detail and quiet sounds, but they need power. Wireless versions of a dynamic microphone need batteries too, for the transmitter.\n\nThe short video shows both working side by side, slowed down.\n\nFollow Vital Acoustica for more sound, explained.\n\n#livesound #microphone #audioengineering #eventproduction"
+}
