@@ -1,0 +1,35 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2027-01-01T10:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/848ef6e7494f99f69a1fe145353dc5882ced053a/posts/2027-01-01-sound-checklist/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL"
+      ],
+      "metricool_post_id": 497000367,
+      "metricool_post_uuid": "7593024752295364550",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 497000386,
+      "metricool_post_uuid": "8630192602838417865",
+      "text": "linkedin",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "youtube:short"
+      ],
+      "metricool_post_id": 497000398,
+      "metricool_post_uuid": "-3613679369426156240",
+      "text": "caption",
+      "status": "scheduled",
+      "publish_at": "2027-01-01T14:00:00+05:30"
+    }
+  ]
+}
