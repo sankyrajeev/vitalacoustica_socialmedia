@@ -1,0 +1,75 @@
+{
+  "id": "2027-01-01-sound-checklist",
+  "format": "organiser-checklist",
+  "scene": "checklist",
+  "pillar": "sound-explained",
+  "kicker": "Organiser checklist",
+  "hook": "3 sound checks *before your guests arrive.*",
+  "params": {
+    "items": [
+      {
+        "title": "Walk to the back row",
+        "art": "walk"
+      },
+      {
+        "title": "Test every microphone",
+        "art": "mics"
+      },
+      {
+        "title": "Listen to the silence",
+        "art": "quiet"
+      }
+    ]
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Three sound checks to do before your guests arrive."
+    },
+    {
+      "id": "c1",
+      "hold": 0.3,
+      "say": "One. Walk to the back row while someone talks into the mic. If you strain to hear, your guests will too."
+    },
+    {
+      "id": "c2",
+      "hold": 0.3,
+      "say": "Two. Test every microphone in the spot where it will be used, with fresh batteries in the wireless ones."
+    },
+    {
+      "id": "c3",
+      "hold": 0.3,
+      "say": "Three. Turn everything on, then stay quiet. Listen for hum, hiss and noisy air conditioning."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Do it an hour before doors open, while there is still time to fix what you find."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "Three sound checks to do before your guests arrive.\n\n1. Walk to the back row while someone talks into the mic. If you strain to hear, your guests will too.\n2. Test every microphone in the spot where it will be used, with fresh batteries in the wireless ones.\n3. Turn everything on, then stay quiet. Listen for hum, hiss and noisy air conditioning.\n\nDo it an hour before doors open, while there is still time to fix what you find.\n\nSave this for your next event, and follow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#eventplanning",
+    "#eventchecklist",
+    "#soundcheck",
+    "#weddingplanning",
+    "#conference",
+    "#eventproduction"
+  ],
+  "youtube_title": "3 sound checks before your guests arrive",
+  "linkedin": "Three sound checks to do before your guests arrive.\n\nYou do not need technical training to catch most sound problems. You need ten minutes, a colleague and a quiet room.\n\n1. Walk to the back row. Ask someone to talk into the microphone at a normal speaking level while you walk from the front to the back and into both corners. If you have to strain to follow the words in an empty, quiet room, your guests will struggle more once the room is full of people talking.\n\n2. Test every microphone where it will be used. A microphone that works at the mixing desk can still squeal at the lectern, because feedback depends on where the microphone is compared with the speakers. Stand in the real position, at the real height, and speak. Put fresh batteries in wireless microphones, and keep spares within reach of the stage.\n\n3. Listen to the silence. Turn on everything that will be running, including projectors, lights and air conditioning, then ask everyone to stop talking. Hum often points to a cable or power problem. Hiss can mean a level is set too high somewhere. Air conditioning noise may not be fixable on the day, but the sound team can plan around it.\n\nDo this about an hour before doors open. Any earlier and things may still be moving. Any later and there is no time to swap a cable or shift a speaker.\n\nThe honest limit: an empty room never sounds the same as a full one. People absorb sound and also make noise, so whoever runs the sound should expect to adjust during the first few minutes. These checks do not replace a proper soundcheck with the performers. They catch the simple things that are easy to miss.\n\nThe short video runs through all three in half a minute.\n\nFollow Vital Acoustica for more sound, explained.\n\n#eventplanning #soundcheck #conference #eventproduction"
+}

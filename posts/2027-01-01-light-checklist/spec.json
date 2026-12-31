@@ -1,0 +1,75 @@
+{
+  "id": "2027-01-01-light-checklist",
+  "format": "organiser-checklist",
+  "scene": "checklist",
+  "pillar": "light-explained",
+  "kicker": "Organiser checklist",
+  "hook": "3 lighting checks *before you book a venue.*",
+  "params": {
+    "items": [
+      {
+        "title": "Visit at the same time of day",
+        "art": "sun"
+      },
+      {
+        "title": "Ask who controls the lights",
+        "art": "dimmer"
+      },
+      {
+        "title": "Measure the ceiling",
+        "art": "ceiling"
+      }
+    ]
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Three things to check about light before you book a venue."
+    },
+    {
+      "id": "c1",
+      "hold": 0.3,
+      "say": "One. Visit at the same time of day as your event. Low afternoon sun can reach right across a room and wash out a screen."
+    },
+    {
+      "id": "c2",
+      "hold": 0.3,
+      "say": "Two. Ask how the room lights are controlled. Can they dim, and who has the switch?"
+    },
+    {
+      "id": "c3",
+      "hold": 0.3,
+      "say": "Three. Measure the ceiling. The higher a light can hang, the wider the area it covers."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.2,
+      "say": "Take photos and send them to your lighting team. Most things can be planned for, if they know early."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "Three things to check about light before you book a venue.\n\n1. Visit at the same time of day as your event. Low afternoon sun can reach right across a room and wash out a screen.\n2. Ask how the room lights are controlled. Can they dim, and who has the switch?\n3. Measure the ceiling. The higher a light can hang, the wider the area it covers.\n\nTake photos and send them to your lighting team. Most things can be planned for, if they know early.\n\nSave this for your next venue visit, and follow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#eventplanning",
+    "#venuehunting",
+    "#eventchecklist",
+    "#weddingvenue",
+    "#lightingdesign",
+    "#eventproduction"
+  ],
+  "youtube_title": "3 lighting checks before you book a venue",
+  "linkedin": "Three things to check about light before you book a venue.\n\nMost venue visits cover capacity, parking and catering. Light rarely comes up, and it is one of the hardest things to change once the booking is made.\n\n1. Visit at the same time of day as your event. A room that is comfortably dim at eleven in the morning can be full of sun at five. The lower the sun, the further its light reaches in. In the video, sun at 60 degrees through a window 2.2 metres high lands just over a metre inside the room. At 10 degrees, the same window sends light right across a seven metre room and up onto a screen on the far wall.\n\n2. Ask how the room lights are controlled. Find out whether they dim or only switch on and off, whether the lights near the stage can be turned off separately, and who will be there on the day with access to the controls. A screen or a stage look depends on being able to bring the room down.\n\n3. Measure the ceiling. Height decides how far a beam can spread before it lands. A 25 degree beam covers about 1.2 metres from a height of 2.7 metres, and about 2.2 metres from a height of five. Low ceilings can still work well, but they need different fixtures and more of them.\n\nTake photos of the windows, the ceiling, the light switches and the power sockets near the stage, and send them to your lighting team before you sign.\n\nThe honest limit: a difficult room is not a reason to walk away. Curtains, a different stage position or a later start can solve a lot. The point is to know before the plan is fixed.\n\nThe short video runs through all three in half a minute.\n\nFollow Vital Acoustica for more light, explained.\n\n#eventplanning #venue #lightingdesign #eventproduction"
+}
