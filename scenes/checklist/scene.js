@@ -89,7 +89,7 @@ function renderFrame(t) {
   const all = ramp(t, beats.takeaway.start, beats.takeaway.start + 0.8);
   ITEMS.forEach((_, i) => {
     const b = cb(i), shut = ramp(t, b.end - 0.25, b.end + 0.25), inn = i ? ramp(t, b.start + 0.2, b.start + 0.7) : ramp(t, b.start - 0.1, b.start + 0.6);
-    const hgt = lerp(lerp(OPEN, ROW, shut), 200, all), y = lerp(TOP + i * (ROW + GAP), 440 + i * 230, all) + (1 - inn) * 260;
+    const hgt = lerp(lerp(OPEN, ROW, shut), 200, all), y = lerp(TOP + i * (ROW + GAP), 440 + i * 230, all) + (1 - inn) * 60;
     for (const id of ['r', 'kr']) { $s(id + i).setAttribute('y', y); $s(id + i).setAttribute('height', hgt); }
     $s('h' + i).setAttribute('transform', `translate(0,${y + lerp(66, 108, all)})`);
     $s('c' + i).setAttribute('opacity', inn);
