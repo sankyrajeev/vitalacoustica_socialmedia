@@ -1,0 +1,35 @@
+{
+  "metricool_brand_id": 8029009,
+  "publish_at": "2027-01-02T10:00:00+05:30",
+  "video_url": "https://raw.githubusercontent.com/sankyrajeev/vitalacoustica_socialmedia/f374abea6552adfc0b1125c0334ae3a1957e8be5/posts/2027-01-02-wedding-sound/video.mp4",
+  "posts": [
+    {
+      "networks": [
+        "instagram:REEL"
+      ],
+      "metricool_post_id": 498548688,
+      "metricool_post_uuid": "-9047010938697400033",
+      "text": "caption",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "linkedin"
+      ],
+      "metricool_post_id": 498548713,
+      "metricool_post_uuid": "1994470261323745532",
+      "text": "linkedin",
+      "status": "scheduled"
+    },
+    {
+      "networks": [
+        "youtube:short"
+      ],
+      "metricool_post_id": 498548741,
+      "metricool_post_uuid": "3303557661713384301",
+      "text": "caption",
+      "status": "scheduled",
+      "publish_at": "2027-01-02T14:00:00+05:30"
+    }
+  ]
+}
