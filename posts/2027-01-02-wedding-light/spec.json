@@ -1,0 +1,80 @@
+{
+  "id": "2027-01-02-wedding-light",
+  "format": "event-walkthrough",
+  "scene": "wedding-hall",
+  "pillar": "light-explained",
+  "kicker": "Event walkthrough",
+  "hook": "Lighting a wedding hall, *layer by layer.*",
+  "params": {
+    "mode": "light",
+    "steps": [
+      "House lights down",
+      "Uplights",
+      "Stage light",
+      "Table spots",
+      "Moving lights"
+    ],
+    "last": "One fader each"
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Let's light a wedding hall, layer by layer."
+    },
+    {
+      "id": "s1",
+      "hold": 0.35,
+      "say": "First, bring the house lights down. Every other layer needs a darker room."
+    },
+    {
+      "id": "s2",
+      "hold": 0.35,
+      "say": "Uplights around the walls give the whole room its warmth."
+    },
+    {
+      "id": "s3",
+      "hold": 0.35,
+      "say": "Light the stage from high in front, so faces look good in every photo."
+    },
+    {
+      "id": "s4",
+      "hold": 0.35,
+      "say": "A soft spot on each table makes flowers and food stand out."
+    },
+    {
+      "id": "s5",
+      "hold": 0.35,
+      "say": "Moving lights wait for the dance floor, and come alive with the music."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.3,
+      "say": "Each layer has its own fader, so dinner can turn to dancing in seconds."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *light, explained.*",
+  "caption": "How the light goes into a wedding hall, layer by layer.\n\n1. Bring the house lights down. Every other layer needs a darker room to show up.\n2. Uplights around the walls give the whole room its warmth.\n3. Light the stage from high in front, so faces look good in every photo.\n4. A soft spot on each table makes the flowers and food stand out.\n5. Moving lights wait for the dance floor, and come alive with the music.\n\nEach layer has its own fader, so the room can go from dinner to dancing in seconds.\n\nFollow @vitalacoustica for more light, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#lightisexperienced",
+    "#weddingseason",
+    "#weddinglighting",
+    "#weddingdecor",
+    "#lightingdesign",
+    "#karnatakaweddings",
+    "#eventproduction"
+  ],
+  "youtube_title": "How to light a wedding hall, layer by layer",
+  "linkedin": "How the light goes into a wedding hall, layer by layer.\n\nGood event lighting is rarely one big decision. It is a handful of simple layers, each with its own job, built up in order.\n\nFirst, the house lights come down. It sounds backwards, but every other layer depends on it. A lit wall or a glowing table only stands out when the room around it is darker.\n\nSecond, uplights around the walls. They sit on the floor, point upwards and set the mood of the whole room.\n\nThird, light on the stage, from high up and in front. This is the layer that the photographs depend on. It lights faces evenly and keeps shadows off the backdrop.\n\nFourth, a soft, narrow spot on each table, so that flowers and food do not disappear into the dark.\n\nFifth, moving lights over the dance floor. They stay quiet through dinner and speeches, and come alive when the music starts.\n\nWhat that means if you are planning one:\n\n1. Tell the lighting team the running order. Entrance, speeches, dinner and dancing each need a different balance of the same layers.\n\n2. Talk to the photographer and the lighting team together. Stage light that suits the camera is easy to plan and hard to add later.\n\n3. If the budget is tight, choose layers, not quantity. House lights down, warm walls and a well-lit stage already change a room.\n\nThe honest limit: table spots need somewhere to hang, so they depend on the ceiling or on truss. In a hall with fixed lighting that cannot be dimmed, the first layer may need a conversation with the venue before anything else.\n\nThe short video adds one layer at a time to the same room.\n\nFollow Vital Acoustica for more light, explained.\n\n#weddingplanning #lightingdesign #eventplanning #eventproduction"
+}

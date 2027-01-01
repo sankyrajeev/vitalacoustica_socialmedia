@@ -1,0 +1,74 @@
+{
+  "id": "2027-01-02-wedding-sound",
+  "format": "event-walkthrough",
+  "scene": "wedding-hall",
+  "pillar": "sound-explained",
+  "kicker": "Event walkthrough",
+  "hook": "Sound for a wedding hall, *step by step.*",
+  "params": {
+    "mode": "sound",
+    "steps": [
+      "Main speakers",
+      "Subwoofers",
+      "Delay speakers",
+      "Mixing desk"
+    ],
+    "last": "Walk the room"
+  },
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "lead": 0.5,
+      "say": "Let's set up the sound for a wedding hall, step by step."
+    },
+    {
+      "id": "s1",
+      "hold": 0.35,
+      "say": "Two main speakers flank the stage, above head height, aimed at the guests."
+    },
+    {
+      "id": "s2",
+      "hold": 0.35,
+      "say": "Subwoofers sit on the floor by the dancing, where people want to feel the bass."
+    },
+    {
+      "id": "s3",
+      "hold": 0.35,
+      "say": "Smaller speakers go further back, slightly delayed, so the front never gets too loud."
+    },
+    {
+      "id": "s4",
+      "hold": 0.35,
+      "say": "The mixing desk sits in the hall, so the engineer hears what guests hear."
+    },
+    {
+      "id": "takeaway",
+      "hold": 1.3,
+      "say": "Last, we walk the room. Full on the dance floor, easy to talk at the tables."
+    },
+    {
+      "id": "outro",
+      "lead": 0.5,
+      "hold": 1.4,
+      "say": "Follow Vital Acoustica for more."
+    }
+  ],
+  "outro": "Follow for more *sound, explained.*",
+  "caption": "How the sound goes into a wedding hall, step by step.\n\n1. Two main speakers either side of the stage, above head height and aimed at the guests.\n2. Subwoofers on the floor by the dancing, where people want to feel the bass.\n3. Smaller speakers further back, slightly delayed, so the front never has to be too loud.\n4. The mixing desk out in the hall, because the engineer has to hear what guests hear.\n\nLast, we walk the room and adjust. Full on the dance floor, easy to talk at the tables.\n\nFollow @vitalacoustica for more sound, explained.",
+  "hashtags": [
+    "#vitalacoustica",
+    "#soundisfelt",
+    "#weddingseason",
+    "#weddingsound",
+    "#weddingplanning",
+    "#livesound",
+    "#karnatakaweddings",
+    "#eventproduction"
+  ],
+  "youtube_title": "How to set up sound for a wedding hall, step by step",
+  "linkedin": "How the sound goes into a wedding hall, step by step.\n\nA wedding asks a lot from one sound system. There are speeches that everyone must follow, background music during dinner, and then a dance floor. Here is a typical way to lay it out.\n\nFirst, two main speakers either side of the stage. They go above head height and are aimed at the guests, so the sound reaches the tables without hitting the front row at full force.\n\nSecond, subwoofers on the floor near the dancing. That is where people want to feel the bass, and keeping it close means less of it is needed elsewhere.\n\nThird, smaller speakers further back. Their signal is delayed slightly so it arrives in step with the sound from the stage. In the video's example hall, the back tables hear the main speakers a little over four decibels quieter than the front tables. Adding the second pair cuts that gap to about one and a half.\n\nFourth, the mixing desk, out in the hall. An engineer tucked behind the stage cannot hear what the guests hear.\n\nWhat that means if you are planning one:\n\n1. Share the seating plan early. Speaker positions depend on where the tables, the stage and the dance floor are.\n\n2. Leave a small space for the desk. A table-sized spot in the hall, with a clear view of the stage, makes a real difference.\n\n3. Seat older relatives away from the subwoofers. It is a simple change that makes the evening more comfortable.\n\nThe honest limit: this is one layout for one shape of hall. A long, narrow room, a low ceiling or an outdoor lawn would each need something different, and the figures in the video count only the sound coming straight from the speakers, not the echo of the room.\n\nThe short video builds the hall up one step at a time.\n\nFollow Vital Acoustica for more sound, explained.\n\n#weddingplanning #livesound #eventplanning #eventproduction"
+}

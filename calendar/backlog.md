@@ -58,6 +58,7 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] Mistake — Speaker too low: the first row blocks the high notes for everyone behind → `posts/2026-12-30-low-speaker`
 - [x] G — Dynamic microphone: a loudspeaker running backwards (diaphragm, coil, magnet) → `posts/2026-12-31-dynamic-mic`
 - [x] Checklist — 3 sound checks before guests arrive: back row, every mic, silence → `posts/2027-01-01-sound-checklist`
+- [x] Walkthrough — Sound for a wedding hall: mains, subs, delays, desk (3D) → `posts/2027-01-02-wedding-sound`
 
 ## Light
 
@@ -113,3 +114,4 @@ Kinds: **E** explained · **K** know-how for organisers · **G** gear close-up �
 - [x] E — Laser vs spotlight: beam width at 100 m, drawn to scale → `posts/2026-12-29-laser-spread`
 - [x] Mistake — Light on the floor in front of a presenter: a 3.2 m shadow on the backdrop → `posts/2026-12-30-floor-light`
 - [x] Checklist — 3 lighting checks before booking a venue: time of day, light controls, ceiling height → `posts/2027-01-01-light-checklist`
+- [x] Walkthrough — Lighting a wedding hall in five layers (3D) → `posts/2027-01-02-wedding-light`
